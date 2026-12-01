@@ -1,45 +1,20 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""Benchmark reproducible de Dinic y Push-Relabel FIFO (global relabel + gap).
-
-Uso: python benchmark_flujo_maximo.py
-Salida: resultados_flujo_maximo.csv y resumen en consola.
-
-Los contadores de Dinic cuentan cada inspección de una arista residual tanto en
-BFS como en DFS del flujo bloqueante. Push-Relabel cuenta operaciones de push,
-reetiquetados locales, llamadas a relabel global, gaps y aumentos positivos de
-altura (incluyendo cambios por global relabel y gap).
-"""
-
 from collections import deque
 import csv
-import random
 import statistics
 import time
-
-
-
-# ----------------------------- Generadores -----------------------------
+import random
 
 def add_edge(edges, u, v, cap):
     edges.append((u, v, int(cap)))
 
 
 def staircase(k):
-    """Escaleras bipartitas de la conferencia 13, §12.
-
-    Se agregan escaleras de longitudes 1, 2, ..., k. La fuente conecta a cada
-    x en el orden xs[1:] + xs[:1] de cada bloque (x_1 al final), y los vecinos
-    de cada x se insertan primero como y_(i-1), luego y_i, para i > 0.
-    Todas las capacidades son 1.
-    """
     m = k * (k + 1) // 2
     s, t = 0, 2 * m + 1
     X = [1 + i for i in range(m)]
     Y = [1 + m + i for i in range(m)]
     edges = []
 
-    # Orden de las aristas desde s, respetando la construcción de la conferencia.
     source_order = []
     base = 0
     xy = []
@@ -63,30 +38,20 @@ def staircase(k):
 
 
 def funnel(n, rng):
-    """Embudo según el capítulo 14, §11.
-
-    Se genera un grafo dirigido aleatorio con 4n aristas de capacidad 1..100,
-    sin aristas que entren en s ni salgan de t; luego se añaden n//4 aristas
-    de gran capacidad desde s y cinco aristas hacia t. El sumidero queda limitado
-    por pocas aristas, como en la familia de la conferencia.
-    """
     s, t = 0, n - 1
     edges = [(*rng.sample(range(n), 2), rng.randint(1, 100))
              for _ in range(4 * n)]
     edges = [(u, v, c) for u, v, c in edges if v != s and u != t]
     for v in rng.sample(range(1, n - 1), n // 4):
         add_edge(edges, s, v, 100)
+
     for u in rng.sample(range(1, n - 1), 5):
         add_edge(edges, u, t, rng.randint(1, 100))
+
     return n, edges, s, t, f"V={n}, random base 4V, source arcs V//4, sink arcs 5"
 
 
 def layered(layers, width=6, probability=0.35, seed=0):
-    """Red aleatoria en capas: s, capas intermedias y t.
-
-    Se permiten aristas entre capas consecutivas; capacidades enteras aleatorias
-    de 1 a 5. La semilla por instancia se fija para reproducibilidad.
-    """
     rng = random.Random(seed)
     s = 0
     n = layers * width
@@ -95,17 +60,18 @@ def layered(layers, width=6, probability=0.35, seed=0):
     edges = []
     for v in nodes[0]:
         add_edge(edges, s, v, rng.randint(1, 5))
+
     for layer in range(layers - 1):
         for u in nodes[layer]:
             for v in nodes[layer + 1]:
                 if rng.random() < probability:
                     add_edge(edges, u, v, rng.randint(1, 5))
+
     for v in nodes[-1]:
         add_edge(edges, v, t, rng.randint(1, 5))
+
     return n + 2, edges, s, t, f"layers={layers}, width={width}, p={probability}, seed={seed}"
 
-
-# ------------------------------ Dinic -------------------------------
 
 class Dinic:
     def __init__(self, n, edges):
@@ -183,8 +149,6 @@ class Dinic:
         return seen
 
 
-# ---------------- Push-Relabel FIFO: global relabel + gap ----------------
-
 class PushRelabelFIFO:
     def __init__(self, n, edges):
         self.n = n
@@ -213,7 +177,6 @@ class PushRelabelFIFO:
         current = [0] * n
         h[s] = n
         height_count = [0] * (2 * n + 2)
-        # Los conteos de altura incluyen todos los vertices salvo la fuente.
         height_count[0] = n - 1
         queue = deque()
         in_queue = [False] * n
@@ -239,18 +202,16 @@ class PushRelabelFIFO:
             enqueue(v)
 
         def global_relabel():
-            # Distancias residuales hacia t: BFS hacia atras desde t.
             new_h = [None] * n
             new_h[t] = 0
             q = deque([t])
             while q:
                 v = q.popleft()
                 for e in adj[v]:
-                    u = to[e]  # buscamos u -> v residual usando la gemela e^1
+                    u = to[e]  
                     if cap[e ^ 1] > 0 and new_h[u] is None:
                         new_h[u] = new_h[v] + 1
                         q.append(u)
-            # Los no alcanzables a t se etiquetan desde s, usando residual hacia s.
             new_h[s] = n
             q = deque([s])
             seen_s = {s}
@@ -262,23 +223,23 @@ class PushRelabelFIFO:
                     if cap[e ^ 1] > 0 and u not in seen_s:
                         seen_s.add(u); dist_s[u] = dist_s[v] + 1
                         q.append(u)
+
             for v in range(n):
                 if v in (s, t):
                     continue
                 if new_h[v] is None:
                     new_h[v] = n + dist_s.get(v, n-1)
-            # Cambios y conteos. Se reinicia la cola de activos de forma segura.
+
             for v in range(n):
                 if v not in (s, t):
-                    # El relabel global del capítulo no disminuye alturas.
                     assert new_h[v] >= h[v], (v, h[v], new_h[v])
                     change_height(v, new_h[v])
             queue.clear(); in_queue[:] = [False] * n
+
             for v in range(n):
                 enqueue(v)
             self.stats["global_relabels"] += 1
 
-        # Preflujo inicial: saturar todas las aristas que salen de s.
         for e in adj[s]:
             v = to[e]
             delta = cap[e]
@@ -289,7 +250,6 @@ class PushRelabelFIFO:
             self.stats["initial_source_pushes"] += 1
             enqueue(v)
 
-        # Relabel global inicial.
         global_relabel()
         relabel_since_global = 0
 
@@ -303,11 +263,10 @@ class PushRelabelFIFO:
                     min_h = min(h[to[e]] for e in adj[u] if cap[e] > 0)
                     new_h = min_h + 1
                     change_height(u, new_h)
-                    height_count[new_h] += 0  # claridad: change_height actualiza el conteo
+                    height_count[new_h] += 0  
                     self.stats["local_relabels"] += 1
                     relabel_since_global += 1
-                    # Gap: si desaparece una altura menor que n, subir los vértices
-                    # entre esa altura y n a n+1.
+     
                     if old_h < n and height_count[old_h] == 0:
                         raised = 0
                         for v in range(n):
@@ -324,7 +283,6 @@ class PushRelabelFIFO:
                     delta = min(excess[u], cap[e])
                     was_active = excess[v] > 0
                     push(u, e, delta)
-                    # Se contabiliza un push aunque v ya estuviera activo; la cola no duplica.
                 else:
                     current[u] += 1
             if relabel_since_global >= n:
@@ -347,9 +305,6 @@ class PushRelabelFIFO:
         return seen
 
 
-# ----------------------- Validacion y medicion -----------------------
-
-
 def timed_run(algorithm_factory, n, edges, s, t, repeats=3):
     times = []
     last_flow = None
@@ -359,31 +314,33 @@ def timed_run(algorithm_factory, n, edges, s, t, repeats=3):
         start = time.perf_counter()
         flow = alg.run(s, t)
         elapsed = (time.perf_counter() - start) * 1000.0
-        # Certificado max-flow/min-cut: el corte residual de s debe tener
-        # capacidad igual al flujo calculado. Se verifica fuera del cronometro.
         reachable = alg.residual_reachable(s)
         cut_capacity = sum(c for u, v, c in edges if reachable[u] and not reachable[v])
+
         if cut_capacity != flow:
             raise AssertionError(f"Certificado min-cut invalido: flujo={flow}, corte={cut_capacity}")
+        
         times.append(elapsed)
         last_flow = flow
         if isinstance(alg, Dinic):
             last_stats = {"dinic_phases": alg.phases, "dinic_examined_edges": alg.examined}
         else:
             last_stats = dict(alg.stats)
+
     return statistics.median(times), last_flow, last_stats
 
 
 def run_benchmark():
-    # Tamaños moderados, para que se ejecuten rápidamente en un portátil.
     instances = []
     for k in (3, 5, 7, 9, 11):
         instances.append(("escalera", *staircase(k)))
-    rng_funnel = random.Random(4)  # misma semilla que la familia del capítulo 14, §11
+
+    rng_funnel = random.Random(4)  
     for n in (50, 100, 150, 200, 300):
         instances.append(("embudo", *funnel(n, rng_funnel)))
     for layers, seed in zip((3, 4, 5, 6, 7), (101, 202, 303, 404, 505)):
         instances.append(("aleatoria_capas", *layered(layers, width=6, probability=0.35, seed=seed)))
+
 
     rows = []
     repeats = 3
