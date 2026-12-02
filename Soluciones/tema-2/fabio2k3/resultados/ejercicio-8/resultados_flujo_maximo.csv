@@ -1,16 +1,16 @@
-family,description,V,E_original,max_flow,dinic_phases,dinic_edges_examined,pr_pushes_during_discharge,pr_initial_source_pushes,pr_pushes_total,pr_local_relabels,pr_global_relabels,pr_gap_events,pr_gap_vertices_raised,pr_height_increase_total,dinic_ms_median,pr_ms_median,pr_relabels_total_including_global
-escalera,k=3,14,21,6,3,220,28,6,34,8,1,0,0,34,0.0657,0.1015,9
-escalera,k=5,32,55,15,5,923,96,15,111,32,2,0,0,541,0.254,0.3542,34
-escalera,k=7,58,105,28,7,2386,184,28,212,58,2,0,0,2379,0.6183,0.62,60
-escalera,k=9,92,171,45,9,4873,304,45,349,92,2,0,0,4278,1.618,1.4244,94
-escalera,k=11,134,253,66,11,8648,456,66,522,134,2,0,0,5993,2.5552,2.5058,136
-embudo,"V=50, random base 4V, source arcs V//4, sink arcs 5",50,213,569,5,4577,225,14,239,85,2,1,43,2522,1.1617,1.4349,87
-embudo,"V=100, random base 4V, source arcs V//4, sink arcs 5",100,423,393,3,5916,454,29,483,200,3,1,89,10050,1.5761,2.6939,203
-embudo,"V=150, random base 4V, source arcs V//4, sink arcs 5",150,631,553,4,11230,756,42,798,314,3,2,130,22844,2.9472,4.6606,317
-embudo,"V=200, random base 4V, source arcs V//4, sink arcs 5",200,842,307,3,11607,991,52,1043,336,2,1,189,40337,3.3855,4.8627,338
-embudo,"V=300, random base 4V, source arcs V//4, sink arcs 5",300,1271,583,3,17746,1572,76,1648,660,3,1,273,91108,4.5498,8.9588,663
-aleatoria_capas,"layers=3, width=6, p=0.35, seed=101",20,40,12,1,215,59,6,65,18,1,1,9,248,0.1192,0.1856,19
-aleatoria_capas,"layers=4, width=6, p=0.35, seed=202",26,46,13,1,286,80,6,86,26,2,1,17,649,0.1011,0.3514,28
-aleatoria_capas,"layers=5, width=6, p=0.35, seed=303",32,62,9,1,381,68,6,74,18,1,1,23,988,0.1113,0.2326,19
-aleatoria_capas,"layers=6, width=6, p=0.35, seed=404",38,67,12,1,430,135,6,141,38,2,0,0,1578,0.1956,0.4586,40
-aleatoria_capas,"layers=7, width=6, p=0.35, seed=505",44,78,8,1,491,114,6,120,44,2,2,32,2060,0.1744,0.6156,46
+family,description,V,E_original,max_flow,dinic_phases,dinic_edges_examined,pr_pushes_during_discharge,pr_initial_source_pushes,pr_pushes_total,pr_local_relabels,pr_global_relabels,pr_gap_events,pr_gap_vertices_raised,pr_height_increase_total,dinic_ms_median,pr_ms_median,pr_relabels_total_including_global,pr_arc_checks,pr_global_relabel_work,pr_gap_work,pr_total_work
+escalera,k=3,14,21,6,3,220,28,6,34,8,1,0,0,34,0.0767,0.1148,9,85,99,0,184
+escalera,k=5,32,55,15,5,923,96,15,111,32,2,0,0,541,0.2567,0.405,34,319,513,0,832
+escalera,k=7,58,105,28,7,2386,184,28,212,58,2,0,0,2379,0.7637,0.7841,60,597,921,0,1518
+escalera,k=9,92,171,45,9,4873,304,45,349,92,2,0,0,4278,1.246,1.195,94,987,1543,0,2530
+escalera,k=11,134,253,66,11,8648,456,66,522,134,2,0,0,5993,2.0426,1.8098,136,1486,2341,0,3827
+embudo,"V=50, random base 4V, source arcs V//4, sink arcs 5",50,213,569,5,4577,225,14,239,85,2,1,43,2522,1.2556,1.8034,87,2184,1932,50,4166
+embudo,"V=100, random base 4V, source arcs V//4, sink arcs 5",100,423,393,3,5916,454,29,483,200,3,1,89,10050,2.1394,4.3183,203,4570,5013,200,9783
+embudo,"V=150, random base 4V, source arcs V//4, sink arcs 5",150,631,553,4,11230,756,42,798,314,3,2,130,22844,3.9768,7.2564,317,7551,7449,300,15300
+embudo,"V=200, random base 4V, source arcs V//4, sink arcs 5",200,842,307,3,11607,991,52,1043,336,2,1,189,40337,3.0333,5.5555,338,8198,6188,400,14786
+embudo,"V=300, random base 4V, source arcs V//4, sink arcs 5",300,1271,583,3,17746,1572,76,1648,660,3,1,273,91108,4.5474,12.563,663,15482,15057,600,31139
+aleatoria_capas,"layers=3, width=6, p=0.35, seed=101",20,40,12,1,215,59,6,65,18,1,1,9,248,0.0666,0.2204,19,242,159,20,421
+aleatoria_capas,"layers=4, width=6, p=0.35, seed=202",26,46,13,1,286,80,6,86,26,2,1,17,649,0.0897,0.3355,28,293,360,26,679
+aleatoria_capas,"layers=5, width=6, p=0.35, seed=303",32,62,9,1,381,68,6,74,18,1,1,23,988,0.1126,0.283,19,271,230,32,533
+aleatoria_capas,"layers=6, width=6, p=0.35, seed=404",38,67,12,1,430,135,6,141,38,2,0,0,1578,0.1335,0.5071,40,479,517,0,996
+aleatoria_capas,"layers=7, width=6, p=0.35, seed=505",44,78,8,1,491,114,6,120,44,2,2,32,2060,0.1482,0.5596,46,516,586,88,1190

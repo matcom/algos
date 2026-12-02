@@ -164,6 +164,9 @@ class PushRelabelFIFO:
             "gap_events": 0,
             "gap_vertices_raised": 0,
             "height_increase_total": 0,
+            "arc_checks": 0,
+            "global_relabel_work": 0,
+            "gap_work": 0,
         }
 
     def _add(self, u, v, c):
@@ -208,6 +211,7 @@ class PushRelabelFIFO:
             while q:
                 v = q.popleft()
                 for e in adj[v]:
+                    self.stats["global_relabel_work"] += 1
                     u = to[e]  
                     if cap[e ^ 1] > 0 and new_h[u] is None:
                         new_h[u] = new_h[v] + 1
@@ -219,11 +223,13 @@ class PushRelabelFIFO:
             while q:
                 v = q.popleft()
                 for e in adj[v]:
+                    self.stats["global_relabel_work"] += 1
                     u = to[e]
                     if cap[e ^ 1] > 0 and u not in seen_s:
                         seen_s.add(u); dist_s[u] = dist_s[v] + 1
                         q.append(u)
 
+            self.stats["global_relabel_work"] += 3 * n   # tres pasadas sobre los n vertices
             for v in range(n):
                 if v in (s, t):
                     continue
@@ -260,6 +266,7 @@ class PushRelabelFIFO:
             while excess[u] > 0:
                 if current[u] >= len(adj[u]):
                     old_h = h[u]
+                    self.stats["arc_checks"] += len(adj[u])
                     min_h = min(h[to[e]] for e in adj[u] if cap[e] > 0)
                     new_h = min_h + 1
                     change_height(u, new_h)
@@ -269,6 +276,7 @@ class PushRelabelFIFO:
      
                     if old_h < n and height_count[old_h] == 0:
                         raised = 0
+                        self.stats["gap_work"] += n
                         for v in range(n):
                             if v not in (s, t) and old_h < h[v] < n:
                                 change_height(v, n + 1)
@@ -278,6 +286,7 @@ class PushRelabelFIFO:
                             self.stats["gap_vertices_raised"] += raised
                     continue
                 e = adj[u][current[u]]
+                self.stats["arc_checks"] += 1
                 v = to[e]
                 if cap[e] > 0 and h[u] == h[v] + 1:
                     delta = min(excess[u], cap[e])
@@ -362,6 +371,10 @@ def run_benchmark():
             "pr_height_increase_total": p_stats["height_increase_total"],
             "dinic_ms_median": round(d_ms, 6), "pr_ms_median": round(p_ms, 6),
             "pr_relabels_total_including_global": p_stats["local_relabels"] + p_stats["global_relabels"],
+            "pr_arc_checks": p_stats["arc_checks"],
+            "pr_global_relabel_work": p_stats["global_relabel_work"],
+            "pr_gap_work": p_stats["gap_work"],
+            "pr_total_work": p_stats["arc_checks"] + p_stats["global_relabel_work"] + p_stats["gap_work"],
         }
         rows.append(row)
         print("\n", family, description)
@@ -371,6 +384,8 @@ def run_benchmark():
               f"globales={row['pr_global_relabels']}, gaps={row['pr_gap_events']}, "
               f"vertices gap={row['pr_gap_vertices_raised']}, incremento alturas={row['pr_height_increase_total']}, "
               f"mediana={p_ms:.6f} ms")
+        print(f"Push-Relabel trabajo medido: revisiones de arista={row['pr_arc_checks']}, relabel global={row['pr_global_relabel_work']}, "
+              f"gap={row['pr_gap_work']}, total={row['pr_total_work']}")
 
     filename = "resultados_flujo_maximo.csv"
     with open(filename, "w", newline="", encoding="utf-8") as f:
