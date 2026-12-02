@@ -37,7 +37,7 @@ El híbrido ejecuta Quickselect aleatorio hasta alcanzar 4n comparaciones. Si su
 Peor caso:
 ----------
 
-Quickselect realiza como máximo 4n+O(n) comparaciones antes de activar el algoritmo determinista. Mediana de las medianas sobre el subproblema restante cuesta O(n) en el peor caso.
+Quickselect realiza como máximo 4n+O(n) comparaciones antes de activar el algoritmo determinista. Mediana de las medianas sobre el subproblema restante cuesta O(n) en el peor caso (se busca en ese pedazo el elemento de rango k - lo, donde lo es el inicio del pedazo; y como el presupuesto se comprueba entre particiones, se pasa de 4n comparaciones como máximo en una partición, o sea a lo sumo n más).
 
 Por lo tanto: T(n) <= 4n + O(n) = O(n).
 
@@ -70,9 +70,10 @@ Tiempos medios (ms)
 | Ordenada | 67.69 | 173.88 | 90.77 |
 | Claves iguales | 20.68 | 60.39 | 20.77 |
 
-En entradas aleatorias, el híbrido obtuvo resultados similares a Quickselect y ligeramente mejores en promedio. En entradas ordenadas, Quickselect fue más eficiente en esta experimentación. 
+En entradas aleatorias, el híbrido obtuvo resultados similares a Quickselect (la pequeña diferencia es ruido). En entradas ordenadas, Quickselect obtuvo menos comparaciones en esta experimentación, pero esa diferencia no es significativa: con pivote aleatorio la distribución del costo no depende del orden de la entrada, y la desviación estándar por corrida (aprox. 0.97n, según el inciso A) es mayor que esa diferencia, así que se debe al ruido de pocas repeticiones. 
 La mediana de las medianas fue el algoritmo más costoso en las tres entradas, aunque garantiza un peor caso lineal.
 
 En el caso de claves iguales, Quickselect y el híbrido necesitaron exactamente n comparaciones gracias a la partición de tres vías
 
-La hipótesis del capítulo 8 que debe revisarse es la de **claves distintas**, necesaria para que el pivote aleatorio tenga un rango uniformemente distribuido. Con claves iguales, esta hipótesis no se cumple, por lo que el análisis probabilístico habitual de Quickselect no se aplica directamente.
+La hipótesis del capítulo 8 que debe revisarse es la de **claves distintas**, necesaria para que el pivote aleatorio tenga un rango uniformemente distribuido. Con claves iguales, esta hipótesis no se cumple, por lo que el análisis probabilístico habitual de Quickselect no se aplica directamente. La partición en tres vías lo arregla: con claves repetidas el pedazo que queda es a lo sumo el que quedaría con claves distintas, así que el costo esperado no empeora (con una partición en dos que deje los iguales de un lado, en cambio, el costo se vuelve cuadrático, como en el capítulo 8, §6).
+ 

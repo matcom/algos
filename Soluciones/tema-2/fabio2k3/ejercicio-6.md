@@ -53,7 +53,7 @@ a = |A| = 1,  b = |B| = 2, c = |𝐴 ∩ 𝐵⁠| = 0
 
 Por el teorema visto en el capítulo 10, definimos los peosos como 
  
-w(e) =>  |A| + 2 = 3  v ∈ B
+w(e) =>  |A| + 2 = 3  v ∈ A
         |A| + 1 = 2   v ∈ B\A
         0             en otro caso
 
@@ -77,9 +77,9 @@ supongamos que t_i = t > 0 para toda tarea, un conjunto S es factible <=> ordena
 
 t*pos(i) <= d_i, donde pos(i) es su posición en dicho orden.
 
-Definimos el plazo equivalente q_i = ⌊ d_i / t ⌋. 
+Definimos el plazo equivalente q_i = ⌊ d_i / t ⌋. Si q_i = 0 (es decir d_i < t), la tarea i no cabe en ningún conjunto factible (ni siquiera {i} lo es), así que nunca entra en un independiente; esas tareas no afectan los axiomas del matroide. 
 
-La factibilidad se reduce entonces al problema de tareas unitarias con plazos q_i, un consjunto S es factible <=> |{i ∈ S: q_i <= k}| para todo k >= 1
+La factibilidad se reduce entonces al problema de tareas unitarias con plazos q_i, un consjunto S es factible <=> |{i ∈ S: q_i <= k}| <= k para todo k >= 1
 
 Esta es exactamente la caracterización de los conjuntos independientes del matroide de tareas unitaria con plazos. La transformación de los plazos a q_i no cambia la estructura del problema, sino que lo reduce al caso ya demostrado. 
 
