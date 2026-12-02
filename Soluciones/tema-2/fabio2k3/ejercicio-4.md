@@ -39,13 +39,13 @@ Teorema:
 -------- 
 Si un sistema de independencia no es un matroide, existe una función de pesos no negativos para la cual el algoritmo goloso que selecciona los elementos por peso decreciente no obtiene un independiente de peso máximo.
 
-Sin embargo el problema de selección de intervalos sin pesos busca maximizar la cantidad de intervalos seleccionados, no maximizar la suma de pesos.
+Sin embargo el problema de selección de intervalos sin pesos busca maximizar la cantidad de intervalos seleccionados, que es el caso particular en que todos los pesos valen 1.
 
 La regla de tomar el intervalo que termina primero utiliza un criterio diferente, selecciona el intervalo que deja la mayor disponibilidad de tiempo para los siguietnes. 
 
-Por lo tanto no existe contradicción, porque el Teorema s refiere a la optimzación por pesos para cualquier función de peso, mientras que el algoritmo de selección de intervalos optimiza la cantidad de intervalos.
+Por lo tanto no existe contradicción, porque el Teorema solo asegura que existe alguna función de pesos para la cual el goloso por peso falla, no que falle para todas. Con todos los pesos iguales a 1 todos los intervalos empatan, así que el orden de procesamiento no lo fija el peso, y el orden por fin de intervalo es un criterio adicional que no sale de ninguna función de pesos (con otro orden entre los empatados, por ejemplo procesando primero [1,5) en el ejemplo del inciso (a), el goloso sí falla). Los pesos que hacen fallar al goloso son otros, como los del inciso (c).
 
-=> Los objetivos y los criterios golosos son diferentes.
+=> El Teorema habla del goloso por peso para alguna función de pesos, y el goloso por fin de intervalo usa un orden que no es un orden de pesos.
 
 ## Inciso C
 
@@ -91,7 +91,7 @@ Ordenamos los intervalos por tiempo de finalización creciente:
 
 f1 <= f2 <= ... <= fm
 
-Definimos: p(j) = max{i < j tal que fi < sj}
+Definimos: p(j) = max{i < j tal que fi <= sj}
 
 Es decir que p(j) es el índice del último intervalo anterior que no se solapa con el intervalo j, si no existe ninguno entonces definimos p(j) = 0
 

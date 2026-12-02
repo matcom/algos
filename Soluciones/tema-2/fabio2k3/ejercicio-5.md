@@ -4,9 +4,9 @@ Sea M el emparejamiento obtenido por Dinic depués de algunas fases y sea M* un 
 
 ## Inciso A
 
-Después de la primera fase, Dinic ha encontrado un flujo bloqueante en la red de niveles. Por lo tatno ya no existe ningún camino de aumento de longitud mínima. 
+Después de la primera fase, Dinic ha encontrado un flujo bloqueante en la red de niveles. Por el Lema 3, la distancia de s a t sube después de la fase, así que ya no existe ningún camino de aumento de longitud mínima (en la red la longitud mínima inicial es 3: s, x, y, t). 
 
-En la red bipartita los camino de aumento de longitud 1 corresponden a aristas que conectan dos vértices libres. Como la primera fase encuentra todos los caminos de aumento de longitud mínima, no puede quedar ninguna arista cuyos dos extremos estés libres
+En la red bipartita los caminos de aumento de longitud 3 (s, x, y, t) corresponden a aristas que conectan dos vértices libres. Como después de la primera fase la distancia es mayor que 3, no puede quedar ninguna arista cuyos dos extremos estés libres
 
 Por lo tanto M es maximal.
 
@@ -51,13 +51,13 @@ Por el lema que plantea: la distnacia de s a t en la red residual aumenta al men
 
 En la red bipartita , las distancias de los caminos de aumento tienen paridad fija, son impares. Por lo tanto cada vez que la distancia aumenta , aumenta al menos en 2
 
-Inicialmente, la distancia es al menos 1, después de p fases:
+Inicialmente, la distancia en la red es 3 (s, x, y, t), después de p fases:
 
-d(s,t) >= 2p + 1
+d(s,t) >= 2p + 3
 
-Un camino de aumento de longitud 2j 9 1 contiene j aristas del emparejamiento actual, por ende:
+Un camino de aumento de longitud 2j + 3 en la red (j aristas del emparejamiento actual, j + 1 aristas fuera de él, más la arista desde s y la arista hacia t) contiene j aristas del emparejamiento actual, por ende:
 
-2j + 1 >= 2p + 1
+2j + 3 >= 2p + 3
 j >= p
 
 si aplicamos lo ontenido en el inciso anterior (b):

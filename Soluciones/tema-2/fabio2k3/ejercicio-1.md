@@ -59,6 +59,8 @@ En nuestro caso d = 2 y p = 17
 
 Por lo tanto P(error) <= 2/17
 
+La cota del capítulo 7, §13 usa como d el grado máximo de los polinomios que se comparan, que aquí es 3, y da d/p = 3/17. La fracción real, 2/17, es menor que esa cota: esta afirmación falsa no la alcanza, porque la diferencia tiene grado 2 y por eso solo tiene 2 raíces.
+
 
 
 ## Inciso C
@@ -118,9 +120,9 @@ por ende P(error) <= 3 / 17, pero hemos conseguido exactamente tres raíces. Por
 
 Al trabajar con Z17 todos los cálculos se realizan módulo 17
 
-ejemplo: 17*x ≡ 0 (mod 17)
+ejemplo: la afirmación (1 + 2x + 3x^2)(4 + 5x) = 21 + 13x + 22x^2 + 15x^3 es falsa sobre los enteros (el término independiente es 4, no 21), pero 21 ≡ 4 (mod 17), así que módulo 17 es el mismo polinomio que el producto verdadero y coincide con él en todos los r
 
-Por ende esta afirmación 17*x ≡ 0 es falsa para cualquier entero distinto de 0
+Por ende la comprobación nunca detecta las afirmaciones falsas cuya diferencia con el producto verdadero tiene todos sus coeficientes múltiplos de 17, porque esa diferencia es el polinomio cero en Z17[x] y vale 0 en todo r. La cota d/p solo se aplica cuando la diferencia es un polinomio no nulo en Z17[x]. Para evitarlo se usa un primo p grande o elegido al azar
 
 ## Inciso D
 
@@ -140,9 +142,11 @@ queremos que: (2 / 17)^k  < 10^(-6)
 
 aplicando logaritmo obtenemos:
 
-k > log(10^(-6)) / log(2/17)  => k > 6.13
+k > log(10^(-6)) / log(2/17)  => k > 6.46
 
 Por lo tanto k = 7 rondas independientes
+
+(Si se usa la cota del capítulo 7, §13 con d = 3, queda (3/17)^k < 10^(-6), que da k > 7.96, o sea k = 8 rondas)
 
 
 ¿Usan todas las rondas el mismo r?
