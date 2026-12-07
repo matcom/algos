@@ -12,7 +12,7 @@ de cobertura y sus propiedades de complejidad y aproximabilidad.
 
 ## Contenido
 
-- [daa.pdf](./Subproblem.pdf): informe con la formulación matemática, las reducciones
+- [Subproblem.pdf](./Subproblem.pdf): informe con la formulación matemática, las reducciones
   de NP-dureza, el análisis de aproximabilidad y la discusión de los resultados.
 - [experimento_pv_sas.py](./experimento_pv_sas.py): experimento reproducible de
   selección exacta y voraz de predictores.
