@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="30" x2="70.0" y2="305" stroke="#e5e7eb"/>
+<text x="70.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="153.8" y1="30" x2="153.8" y2="305" stroke="#e5e7eb"/>
+<text x="153.8" y="323" font-size="12" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="237.5" y1="30" x2="237.5" y2="305" stroke="#e5e7eb"/>
+<text x="237.5" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="321.2" y1="30" x2="321.2" y2="305" stroke="#e5e7eb"/>
+<text x="321.2" y="323" font-size="12" fill="#1f2937" text-anchor="middle">15</text>
+<line x1="405.0" y1="30" x2="405.0" y2="305" stroke="#e5e7eb"/>
+<text x="405.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">20</text>
+<line x1="488.8" y1="30" x2="488.8" y2="305" stroke="#e5e7eb"/>
+<text x="488.8" y="323" font-size="12" fill="#1f2937" text-anchor="middle">25</text>
+<line x1="572.5" y1="30" x2="572.5" y2="305" stroke="#e5e7eb"/>
+<text x="572.5" y="323" font-size="12" fill="#1f2937" text-anchor="middle">30</text>
+<line x1="656.2" y1="30" x2="656.2" y2="305" stroke="#e5e7eb"/>
+<text x="656.2" y="323" font-size="12" fill="#1f2937" text-anchor="middle">35</text>
+<line x1="740.0" y1="30" x2="740.0" y2="305" stroke="#e5e7eb"/>
+<text x="740.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">40</text>
+<line x1="70" y1="305.0" x2="740" y2="305.0" stroke="#e5e7eb"/>
+<text x="62" y="309.0" font-size="12" fill="#1f2937" text-anchor="end">0</text>
+<line x1="70" y1="252.1" x2="740" y2="252.1" stroke="#e5e7eb"/>
+<text x="62" y="256.1" font-size="12" fill="#1f2937" text-anchor="end">10</text>
+<line x1="70" y1="199.2" x2="740" y2="199.2" stroke="#e5e7eb"/>
+<text x="62" y="203.2" font-size="12" fill="#1f2937" text-anchor="end">20</text>
+<line x1="70" y1="146.3" x2="740" y2="146.3" stroke="#e5e7eb"/>
+<text x="62" y="150.3" font-size="12" fill="#1f2937" text-anchor="end">30</text>
+<line x1="70" y1="93.5" x2="740" y2="93.5" stroke="#e5e7eb"/>
+<text x="62" y="97.5" font-size="12" fill="#1f2937" text-anchor="end">40</text>
+<line x1="70" y1="40.6" x2="740" y2="40.6" stroke="#e5e7eb"/>
+<text x="62" y="44.6" font-size="12" fill="#1f2937" text-anchor="end">50</text>
+<line x1="70" y1="305" x2="740" y2="305" stroke="#1f2937"/>
+<line x1="70" y1="305" x2="70" y2="30" stroke="#1f2937"/>
+<text x="405.0" y="348" font-size="13" fill="#1f2937" text-anchor="middle">largo de la cola μ (con ciclo de largo λ = 10)</text>
+<text x="16" y="167.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 167.5)">iteraciones</text>
+<polyline points="70.0,252.1 740.0,40.6" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="70.0,305.0 740.0,93.5" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="70.0" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="86.8" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="103.5" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="120.2" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="137.0" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="153.8" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="170.5" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="187.2" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="204.0" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="220.8" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="237.5" cy="252.1" r="4" fill="#2563eb"/>
+<circle cx="254.3" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="271.0" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="287.8" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="304.5" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="321.2" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="338.0" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="354.8" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="371.5" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="388.2" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="405.0" cy="199.2" r="4" fill="#2563eb"/>
+<circle cx="421.8" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="438.5" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="455.2" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="472.0" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="488.8" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="505.5" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="522.2" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="539.0" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="555.8" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="572.5" cy="146.3" r="4" fill="#2563eb"/>
+<circle cx="589.2" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="606.0" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="622.8" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="639.5" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="656.2" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="673.0" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="689.8" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="706.5" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="723.2" cy="93.5" r="4" fill="#2563eb"/>
+<circle cx="740.0" cy="93.5" r="4" fill="#2563eb"/>
+<text x="103.5" y="51.2" font-size="13" fill="#9ca3af" text-anchor="start" font-weight="bold">cota μ + λ</text>
+<text x="472.0" y="225.7" font-size="13" fill="#9ca3af" text-anchor="start" font-weight="bold">recta μ (nunca menos de μ)</text>
+<text x="103.5" y="77.6" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">puntos: el menor múltiplo de λ que es ≥ max(μ, 1)</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="315" viewBox="0 0 760 315" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="100" y="72" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<rect x="123" y="44" width="64" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="155.0" y="72" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">1</text>
+<text x="155.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<rect x="193" y="44" width="64" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="225.0" y="72" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">4</text>
+<text x="225.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<rect x="263" y="44" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="295.0" y="72" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">7</text>
+<text x="295.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<rect x="333" y="44" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="365.0" y="72" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">10</text>
+<text x="365.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">3</text>
+<rect x="403" y="44" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="435.0" y="72" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">13</text>
+<text x="435.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">4</text>
+<rect x="473" y="44" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="505.0" y="72" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">16</text>
+<text x="505.0" y="36" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">5</text>
+<line x1="260" y1="38" x2="260" y2="94" stroke="#16a34a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="100" y="182" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<rect x="123" y="154" width="64" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="155.0" y="182" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">2</text>
+<text x="155.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<rect x="193" y="154" width="64" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="225.0" y="182" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">3</text>
+<text x="225.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<rect x="263" y="154" width="64" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="295.0" y="182" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">5</text>
+<text x="295.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<rect x="333" y="154" width="64" height="44" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="365.0" y="182" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="normal">6</text>
+<text x="365.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">3</text>
+<rect x="403" y="154" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="435.0" y="182" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">20</text>
+<text x="435.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">4</text>
+<rect x="473" y="154" width="64" height="44" rx="5" fill="white" stroke="#d1d5db" stroke-width="1.6"/>
+<text x="505.0" y="182" font-size="16" fill="#9ca3af" text-anchor="middle" font-weight="normal">25</text>
+<text x="505.0" y="146" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">5</text>
+<line x1="400" y1="148" x2="400" y2="204" stroke="#16a34a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="120" y="245" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">corte: i = 2 de A y n − i = 4 de B (los 6 menores, en azul)</text>
+<text x="120" y="270" font-size="14" fill="#16a34a" text-anchor="start" font-weight="normal">A[i−1] = 4 ≤ B[n−i] = 20   y   B[n−i−1] = 6 ≤ A[i] = 7</text>
+<text x="120" y="295" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">mediana = max(A[i−1], B[n−i−1]) = max(4, 6) = 6</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="275" viewBox="0 0 760 275" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="270" y="24" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Listas que atrapan la guarda sin «rapido is not None»</text>
+<text x="258" y="64" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">siempre con ciclo</text>
+<rect x="270" y="46" width="2" height="28" fill="#9ca3af"/>
+<text x="280" y="66" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">0,0 %</text>
+<text x="258" y="119" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">sin ciclo, n impar</text>
+<rect x="270" y="101" width="2" height="28" fill="#9ca3af"/>
+<text x="280" y="121" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">0,0 %</text>
+<text x="258" y="174" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">sin ciclo, n al azar</text>
+<rect x="270" y="156" width="206.57128257537045" height="28" fill="#dc2626"/>
+<text x="484.57128257537045" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">50,4 %</text>
+<text x="258" y="229" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">con o sin ciclo (mitad y mitad)</text>
+<rect x="270" y="211" width="104.35987903225806" height="28" fill="#dc2626"/>
+<text x="382.35987903225805" y="231" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">25,5 %</text>
+<line x1="270" y1="40" x2="270" y2="260" stroke="#1f2937"/>
+</svg>

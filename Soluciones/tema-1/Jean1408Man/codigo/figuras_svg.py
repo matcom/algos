@@ -84,3 +84,39 @@ class Lienzo:
 def potencias(a, b, paso=1):
     return [(10.0 ** e, f"10<tspan dy='-6' font-size='9'>{e}</tspan>")
             for e in range(a, b + 1, paso)]
+
+
+def svg_crudo(nombre, W, H, partes):
+    """Escribe un SVG de W x H con fondo blanco y los elementos de `partes`."""
+    with open(ruta_figura(nombre), "w") as f:
+        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
+                f'viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">\n'
+                f'<rect width="100%" height="100%" fill="white"/>\n' + "\n".join(partes)
+                + "\n</svg>\n")
+
+
+def texto_svg(x, y, s, tam=13, color=TINTA, ancla="middle", peso="normal"):
+    return (f'<text x="{x}" y="{y}" font-size="{tam}" fill="{color}" '
+            f'text-anchor="{ancla}" font-weight="{peso}">{s}</text>')
+
+
+def caja_svg(x, y, w, h, s, relleno="white", borde=TINTA, tam=14, color=TINTA, rx=5):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{relleno}" '
+            f'stroke="{borde}" stroke-width="1.5"/>'
+            + texto_svg(x + w / 2, y + h / 2 + tam * 0.35, s, tam, color))
+
+
+def barras_horizontales(nombre, titulo, etiquetas, valores, color=ROJO, ancho_etiq=250):
+    """Barras horizontales de porcentajes (0 a 100) con su valor escrito al lado."""
+    W, x0, y0, ancho_max = 760, ancho_etiq, 40, 760 - ancho_etiq - 80
+    H = y0 + 55 * len(etiquetas) + 15
+    p = [texto_svg(x0, 24, titulo, 13, TINTA, "start", "bold")]
+    for k, (e, v) in enumerate(zip(etiquetas, valores)):
+        y = y0 + k * 55
+        w = max(2, ancho_max * v / 100)
+        p.append(texto_svg(x0 - 12, y + 24, e, 13, TINTA, "end"))
+        p.append(f'<rect x="{x0}" y="{y + 6}" width="{w}" height="28" '
+                 f'fill="{color if v else GRIS}"/>')
+        p.append(texto_svg(x0 + w + 8, y + 26, f"{v:.1f} %".replace(".", ","), 13, TINTA, "start"))
+    p.append(f'<line x1="{x0}" y1="{y0}" x2="{x0}" y2="{H - 15}" stroke="{TINTA}"/>')
+    svg_crudo(nombre, W, H, p)
