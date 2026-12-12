@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="30" x2="70.0" y2="305" stroke="#e5e7eb"/>
+<text x="70.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>1</tspan></text>
+<line x1="237.5" y1="30" x2="237.5" y2="305" stroke="#e5e7eb"/>
+<text x="237.5" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="405.0" y1="30" x2="405.0" y2="305" stroke="#e5e7eb"/>
+<text x="405.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="572.5" y1="30" x2="572.5" y2="305" stroke="#e5e7eb"/>
+<text x="572.5" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="740.0" y1="30" x2="740.0" y2="305" stroke="#e5e7eb"/>
+<text x="740.0" y="323" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>5</tspan></text>
+<line x1="70" y1="305.0" x2="740" y2="305.0" stroke="#e5e7eb"/>
+<text x="62" y="309.0" font-size="12" fill="#1f2937" text-anchor="end">0</text>
+<line x1="70" y1="265.7" x2="740" y2="265.7" stroke="#e5e7eb"/>
+<text x="62" y="269.7" font-size="12" fill="#1f2937" text-anchor="end">10</text>
+<line x1="70" y1="226.4" x2="740" y2="226.4" stroke="#e5e7eb"/>
+<text x="62" y="230.4" font-size="12" fill="#1f2937" text-anchor="end">20</text>
+<line x1="70" y1="187.1" x2="740" y2="187.1" stroke="#e5e7eb"/>
+<text x="62" y="191.1" font-size="12" fill="#1f2937" text-anchor="end">30</text>
+<line x1="70" y1="147.9" x2="740" y2="147.9" stroke="#e5e7eb"/>
+<text x="62" y="151.9" font-size="12" fill="#1f2937" text-anchor="end">40</text>
+<line x1="70" y1="108.6" x2="740" y2="108.6" stroke="#e5e7eb"/>
+<text x="62" y="112.6" font-size="12" fill="#1f2937" text-anchor="end">50</text>
+<line x1="70" y1="69.3" x2="740" y2="69.3" stroke="#e5e7eb"/>
+<text x="62" y="73.3" font-size="12" fill="#1f2937" text-anchor="end">60</text>
+<line x1="70" y1="30.0" x2="740" y2="30.0" stroke="#e5e7eb"/>
+<text x="62" y="34.0" font-size="12" fill="#1f2937" text-anchor="end">70</text>
+<line x1="70" y1="305" x2="740" y2="305" stroke="#1f2937"/>
+<line x1="70" y1="305" x2="70" y2="30" stroke="#1f2937"/>
+<text x="405.0" y="348" font-size="13" fill="#1f2937" text-anchor="middle">n</text>
+<text x="16" y="167.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 167.5)">rotaciones por acceso (total / n)</text>
+<polyline points="70.0,253.4 149.9,229.1 237.5,202.2 317.4,177.4 405.0,150.1 484.9,125.2 572.5,97.9 652.4,73.0 740.0,45.7" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="70.0" cy="253.4" r="4.5" fill="#dc2626"/>
+<circle cx="149.9" cy="229.1" r="4.5" fill="#dc2626"/>
+<circle cx="237.5" cy="202.2" r="4.5" fill="#dc2626"/>
+<circle cx="317.4" cy="177.4" r="4.5" fill="#dc2626"/>
+<circle cx="405.0" cy="150.1" r="4.5" fill="#dc2626"/>
+<circle cx="484.9" cy="125.2" r="4.5" fill="#dc2626"/>
+<circle cx="572.5" cy="97.9" r="4.5" fill="#dc2626"/>
+<circle cx="652.4" cy="73.0" r="4.5" fill="#dc2626"/>
+<circle cx="740.0" cy="45.7" r="4.5" fill="#dc2626"/>
+<polyline points="70.0,262.5 149.9,245.9 237.5,227.7 317.4,210.4 405.0,191.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="70.0" cy="262.5" r="4.5" fill="#ea580c"/>
+<circle cx="149.9" cy="245.9" r="4.5" fill="#ea580c"/>
+<circle cx="237.5" cy="227.7" r="4.5" fill="#ea580c"/>
+<circle cx="317.4" cy="210.4" r="4.5" fill="#ea580c"/>
+<circle cx="405.0" cy="191.0" r="4.5" fill="#ea580c"/>
+<polyline points="70.0,294.0 149.9,290.3 237.5,288.7 317.4,288.1 405.0,287.8 484.9,287.7 572.5,287.7 652.4,287.7 740.0,287.7" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="70.0" cy="294.0" r="4.5" fill="#2563eb"/>
+<circle cx="149.9" cy="290.3" r="4.5" fill="#2563eb"/>
+<circle cx="237.5" cy="288.7" r="4.5" fill="#2563eb"/>
+<circle cx="317.4" cy="288.1" r="4.5" fill="#2563eb"/>
+<circle cx="405.0" cy="287.8" r="4.5" fill="#2563eb"/>
+<circle cx="484.9" cy="287.7" r="4.5" fill="#2563eb"/>
+<circle cx="572.5" cy="287.7" r="4.5" fill="#2563eb"/>
+<circle cx="652.4" cy="287.7" r="4.5" fill="#2563eb"/>
+<circle cx="740.0" cy="287.7" r="4.5" fill="#2563eb"/>
+<text x="94.5" y="61.4" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">cota del lema: 3 log₂ n + 1 + (log₂ n!)/n</text>
+<text x="94.5" y="88.9" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">lema evaluado con los rangos reales</text>
+<text x="484.9" y="269.6" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">costo real: ≈ 4,4 (lineal en total)</text>
+</svg>

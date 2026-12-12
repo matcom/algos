@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="270" viewBox="0 0 780 270" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="45" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">1. Listas completadas: el clásico da a1–b1</text>
+<line x1="188" y1="90" x2="242" y2="90" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="188" y1="160" x2="242" y2="90" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="188" y1="90" x2="242" y2="90" stroke="#2563eb" stroke-width="4"/>
+<circle cx="170" cy="90" r="18" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="170" y="95" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a1</text>
+<text x="142" y="95" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">b1</text>
+<circle cx="170" cy="160" r="18" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="170" y="165" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a2</text>
+<text x="142" y="165" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">b1</text>
+<circle cx="260" cy="90" r="18" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="260" y="95" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b1</text>
+<text x="288" y="95" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">a1 > a2</text>
+<text x="400" y="45" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">2. Se borra a1–b1 (a1 no listó a b1)</text>
+<line x1="578" y1="160" x2="632" y2="90" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="578" y1="160" x2="632" y2="90" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="560" cy="90" r="18" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="560" y="95" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a1</text>
+<text x="532" y="95" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">(nadie)</text>
+<circle cx="560" cy="160" r="18" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="560" y="165" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a2</text>
+<text x="532" y="165" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">b1</text>
+<circle cx="650" cy="90" r="18" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="650" y="95" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b1</text>
+<text x="678" y="95" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">a1 > a2</text>
+<text x="10" y="230" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">Después de borrar, a2 y b1 quedan solos, a2 listó a b1 y b1 acepta a a2: son una pareja bloqueante (en rojo).</text>
+<text x="10" y="252" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">La adaptación correcta nunca empareja a a1 con b1, y b1 termina con a2.</text>
+</svg>

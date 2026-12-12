@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="250" viewBox="0 0 780 250" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="28" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Celdas de lado δ = 1,3 (la distancia mínima hasta ahora); cada celda tiene a lo sumo un punto</text>
+<rect x="40.0" y="90" width="80.60000000000001" height="60" fill="white" stroke="#9ca3af"/>
+<text x="80.30000000000001" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 0</text>
+<rect x="120.60000000000001" y="90" width="80.60000000000001" height="60" fill="white" stroke="#9ca3af"/>
+<text x="160.9" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 1</text>
+<rect x="201.20000000000002" y="90" width="80.6" height="60" fill="white" stroke="#9ca3af"/>
+<text x="241.5" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 2</text>
+<rect x="281.8" y="90" width="80.60000000000002" height="60" fill="white" stroke="#9ca3af"/>
+<text x="322.1" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 3</text>
+<rect x="362.40000000000003" y="90" width="80.59999999999997" height="60" fill="#fff7ed" stroke="#9ca3af"/>
+<text x="402.70000000000005" y="170" font-size="11" fill="#ea580c" text-anchor="middle" font-weight="normal">celda 4</text>
+<rect x="443.0" y="90" width="80.60000000000002" height="60" fill="#fff7ed" stroke="#9ca3af"/>
+<text x="483.3" y="170" font-size="11" fill="#ea580c" text-anchor="middle" font-weight="normal">celda 5</text>
+<rect x="523.6" y="90" width="80.59999999999991" height="60" fill="#fff7ed" stroke="#9ca3af"/>
+<text x="563.9" y="170" font-size="11" fill="#ea580c" text-anchor="middle" font-weight="normal">celda 6</text>
+<rect x="604.1999999999999" y="90" width="80.60000000000014" height="60" fill="white" stroke="#9ca3af"/>
+<text x="644.5" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 7</text>
+<rect x="684.8000000000001" y="90" width="80.60000000000002" height="60" fill="white" stroke="#9ca3af"/>
+<text x="725.1000000000001" y="170" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">celda 8</text>
+<circle cx="77.19999999999999" cy="120" r="7" fill="#2563eb"/>
+<text x="77.19999999999999" y="80" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">0,6</text>
+<circle cx="219.79999999999998" cy="120" r="7" fill="#2563eb"/>
+<text x="219.79999999999998" y="80" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">2,9</text>
+<circle cx="300.40000000000003" cy="120" r="7" fill="#2563eb"/>
+<text x="300.40000000000003" y="80" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">4,2</text>
+<circle cx="505.0" cy="120" r="7" fill="#2563eb"/>
+<text x="505.0" y="80" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">7,5</text>
+<circle cx="635.1999999999999" cy="120" r="7" fill="#2563eb"/>
+<text x="635.1999999999999" y="80" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">9,6</text>
+<circle cx="449.2" cy="120" r="8" fill="#dc2626"/>
+<text x="449.2" y="80" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">nuevo 6,6</text>
+<text x="40" y="210" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">El punto nuevo cae en la celda ⌊6,6 / 1,3⌋ = 5. Un punto a distancia menor que δ solo puede estar en las celdas</text>
+<text x="40" y="232" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">4, 5 y 6 (en naranja): tres accesos a la tabla hash. Aquí encuentra 7,5 a distancia 0,9 &lt; δ y hay que reconstruir.</text>
+</svg>
