@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="30" x2="70.0" y2="385" stroke="#e5e7eb"/>
+<text x="70.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>5</tspan></text>
+<line x1="137.0" y1="30" x2="137.0" y2="385" stroke="#e5e7eb"/>
+<text x="137.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>6</tspan></text>
+<line x1="204.0" y1="30" x2="204.0" y2="385" stroke="#e5e7eb"/>
+<text x="204.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>7</tspan></text>
+<line x1="271.0" y1="30" x2="271.0" y2="385" stroke="#e5e7eb"/>
+<text x="271.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>8</tspan></text>
+<line x1="338.0" y1="30" x2="338.0" y2="385" stroke="#e5e7eb"/>
+<text x="338.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>9</tspan></text>
+<line x1="405.0" y1="30" x2="405.0" y2="385" stroke="#e5e7eb"/>
+<text x="405.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>10</tspan></text>
+<line x1="472.0" y1="30" x2="472.0" y2="385" stroke="#e5e7eb"/>
+<text x="472.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>11</tspan></text>
+<line x1="539.0" y1="30" x2="539.0" y2="385" stroke="#e5e7eb"/>
+<text x="539.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>12</tspan></text>
+<line x1="606.0" y1="30" x2="606.0" y2="385" stroke="#e5e7eb"/>
+<text x="606.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>13</tspan></text>
+<line x1="673.0" y1="30" x2="673.0" y2="385" stroke="#e5e7eb"/>
+<text x="673.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>14</tspan></text>
+<line x1="740.0" y1="30" x2="740.0" y2="385" stroke="#e5e7eb"/>
+<text x="740.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>15</tspan></text>
+<line x1="70" y1="385.0" x2="740" y2="385.0" stroke="#e5e7eb"/>
+<text x="62" y="389.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>10</tspan></text>
+<line x1="70" y1="334.3" x2="740" y2="334.3" stroke="#e5e7eb"/>
+<text x="62" y="338.3" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>11</tspan></text>
+<line x1="70" y1="283.6" x2="740" y2="283.6" stroke="#e5e7eb"/>
+<text x="62" y="287.6" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>12</tspan></text>
+<line x1="70" y1="232.9" x2="740" y2="232.9" stroke="#e5e7eb"/>
+<text x="62" y="236.9" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>13</tspan></text>
+<line x1="70" y1="182.1" x2="740" y2="182.1" stroke="#e5e7eb"/>
+<text x="62" y="186.1" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>14</tspan></text>
+<line x1="70" y1="131.4" x2="740" y2="131.4" stroke="#e5e7eb"/>
+<text x="62" y="135.4" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>15</tspan></text>
+<line x1="70" y1="80.7" x2="740" y2="80.7" stroke="#e5e7eb"/>
+<text x="62" y="84.7" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>16</tspan></text>
+<line x1="70" y1="30.0" x2="740" y2="30.0" stroke="#e5e7eb"/>
+<text x="62" y="34.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>17</tspan></text>
+<line x1="70" y1="385" x2="740" y2="385" stroke="#1f2937"/>
+<line x1="70" y1="385" x2="70" y2="30" stroke="#1f2937"/>
+<text x="405.0" y="428" font-size="13" fill="#1f2937" text-anchor="middle">tamaño de entrada n</text>
+<text x="16" y="207.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 207.5)">operaciones</text>
+<polyline points="70.0,385.0 73.3,379.9 76.7,374.9 80.1,369.8 83.4,364.7 86.8,359.6 90.1,354.6 93.4,349.5 96.8,344.4 100.2,339.4 103.5,334.3 106.8,329.2 110.2,324.1 113.6,319.1 116.9,314.0 120.2,308.9 123.6,303.9 126.9,298.8 130.3,293.7 133.7,288.6 137.0,283.6 140.3,278.5 143.7,273.4 147.1,268.4 150.4,263.3 153.8,258.2 157.1,253.1 160.4,248.1 163.8,243.0 167.2,237.9 170.5,232.9 173.8,227.8 177.2,222.7 180.6,217.6 183.9,212.6 187.2,207.5 190.6,202.4 193.9,197.4 197.3,192.3 200.7,187.2 204.0,182.1 207.3,177.1 210.7,172.0 214.1,166.9 217.4,161.9 220.8,156.8 224.1,151.7 227.4,146.6 230.8,141.6 234.2,136.5 237.5,131.4 240.8,126.4 244.2,121.3 247.6,116.2 250.9,111.1 254.3,106.1 257.6,101.0 260.9,95.9 264.3,90.9 267.7,85.8 271.0,80.7 274.4,75.6 277.7,70.6 281.1,65.5 284.4,60.4 287.8,55.4 291.1,50.3 294.4,45.2 297.8,40.1 301.1,35.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<polyline points="307.9,384.8 311.2,382.2 314.6,379.5 317.9,376.8 321.2,374.2 324.6,371.5 327.9,368.9 331.3,366.2 334.6,363.5 338.0,360.9 341.4,358.2 344.7,355.6 348.1,352.9 351.4,350.3 354.8,347.6 358.1,344.9 361.4,342.3 364.8,339.6 368.1,337.0 371.5,334.3 374.9,331.7 378.2,329.0 381.6,326.4 384.9,323.7 388.2,321.1 391.6,318.4 394.9,315.8 398.3,313.1 401.6,310.5 405.0,307.8 408.4,305.2 411.7,302.6 415.1,299.9 418.4,297.3 421.8,294.6 425.1,292.0 428.4,289.3 431.8,286.7 435.1,284.1 438.5,281.4 441.9,278.8 445.2,276.1 448.6,273.5 451.9,270.9 455.2,268.2 458.6,265.6 461.9,262.9 465.3,260.3 468.6,257.7 472.0,255.0 475.4,252.4 478.7,249.8 482.1,247.1 485.4,244.5 488.8,241.9 492.1,239.2 495.4,236.6 498.8,234.0 502.1,231.3 505.5,228.7 508.9,226.1 512.2,223.4 515.5,220.8 518.9,218.2 522.2,215.5 525.6,212.9 529.0,210.3 532.3,207.7 535.6,205.0 539.0,202.4 542.4,199.8 545.7,197.1 549.1,194.5 552.4,191.9 555.8,189.3 559.1,186.6 562.5,184.0 565.8,181.4 569.1,178.8 572.5,176.1 575.9,173.5 579.2,170.9 582.5,168.3 585.9,165.7 589.2,163.0 592.6,160.4 595.9,157.8 599.3,155.2 602.6,152.5 606.0,149.9 609.4,147.3 612.7,144.7 616.1,142.1 619.4,139.4 622.8,136.8 626.1,134.2 629.4,131.6 632.8,129.0 636.1,126.4 639.5,123.7 642.9,121.1 646.2,118.5 649.5,115.9 652.9,113.3 656.2,110.7 659.6,108.0 663.0,105.4 666.3,102.8 669.6,100.2 673.0,97.6 676.4,95.0 679.7,92.3 683.1,89.7 686.4,87.1 689.8,84.5 693.1,81.9 696.4,79.3 699.8,76.7 703.1,74.1 706.5,71.4 709.9,68.8 713.2,66.2 716.6,63.6 719.9,61.0 723.2,58.4 726.6,55.8 730.0,53.2 733.3,50.6 736.6,48.0 740.0,45.3" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<polyline points="70.0,255.4 740.0,255.4" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="75.3" y="249.4" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">B: una hora</text>
+<polyline points="70.0,103.2 740.0,103.2" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="75.3" y="97.2" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">1000 B</text>
+<polyline points="155.6,255.4 155.6,385.0" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="2 3"/>
+<circle cx="155.6" cy="255.4" r="4.5" fill="#2563eb"/>
+<polyline points="256.1,103.2 256.1,385.0" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="2 3"/>
+<circle cx="256.1" cy="103.2" r="4.5" fill="#2563eb"/>
+<polyline points="155.6,255.4 256.1,255.4" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="205.9" y="277.4" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">× 31,6</text>
+<polyline points="471.6,255.4 471.6,385.0" fill="none" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="2 3"/>
+<circle cx="471.6" cy="255.4" r="4.5" fill="#ea580c"/>
+<polyline points="665.8,103.2 665.8,385.0" fill="none" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="2 3"/>
+<circle cx="665.8" cy="103.2" r="4.5" fill="#ea580c"/>
+<polyline points="471.6,255.4 665.8,255.4" fill="none" stroke="#ea580c" stroke-width="3"/>
+<text x="568.7" y="245.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">× 791,4</text>
+<text x="159.9" y="146.7" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">n²</text>
+<text x="550.8" y="127.4" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">n log₂ n</text>
+</svg>

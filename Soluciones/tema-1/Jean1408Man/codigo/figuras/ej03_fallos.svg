@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="250" y="24" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Secuencias de 30 operaciones que atrapan la versión con &lt;</text>
+<text x="238" y="64" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">valores distintos (0..10⁹)</text>
+<rect x="250" y="46" width="2" height="28" fill="#9ca3af"/>
+<text x="260" y="66" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">0,0 %</text>
+<text x="238" y="119" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">alfabeto de 10 valores</text>
+<rect x="250" y="101" width="140.36" height="28" fill="#dc2626"/>
+<text x="398.36" y="121" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">31,9 %</text>
+<text x="238" y="174" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">alfabeto de 3 valores</text>
+<rect x="250" y="156" width="286.0" height="28" fill="#dc2626"/>
+<text x="544.0" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">65,0 %</text>
+<line x1="250" y1="40" x2="250" y2="205" stroke="#1f2937"/>
+</svg>

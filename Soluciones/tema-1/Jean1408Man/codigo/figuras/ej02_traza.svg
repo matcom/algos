@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="219.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">0</text>
+<text x="277.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">1</text>
+<text x="335.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">2</text>
+<text x="393.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">3</text>
+<text x="451.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">4</text>
+<text x="509.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">5</text>
+<text x="567.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">6</text>
+<text x="625.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">7</text>
+<text x="683.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">8</text>
+<text x="741.0" y="28" font-size="11" text-anchor="middle" fill="#9ca3af">9</text>
+<text x="20" y="76" font-size="13" fill="#1f2937">vuelta 1</text>
+<text x="95" y="76" font-size="13" fill="#1f2937">Φ = 10</text>
+<rect x="193" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="219.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="251" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="277.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="309" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="335.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">8</text>
+<rect x="367" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="393.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">12</text>
+<rect x="425" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="451.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">16</text>
+<rect x="483" y="54" width="52" height="36" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="509.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">23</text>
+<rect x="541" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="567.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">38</text>
+<rect x="599" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="625.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">56</text>
+<rect x="657" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="683.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">72</text>
+<rect x="715" y="54" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="741.0" y="77" font-size="14" text-anchor="middle" fill="#1f2937">91</text>
+<text x="20" y="136" font-size="13" fill="#1f2937">vuelta 2</text>
+<text x="95" y="136" font-size="13" fill="#1f2937">Φ = 5</text>
+<rect x="193" y="114" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="219.0" y="137" font-size="14" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="251" y="114" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="277.0" y="137" font-size="14" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="309" y="114" width="52" height="36" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="335.0" y="137" font-size="14" text-anchor="middle" fill="#1f2937">8</text>
+<rect x="367" y="114" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="393.0" y="137" font-size="14" text-anchor="middle" fill="#1f2937">12</text>
+<rect x="425" y="114" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="451.0" y="137" font-size="14" text-anchor="middle" fill="#1f2937">16</text>
+<rect x="483" y="114" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="509.0" y="137" font-size="14" text-anchor="middle" fill="#9ca3af">23</text>
+<rect x="541" y="114" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="567.0" y="137" font-size="14" text-anchor="middle" fill="#9ca3af">38</text>
+<rect x="599" y="114" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="625.0" y="137" font-size="14" text-anchor="middle" fill="#9ca3af">56</text>
+<rect x="657" y="114" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="683.0" y="137" font-size="14" text-anchor="middle" fill="#9ca3af">72</text>
+<rect x="715" y="114" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="741.0" y="137" font-size="14" text-anchor="middle" fill="#9ca3af">91</text>
+<text x="20" y="196" font-size="13" fill="#1f2937">vuelta 3</text>
+<text x="95" y="196" font-size="13" fill="#1f2937">Φ = 2</text>
+<rect x="193" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="219.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">2</text>
+<rect x="251" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="277.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">5</text>
+<rect x="309" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="335.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">8</text>
+<rect x="367" y="174" width="52" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="393.0" y="197" font-size="14" text-anchor="middle" fill="#1f2937">12</text>
+<rect x="425" y="174" width="52" height="36" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="451.0" y="197" font-size="14" text-anchor="middle" fill="#1f2937">16</text>
+<rect x="483" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="509.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">23</text>
+<rect x="541" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="567.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">38</text>
+<rect x="599" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="625.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">56</text>
+<rect x="657" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="683.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">72</text>
+<rect x="715" y="174" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="741.0" y="197" font-size="14" text-anchor="middle" fill="#9ca3af">91</text>
+<text x="20" y="256" font-size="13" fill="#1f2937">final</text>
+<text x="95" y="256" font-size="13" fill="#1f2937">Φ = 0</text>
+<rect x="193" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="219.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">2</text>
+<rect x="251" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="277.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">5</text>
+<rect x="309" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="335.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">8</text>
+<rect x="367" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="393.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">12</text>
+<rect x="425" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="451.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">16</text>
+<rect x="483" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="509.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">23</text>
+<rect x="541" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="567.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">38</text>
+<rect x="599" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="625.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">56</text>
+<rect x="657" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="683.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">72</text>
+<rect x="715" y="234" width="52" height="36" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="741.0" y="257" font-size="14" text-anchor="middle" fill="#9ca3af">91</text>
+<line x1="480" y1="230" x2="480" y2="274" stroke="#16a34a" stroke-width="4"/>
+<text x="480" y="288" font-size="12" text-anchor="middle" fill="#16a34a">hueco 5: entre 16 y 23</text>
+</svg>
