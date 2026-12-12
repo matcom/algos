@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="220" y="24" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Arreglos que atrapan el atajo (candidatos con contador positivo, sin verificar)</text>
+<text x="208" y="64" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">dos ganadores plantados</text>
+<rect x="220" y="46" width="2" height="28" fill="#9ca3af"/>
+<text x="230" y="66" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">0,0 %</text>
+<text x="208" y="119" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">un ganador plantado</text>
+<rect x="220" y="101" width="219.19" height="28" fill="#dc2626"/>
+<text x="447.19" y="121" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">47,6 %</text>
+<text x="208" y="174" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">binario</text>
+<rect x="220" y="156" width="158.7" height="28" fill="#dc2626"/>
+<text x="386.7" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">34,5 %</text>
+<text x="208" y="229" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">3 símbolos</text>
+<rect x="220" y="211" width="165.715" height="28" fill="#dc2626"/>
+<text x="393.71500000000003" y="231" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">36,0 %</text>
+<text x="208" y="284" font-size="13" fill="#1f2937" text-anchor="end" font-weight="normal">5 símbolos</text>
+<rect x="220" y="266" width="228.96500000000003" height="28" fill="#dc2626"/>
+<text x="456.96500000000003" y="286" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">49,8 %</text>
+<line x1="220" y1="40" x2="220" y2="315" stroke="#1f2937"/>
+</svg>

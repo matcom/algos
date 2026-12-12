@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="30" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Entrada del adversario, n = 5: a1 &lt; b1 &lt; a2 &lt; … &lt; a5 &lt; b5</text>
+<path d="M70,130 Q103.0,84 136,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M136,130 Q169.0,84 202,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M202,130 Q235.0,84 268,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M268,130 Q301.0,84 334,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M334,130 Q367.0,84 400,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M400,130 Q433.0,84 466,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M466,130 Q499.0,84 532,130" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M532,130 Q565.0,84 598,130" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M598,130 Q631.0,84 664,130" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="70" cy="150" r="20" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="70" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">a1</text>
+<circle cx="136" cy="150" r="20" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="136" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">b1</text>
+<circle cx="202" cy="150" r="20" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="202" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">a2</text>
+<circle cx="268" cy="150" r="20" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="268" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">b2</text>
+<circle cx="334" cy="150" r="20" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="334" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">a3</text>
+<circle cx="400" cy="150" r="20" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="400" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">b3</text>
+<circle cx="466" cy="150" r="20" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="466" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">a4</text>
+<circle cx="532" cy="150" r="20" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="532" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">b4</text>
+<circle cx="598" cy="150" r="20" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="598" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">a5</text>
+<circle cx="664" cy="150" r="20" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="664" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">b5</text>
+<text x="40" y="60" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">arcos negros: los 7 pares de vecinos que compara la mezcla optimizada</text>
+<text x="40" y="80" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">arcos rojos: los 2 pares que no compara; a5 no se compara con nada</text>
+<text x="40" y="230" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">salida</text>
+<rect x="166" y="210" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a1</text>
+<rect x="222" y="210" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="246" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b1</text>
+<rect x="278" y="210" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="302" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a2</text>
+<rect x="334" y="210" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="358" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b2</text>
+<rect x="390" y="210" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="414" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a3</text>
+<rect x="446" y="210" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="470" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b3</text>
+<rect x="502" y="210" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="526" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a4</text>
+<rect x="558" y="210" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="582" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b4</text>
+<rect x="614" y="210" width="48" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="638" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b5</text>
+<rect x="670" y="210" width="48" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="694" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a5</text>
+<text x="40" y="275" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">correcta</text>
+<rect x="166" y="255" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a1</text>
+<rect x="222" y="255" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="246" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b1</text>
+<rect x="278" y="255" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="302" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a2</text>
+<rect x="334" y="255" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="358" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b2</text>
+<rect x="390" y="255" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="414" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a3</text>
+<rect x="446" y="255" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="470" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b3</text>
+<rect x="502" y="255" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="526" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a4</text>
+<rect x="558" y="255" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="582" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b4</text>
+<rect x="614" y="255" width="48" height="30" rx="5" fill="white" stroke="#2563eb" stroke-width="1.6"/>
+<text x="638" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">a5</text>
+<rect x="670" y="255" width="48" height="30" rx="5" fill="white" stroke="#16a34a" stroke-width="1.6"/>
+<text x="694" y="275" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">b5</text>
+</svg>

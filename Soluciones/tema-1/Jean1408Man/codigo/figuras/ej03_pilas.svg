@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="34" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Diseño 1: cada nodo guarda (valor, mínimo hasta él)</text>
+<text x="115" y="388" font-size="12" fill="#9ca3af" text-anchor="middle" font-weight="normal">valor</text>
+<text x="195" y="388" font-size="12" fill="#9ca3af" text-anchor="middle" font-weight="normal">mínimo</text>
+<rect x="70" y="316" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="341.0" font-size="15" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="160" y="316" width="70" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="341.0" font-size="15" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="70" y="272" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="297.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="160" y="272" width="70" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="297.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="70" y="228" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="253.0" font-size="15" text-anchor="middle" fill="#1f2937">7</text>
+<rect x="160" y="228" width="70" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="253.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="70" y="184" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="209.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="160" y="184" width="70" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="209.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="70" y="140" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="165.0" font-size="15" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="160" y="140" width="70" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="165.0" font-size="15" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="70" y="96" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="115.0" y="121.0" font-size="15" text-anchor="middle" fill="#1f2937">8</text>
+<rect x="160" y="96" width="70" height="40" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="195.0" y="121.0" font-size="15" text-anchor="middle" fill="#1f2937">2</text>
+<text x="245" y="120" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">← tope: minimo() = 2</text>
+<text x="480" y="34" font-size="14" fill="#16a34a" text-anchor="start" font-weight="bold">Diseño 2: pila P y pila de récords M</text>
+<text x="545" y="388" font-size="13" fill="#9ca3af" text-anchor="middle" font-weight="normal">P</text>
+<text x="705" y="388" font-size="13" fill="#9ca3af" text-anchor="middle" font-weight="normal">M</text>
+<rect x="500" y="316" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="341.0" font-size="15" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="500" y="272" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="297.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="500" y="228" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="253.0" font-size="15" text-anchor="middle" fill="#1f2937">7</text>
+<rect x="500" y="184" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="209.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="500" y="140" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="165.0" font-size="15" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="500" y="96" width="90" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="545.0" y="121.0" font-size="15" text-anchor="middle" fill="#1f2937">8</text>
+<line x1="592" y1="336" x2="658" y2="336" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<rect x="660" y="316" width="90" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="705.0" y="341.0" font-size="15" text-anchor="middle" fill="#1f2937">5</text>
+<line x1="592" y1="292" x2="658" y2="292" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<rect x="660" y="272" width="90" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="705.0" y="297.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<line x1="592" y1="204" x2="658" y2="248" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<rect x="660" y="228" width="90" height="40" rx="5" fill="white" stroke="#ea580c" stroke-width="1.5"/>
+<text x="705.0" y="253.0" font-size="15" text-anchor="middle" fill="#1f2937">3</text>
+<line x1="592" y1="160" x2="658" y2="204" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<rect x="660" y="184" width="90" height="40" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="705.0" y="209.0" font-size="15" text-anchor="middle" fill="#1f2937">2</text>
+<text x="760" y="208" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">← minimo()</text>
+<text x="430.0" y="62" font-size="13" fill="#9ca3af" text-anchor="middle" font-weight="normal">después de apilar 5, 3, 7, 3, 2, 8</text>
+</svg>
