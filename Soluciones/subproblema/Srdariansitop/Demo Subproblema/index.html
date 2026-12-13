@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobertura de horas críticas con saturación</title>
+<meta name="description" content="Maqueta 3D interactiva del problema de cobertura de horas críticas con saturación: reducción desde cobertura de vértices, algoritmo voraz y óptimo exhaustivo.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Cobertura de horas críticas con saturación</h1>
+    <p class="sub">Maqueta interactiva · Diseño y Análisis de Algoritmos</p>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" aria-label="Maqueta 3D">
+    <canvas id="c" tabindex="0" aria-label="Maqueta 3D del barrio. Arrastra para girar, rueda para acercar."></canvas>
+
+    <div class="toolbar" role="toolbar" aria-label="Herramientas">
+      <button class="tool on" data-tool="install" title="Clic en una casa: instalar o quitar el panel">Instalar</button>
+      <button class="tool" data-tool="move" title="Arrastrar casas por el terreno">Mover</button>
+      <button class="tool" data-tool="add" title="Clic en el terreno: casa nueva">+ Casa</button>
+      <button class="tool" data-tool="connect" title="Clic en dos casas: crea una hora entre ellas">Conectar</button>
+      <button class="tool" data-tool="delete" title="Clic en una casa o torre para borrarla">Borrar</button>
+    </div>
+    <div class="viewbar">
+      <button id="btnReset" title="Volver a la vista inicial">Vista</button>
+      <button id="btnAuto" aria-pressed="false" title="Girar automáticamente">Girar</button>
+      <button id="btnLabels" aria-pressed="true" title="Etiquetas de los componentes">Etiquetas</button>
+    </div>
+    <div class="sky-hud" id="skyHud" role="group" aria-label="Horas críticas y reloj">
+      <div class="sky-head">
+        <div class="sky-title"><span>HORAS CRÍTICAS</span><b id="skyRange">—</b></div>
+        <div class="sky-now" id="skyNow">—</div>
+        <div class="sky-clock">
+          <button id="btnPlay" class="mini" aria-pressed="false" title="Reproducir el día">▶</button>
+          <button id="btnSpeed" class="mini" title="Velocidad del día">1×</button>
+          <span id="clockTxt" class="clock">09:30</span>
+          <span id="phaseTxt" class="phase">Mañana</span>
+          <button id="btnHud" class="mini" aria-expanded="true" title="Reducir o ampliar el banner">&#9652;</button>
+        </div>
+      </div>
+      <div class="track">
+        <div class="bands" id="bands"></div>
+        <input id="timeRange" type="range" min="0" max="24" step="0.05" value="9.5" aria-label="Hora del día">
+      </div>
+      <div class="ticks"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+      <div class="chips" id="hourChips"></div>
+      <div class="hud-edit" id="hudEdit"></div>
+    </div>
+    <div class="hint" id="hint">Arrastra para girar · rueda para acercar · arrastra el sol por su órbita para cambiar la hora</div>
+    <div id="tip" class="tip" hidden></div>
+    <div id="toast" class="toast" hidden></div>
+  </section>
+
+  <aside class="panel">
+    <div class="budget">
+      <label for="kRange">Presupuesto <b>k</b> = <span id="kVal">2</span> instalaciones</label>
+      <input id="kRange" type="range" min="0" max="3" step="1" value="2">
+    </div>
+
+    <div id="tabBody" class="body"></div>
+    <div id="stats" class="stats" aria-live="polite"></div>
+    <div id="inspector" class="inspector"></div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p>Las demostraciones completas están en los PDF del proyecto (paso 1: NP-completitud, paso 2: aproximación). Esta página las ilustra, no las sustituye.</p>
+</footer>
+
+<script src="js/model.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
