@@ -1,262 +1,228 @@
 
-# Árbol binario de búsqueda óptimo: evaluación de dos estrategias golosas
+```markdown
+# (a) Contraejemplos
 
-Consideramos claves ordenadas:
+Utilizamos la recurrencia estándar del ABB óptimo. Para un intervalo de claves $i..j$:
 
-\[
-k_1<k_2<\cdots<k_n
-\]
+$$c(i,j)=w(i,j)+\min_{i\le k\le j} \left(c(i,k-1)+c(k+1,j)\right),$$
 
-con frecuencias de búsqueda exitosas \(f_1,\ldots,f_n\).
+donde
 
-El costo de un árbol es:
+$$w(i,j)=\sum_{t=i}^{j}f_t,$$
 
-\[
-C(T)=\sum_{i=1}^{n}f_i\cdot profundidad_T(k_i)
-\]
+con $c(i,i)=f_i$ y $c(i,j)=0$ si $i>j$.
 
-Tomamos la profundidad de la raíz igual a 1.
+El costo de un árbol cuya raíz está forzada a ser $k$ es:
 
-Para calcular el óptimo utilizamos la recurrencia:
+$$w(i,j)+c(i,k-1)+c(k+1,j).$$
 
-\[
-C[i,j]=
-\min_{i\leq r\leq j}
-\left(C[i,r-1]+C[r+1,j]\right)
-+\sum_{m=i}^{j}f_m
-\]
+## Regla (i): raíz = clave más buscada
 
-con:
+Consideremos las frecuencias:
 
-\[
-C[i,i-1]=0
-\]
+$$(f_1,f_2,f_3,f_4)=(11,1,10,9).$$
+
+Todas son distintas. La clave más buscada es la 1, por lo que el algoritmo goloso la selecciona como raíz. Luego, en el intervalo $\{2,3,4\}$, la clave más buscada es la 3.
+
+El árbol goloso es:
+
+```text
+        1
+         \
+          3
+         / \
+        2   4
+
+```
+
+Su costo es:
+
+$$\begin{aligned} C_{\text{goloso}} &=11+2\cdot10+3\cdot1+3\cdot9\\ &=11+20+3+27\\ &=\boxed{61}. \end{aligned}$$
+
+Ahora calculamos el costo óptimo mediante la recurrencia:
+
+$$c(1,2)=13,\qquad c(2,3)=12,\qquad c(3,4)=28,$$
+
+$$c(1,3)=34,\qquad c(2,4)=30.$$
+
+Para el intervalo completo:
+
+$$w(1,4)=11+1+10+9=31.$$
+
+Evaluamos las cuatro posibles raíces:
+
+$$\begin{aligned} c(1,4) =31+\min\{& c(2,4),\\ &c(1,1)+c(3,4),\\ &c(1,2)+c(4,4),\\ &c(1,3)\}. \end{aligned}$$
+
+Sustituyendo:
+
+$$\begin{aligned} c(1,4) &=31+\min\{30,\;11+28,\;13+9,\;34\}\\ &=31+\min\{30,39,22,34\}\\ &=31+22\\ &=\boxed{53}. \end{aligned}$$
+
+El mínimo se alcanza con la raíz 3. El árbol óptimo es:
+
+```text
+        3
+       / \
+      1   4
+       \
+        2
+
+```
+
+Su costo es:
+
+$$\begin{aligned} C_{\text{óptimo}} &=10+2\cdot11+3\cdot1+2\cdot9\\ &=10+22+3+18\\ &=\boxed{53}. \end{aligned}$$
+
+Por tanto, el algoritmo goloso obtiene un costo de 61, mientras que el óptimo es 53. Esto demuestra que la regla (i) no siempre produce un ABB óptimo.
 
 ---
 
-## (a) Contraejemplos para las dos reglas golosas
+## Regla (ii): raíz que minimiza el peso del subárbol más pesado
 
-### Regla (i): elegir la clave más buscada
+Consideremos ahora las frecuencias:
 
-Consideramos tres claves con frecuencias:
+$$(f_1,f_2,f_3,f_4)=(6,2,5,1).$$
 
-\[
-\boxed{f=(10,9,8)}
-\]
-
-Todas las frecuencias son distintas.
-
-**Árbol construido por el goloso:**
-
-La clave más buscada es \(k_1\), por lo que se coloca en la raíz. Aplicando recursivamente la misma regla, \(k_2\) queda como raíz del subárbol derecho y \(k_3\) como su hijo derecho.
-
-El árbol es una cadena:
-
-\[
-k_1\rightarrow k_2\rightarrow k_3
-\]
-
-Su costo es:
-
-\[
-C_G=10(1)+9(2)+8(3)
-\]
-
-\[
-\boxed{C_G=52}
-\]
-
-**Cálculo del óptimo:**
-
-Para intervalos de dos claves:
-
-\[
-C[1,2]=19+\min(9,10)=28
-\]
-
-\[
-C[2,3]=17+\min(8,9)=25
-\]
-
-Para las tres claves, cuya suma de frecuencias es 27, evaluamos las posibles raíces:
-
-\[
-r=1:\quad 25+27=52
-\]
-
-\[
-r=2:\quad 10+8+27=45
-\]
-
-\[
-r=3:\quad 28+27=55
-\]
-
-Por tanto, el árbol óptimo tiene \(k_2\) como raíz, con \(k_1\) a la izquierda y \(k_3\) a la derecha.
-
-Su costo es:
-
-\[
-\boxed{C^*=45}
-\]
-
-Como:
-
-\[
-45<52
-\]
-
-la regla (i) no produce siempre un árbol óptimo.
-
-### Regla (ii): elegir la clave que minimiza el peso del subárbol más pesado
-
-Consideramos cuatro claves con frecuencias:
-
-\[
-\boxed{f=(2,10,3,14)}
-\]
-
-Todas son distintas.
-
-Para cada posible raíz calculamos:
-
-\[
-G(r)=\max\left(
-\sum_{i<r}f_i,\sum_{i>r}f_i
-\right)
-\]
-
-Los resultados son:
+Todas son distintas. Para determinar la raíz, calculamos el peso del subárbol más pesado para cada posible elección:
 
 | Raíz | Peso izquierdo | Peso derecho | Máximo |
-|---|---:|---:|---:|
-| \(k_1\) | 0 | 27 | 27 |
-| \(k_2\) | 2 | 17 | 17 |
-| \(k_3\) | 12 | 14 | 14 |
-| \(k_4\) | 15 | 0 | 15 |
+| --- | --- | --- | --- |
+| 1 | 0 | 8 | 8 |
+| 2 | 6 | 6 | 6 |
+| 3 | 8 | 1 | 8 |
+| 4 | 13 | 0 | 13 |
 
-No existen empates y el goloso elige \(k_3\).
+El mínimo único es 6, por lo que el algoritmo goloso elige la clave 2 como raíz.
 
-En el subárbol izquierdo, formado por \(k_1,k_2\), las puntuaciones son:
+En el intervalo $\{3,4\}$, las frecuencias son 5 y 1. Si elegimos la clave 3 como raíz, el subárbol más pesado tiene peso 1; si elegimos la clave 4, tiene peso 5. Por tanto, el algoritmo elige la clave 3.
 
-\[
-G(k_1)=10,\qquad G(k_2)=2
-\]
+El árbol goloso es:
 
-Por tanto, elige \(k_2\). El subárbol derecho contiene únicamente \(k_4\).
+```text
+        2
+       / \
+      1   3
+           \
+            4
 
-El árbol resultante tiene \(k_3\) como raíz, \(k_2\) como hijo izquierdo, \(k_1\) como hijo izquierdo de \(k_2\) y \(k_4\) como hijo derecho de \(k_3\).
+```
 
 Su costo es:
 
-\[
-C_G=3(1)+10(2)+14(2)+2(3)
-\]
+$$\begin{aligned} C_{\text{goloso}} &=2+2\cdot6+2\cdot5+3\cdot1\\ &=2+12+10+3\\ &=\boxed{27}. \end{aligned}$$
 
-\[
-\boxed{C_G=57}
-\]
+Ahora calculamos el óptimo mediante la recurrencia.
 
-**Cálculo del óptimo mediante la recurrencia:**
+Para los intervalos de dos claves:
 
-Los costos para intervalos de una clave son:
+$$c(1,2)=10,$$
 
-\[
-C[1,1]=2,\quad C[2,2]=10,\quad
-C[3,3]=3,\quad C[4,4]=14
-\]
+$$c(2,3)=9,$$
 
-Para intervalos de dos claves:
+$$c(3,4)=7.$$
 
-\[
-C[1,2]=12+\min(10,2)=14
-\]
+Para los intervalos de tres claves:
 
-\[
-C[2,3]=13+\min(3,10)=16
-\]
+$$c(1,3)=13+\min\{9,\;6+5,\;10\}=22,$$
 
-\[
-C[3,4]=17+\min(14,3)=20
-\]
+$$c(2,4)=8+\min\{7,\;2+1,\;9\}=11.$$
 
-Para intervalos de tres claves:
+Finalmente:
 
-\[
-C[1,3]=15+\min(16,5,14)=20
-\]
+$$w(1,4)=6+2+5+1=14.$$
 
-\[
-C[2,4]=27+\min(20,24,16)=43
-\]
+Evaluamos las cuatro posibles raíces:
 
-Finalmente, para las cuatro claves, la suma de frecuencias es 29:
+$$\begin{aligned} c(1,4)=14+\min\{& c(2,4),\\ &c(1,1)+c(3,4),\\ &c(1,2)+c(4,4),\\ &c(1,3)\}. \end{aligned}$$
 
-\[
-r=1:\quad 43+29=72
-\]
+Sustituyendo:
 
-\[
-r=2:\quad 2+20+29=51
-\]
+$$\begin{aligned} c(1,4) &=14+\min\{11,\;6+7,\;10+1,\;22\}\\ &=14+\min\{11,13,11,22\}\\ &=14+11\\ &=\boxed{25}. \end{aligned}$$
 
-\[
-r=3:\quad 14+14+29=57
-\]
+El mínimo se alcanza con la raíz 1 o la raíz 3. Por ejemplo, con raíz 3 obtenemos el árbol:
 
-\[
-r=4:\quad 20+29=49
-\]
+```text
+        3
+       / \
+      1   4
+       \
+        2
 
-El costo mínimo es:
+```
 
-\[
-\boxed{C^*=49}
-\]
+Su costo es:
 
-El árbol óptimo tiene \(k_4\) como raíz y \(k_2\) como raíz de su subárbol izquierdo, con \(k_1\) y \(k_3\) como hijos de \(k_2\).
+$$\begin{aligned} C_{\text{óptimo}} &=5+2\cdot6+3\cdot2+2\cdot1\\ &=5+12+6+2\\ &=\boxed{25}. \end{aligned}$$
 
-Como:
-
-\[
-49<57
-\]
-
-la regla (ii) tampoco garantiza un árbol óptimo.
+Por tanto, el algoritmo goloso obtiene un costo de 27, mientras que el óptimo es 25. Esto demuestra que la regla (ii) tampoco garantiza un ABB óptimo.
 
 ---
 
-## (b) El argumento de intercambio para la regla (i)
+# (b) El intercambio que no se puede escribir
 
-Intentemos adaptar el argumento de intercambio utilizado para demostrar la optimalidad de algunos algoritmos golosos.
+La regla (i) intenta imitar el argumento de intercambio utilizado en el capítulo 9: tomar un árbol óptimo y modificarlo para que su raíz sea la clave más buscada, sin aumentar el costo.
 
-Supongamos que tenemos un árbol binario de búsqueda óptimo cuya raíz es \(k_r\), mientras que la clave más buscada \(k_m\), con \(f_m>f_r\), está a profundidad \(d>1\).
+El paso que no se puede justificar es el siguiente lema:
 
-La idea sería intercambiar ambas claves para colocar \(k_m\) en la raíz.
+> Si en un ABB óptimo la raíz es $r$ y $m$ es la clave más buscada, entonces podemos cambiar la raíz por $m$ sin aumentar el costo.
 
-En un problema de ordenación o planificación, un intercambio puede analizarse comparando únicamente las contribuciones de los dos elementos intercambiados, suponiendo que las posiciones de los demás permanecen iguales.
+En un ABB, a diferencia de un problema de ordenamiento lineal, las claves no son elementos intercambiables de manera independiente. Si $m<r$, la clave $m$ pertenece al subárbol izquierdo de $r$. Para colocarla como raíz es necesario reorganizar los subárboles, haciendo que algunos nodos cambien de profundidad.
 
-En este caso, ese razonamiento falla.
+Por tanto, no se mueven únicamente las claves $m$ y $r$: también pueden cambiar de profundidad otros nodos y subárboles.
 
-Si intercambiamos directamente las etiquetas de la raíz y de \(k_m\), podemos violar la propiedad de orden del árbol binario de búsqueda.
+El único dato que proporciona la regla es que $f_m\geq f_r$. Sin embargo, esto no garantiza que el ahorro obtenido al subir la clave más buscada compense el incremento de costo producido por las demás claves que bajan de profundidad.
 
-Si, en cambio, utilizamos rotaciones para llevar \(k_m\) a la raíz y conservar la propiedad de orden, también modificamos las posiciones y profundidades de otros nodos y subárboles.
+Podemos observarlo en el primer contraejemplo. El árbol óptimo tiene raíz 3:
 
-Por tanto, no podemos afirmar que el cambio total de costo sea simplemente:
+```text
+        3
+       / \
+      1   4
+       \
+        2
 
-\[
-\Delta C=(f_r-f_m)(d-1)
-\]
+```
 
-El cambio real incluye las variaciones de profundidad de todas las claves afectadas:
+Su costo es:
 
-\[
-\Delta C=
-f_r\Delta d_r+
-f_m\Delta d_m+
-\sum_{i\neq r,m}f_i\Delta d_i
-\]
+$$C_{\text{óptimo}}=53.$$
 
-Los términos adicionales no tienen por qué ser nulos ni negativos.
+La clave más buscada es la 1. Para colocarla como raíz, podemos realizar una rotación derecha:
 
-**Conclusión:** El paso que no puede escribirse es el intercambio que supone que podemos colocar la clave más buscada en la raíz sin violar la propiedad BST ni modificar desfavorablemente las profundidades de las demás claves. Por tanto, el argumento de intercambio clásico no se puede aplicar directamente para demostrar la optimalidad de la regla (i).
+```text
+        1
+         \
+          3
+         / \
+        2   4
+
+```
+
+Analicemos cómo cambian las profundidades:
+
+| Clave | Frecuencia | Profundidad original | Nueva profundidad |
+| --- | --- | --- | --- |
+| 1 | 11 | 2 | 1 |
+| 2 | 1 | 3 | 3 |
+| 3 | 10 | 1 | 2 |
+| 4 | 9 | 2 | 3 |
+
+La clave 1 sube un nivel, produciendo un ahorro de:
+
+$$-11.$$
+
+Sin embargo, la clave 3 baja un nivel, aumentando el costo en 10, y la clave 4 también baja un nivel, aumentando el costo en 9.
+
+El cambio total es:
+
+$$\Delta C=-11+10+9=8.$$
+
+Por tanto, el nuevo costo es:
+
+$$C_{\text{nuevo}}=53+8=\boxed{61}.$$
+
+Así, colocar como raíz la clave más buscada aumenta el costo, en lugar de reducirlo.
+
+Esto demuestra que el argumento de intercambio falla porque no podemos garantizar que el ahorro obtenido al subir una clave compense el aumento provocado por los nodos que deben bajar de profundidad.
+
+En consecuencia, no existe una justificación general para afirmar que elegir la clave más buscada como raíz conduce a un ABB óptimo.
+

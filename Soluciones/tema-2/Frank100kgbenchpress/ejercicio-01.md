@@ -1,474 +1,273 @@
-# Ejercicio: Evaluación de polinomios en un cuerpo finito (Schwartz-Zippel)
+## Solución
 
-Sean:
+Sean
 
-\[
+$$
 P(x)=(1+2x+3x^2)(4+5x)
-\]
+$$
 
-y:
+y
 
-\[
-Q(x)=6+10x+23x^2+15x^3
-\]
+$$
+Q(x)=6+10x+23x^2+15x^3.
+$$
 
-Trabajamos en el cuerpo finito \(\mathbb Z_{17}\), ya que 17 es primo.
+Desarrollando el producto:
 
----
+$$
+P(x)=4+13x+22x^2+15x^3.
+$$
 
-## (a) Evaluación en \(r=4\) en \(\mathbb Z_{17}\)
+Por tanto, la afirmación propuesta consiste en comprobar si $P(x)=Q(x)$.
 
-Calculamos ambos polinomios sustituyendo \(x=4\) y reduciendo los resultados módulo 17.
+Trabajando en $\mathbb{Z}_{17}$, tenemos:
 
-**Lado izquierdo:**
+$$
+P(x)\equiv 4+13x+5x^2+15x^3\pmod{17}.
+$$
 
-\[
-P(4)=(1+2(4)+3(4^2))(4+5(4))
-\]
+La diferencia entre ambos polinomios es:
 
-\[
-P(4)=(1+8+48)(4+20)
-\]
+$$
+\begin{aligned}
+P(x)-Q(x)
+&=-2+3x-x^2\\
+&\equiv 15+3x+16x^2\pmod{17}.
+\end{aligned}
+$$
 
-\[
-P(4)=57\cdot24
-\]
+### (a) Comprobación en $r=4$
 
-Reducimos módulo 17:
+Evaluamos ambos lados en $r=4$.
 
-\[
-57\equiv6\pmod{17}
-\]
+Para el lado izquierdo:
 
-\[
-24\equiv7\pmod{17}
-\]
+$$
+\begin{aligned}
+P(4)
+&=(1+2(4)+3(4)^2)(4+5(4))\\
+&=(1+8+48)(4+20)\\
+&=57\cdot 24\\
+&=1368\\
+&\equiv 8\pmod{17}.
+\end{aligned}
+$$
 
-Por tanto:
+Para el lado derecho:
 
-\[
-P(4)\equiv6\cdot7=42\equiv8\pmod{17}
-\]
+$$
+\begin{aligned}
+Q(4)
+&=6+10(4)+23(4)^2+15(4)^3\\
+&=6+40+368+960\\
+&=1374\\
+&\equiv 14\pmod{17}.
+\end{aligned}
+$$
 
-**Lado derecho:**
+Como
 
-\[
-Q(4)=6+10(4)+23(4^2)+15(4^3)
-\]
+$$
+P(4)\not\equiv Q(4)\pmod{17},
+$$
 
-Reducimos los coeficientes módulo 17:
+la comprobación devuelve «no», detectando que la afirmación es falsa.
 
-\[
-Q(4)\equiv6+40+6(16)-2(64)\pmod{17}
-\]
+### (b) Valores de $r$ para los que la comprobación dice «sí»
 
-Como:
+La comprobación devuelve «sí» cuando:
 
-\[
-40\equiv6,\quad16\equiv-1,\quad64\equiv-4
-\]
+$$
+P(r)-Q(r)\equiv 0\pmod{17}.
+$$
 
-obtenemos:
+Sustituyendo la diferencia obtenida:
 
-\[
-Q(4)\equiv6+6-6+8
-\]
+$$
+-2+3r-r^2=0.
+$$
 
-\[
-\boxed{Q(4)\equiv14\pmod{17}}
-\]
+Reordenando y factorizando:
 
-**Conclusión:**
+$$
+\begin{aligned}
+r^2-3r+2&=0\\
+(r-1)(r-2)&=0.
+\end{aligned}
+$$
 
-Como:
+Por tanto, los únicos valores que hacen que la comprobación devuelva «sí» son:
 
-\[
-P(4)\not\equiv Q(4)\pmod{17}
-\]
+$$
+\boxed{r=1,\; 2}.
+$$
 
-el test devuelve **NO**. La igualdad propuesta queda refutada.
+Como hay 17 elementos en $\mathbb{Z}_{17}$, la probabilidad de que la comprobación dé un falso positivo es:
 
----
+$$
+\boxed{\frac{2}{17}}.
+$$
 
-## (b) Raíces del error en \(\mathbb Z_{17}\) y comparación con la cota
+Según la cota del capítulo 7, un polinomio no nulo de grado $d$ sobre un campo con $p$ elementos tiene como máximo $d$ raíces distintas. Por tanto, la probabilidad de error está acotada por:
 
-Para determinar cuándo el test podría equivocarse, calculamos el polinomio diferencia:
+$$
+\frac{d}{p}=\frac{2}{17}.
+$$
 
-\[
-D(x)=Q(x)-P(x)
-\]
+En este caso, la probabilidad observada alcanza exactamente la cota teórica.
 
-Primero expandimos el producto:
+### (c) Construcción de un polinomio cúbico distinto que pase la comprobación con la mayor probabilidad posible
 
-\[
-P(x)=(1+2x+3x^2)(4+5x)
-\]
+Queremos construir un polinomio $C(x)$, de grado 3 y distinto de $P(x)$ en $\mathbb{Z}_{17}[x]$, tal que la comprobación pase para el mayor número posible de valores de $r$.
 
-\[
-P(x)=4+(5+8)x+(10+12)x^2+15x^3
-\]
+Para conseguirlo, buscamos que la diferencia $P(x)-C(x)$ tenga tres raíces distintas. Tomamos:
 
-Por tanto:
-
-\[
-P(x)=4+13x+22x^2+15x^3
-\]
-
-Ahora calculamos la diferencia:
-
-\[
-D(x)=
-(6-4)+(10-13)x+(23-22)x^2
-+(15-15)x^3
-\]
-
-Simplificando:
-
-\[
-\boxed{D(x)=x^2-3x+2}
-\]
-
-El test devuelve **SÍ** cuando:
-
-\[
-D(r)\equiv0\pmod{17}
-\]
-
-Buscamos las raíces:
-
-\[
-x^2-3x+2\equiv0\pmod{17}
-\]
-
-Factorizamos:
-
-\[
-(x-1)(x-2)\equiv0\pmod{17}
-\]
-
-Como \(\mathbb Z_{17}\) es un cuerpo, no tiene divisores de cero. Por tanto, las únicas raíces son:
-
-\[
-\boxed{r\in\{1,2\}}
-\]
-
-### Comparación con la cota de Schwartz-Zippel
-
-El lema de Schwartz-Zippel establece que, para un polinomio no nulo de grado a lo sumo \(d\) sobre un cuerpo finito \(F\), la probabilidad de que se anule al evaluar en un elemento elegido uniformemente de \(F\) está acotada por:
-
-\[
-P(D(r)=0)\leq\frac{d}{|F|}
-\]
-
-En nuestro problema:
-
-\[
-|F|=17
-\]
-
-Aunque los polinomios originales tienen grado 3, su diferencia tiene grado 2:
-
-\[
-d=\deg(D)=2
-\]
-
-Por tanto, la cota más precisa es:
-
-\[
-P(\text{falso positivo})\leq\frac2{17}
-\]
-
-Como hemos encontrado exactamente dos raíces, la probabilidad real es:
-
-\[
-\boxed{P(\text{falso positivo})=\frac2{17}\approx11.76\%}
-\]
-
-Si utilizáramos solamente la cota general basada en el grado máximo 3, obtendríamos:
-
-\[
-\frac3{17}\approx17.65\%
-\]
-
-La probabilidad real es menor porque los términos cúbicos de los dos polinomios se cancelan al calcular la diferencia, reduciendo su grado efectivo a 2.
-
----
-
-## (c) Polinomio óptimo para engañar al test y puntos ciegos módulo 17
-
-### 1. Construcción de un polinomio que maximiza el error
-
-Queremos construir un polinomio falso \(\widetilde Q(x)\), de grado 3, que maximice la probabilidad de que el test acepte incorrectamente la igualdad:
-
-\[
-\widetilde Q(x)=P(x)
-\]
-
-Para conseguirlo, necesitamos que la diferencia:
-
-\[
-D(x)=\widetilde Q(x)-P(x)
-\]
-
-tenga tres raíces distintas en \(\mathbb Z_{17}\).
-
-Elegimos:
-
-\[
-D(x)=x(x-1)(x-2)
-\]
+$$
+P(x)-C(x)=x(x-1)(x-2).
+$$
 
 Desarrollando:
 
-\[
-D(x)=x^3-3x^2+2x
-\]
+$$
+P(x)-C(x)=x^3-3x^2+2x.
+$$
 
-Definimos:
+Despejando $C(x)$:
 
-\[
-\widetilde Q(x)=P(x)+D(x)
-\]
+$$
+\begin{aligned}
+C(x)
+&=P(x)-x(x-1)(x-2)\\
+&=4+13x+22x^2+15x^3\\
+&\quad -(x^3-3x^2+2x)\\
+&=4+11x+25x^2+14x^3.
+\end{aligned}
+$$
 
-Sustituyendo la expresión expandida de \(P(x)\):
+Trabajando en $\mathbb{Z}_{17}$, obtenemos:
 
-\[
-\widetilde Q(x)=
-(4+13x+22x^2+15x^3)
-+(x^3-3x^2+2x)
-\]
+$$
+\boxed{C(x)=4+11x+8x^2+14x^3}.
+$$
 
-Agrupando términos:
+Este polinomio es distinto de $P(x)$ y tiene grado 3.
 
-\[
-\boxed{\widetilde Q(x)=4+15x+19x^2+16x^3}
-\]
+La comprobación pasa cuando:
 
-Reduciendo los coeficientes módulo 17:
+$$
+P(r)-C(r)=r(r-1)(r-2)\equiv 0\pmod{17}.
+$$
 
-\[
-\boxed{\widetilde Q(x)=4+15x+2x^2+16x^3}
-\]
+Esto sucede exactamente para:
 
-Esta construcción cumple las siguientes propiedades:
+$$
+r=0,\; 1,\; 2.
+$$
 
-- Tiene grado 3.
-- Es distinto de \(P(x)\) en \(\mathbb Z_{17}[x]\).
-- La diferencia tiene exactamente tres raíces:
+Por tanto, la probabilidad de que la comprobación dé «sí» es:
 
-\[
-D(x)=0
-\iff x\in\{0,1,2\}
-\]
+$$
+\boxed{\frac{3}{17}}.
+$$
 
-Por tanto, el test puede aceptar incorrectamente la igualdad en exactamente tres de los 17 posibles valores de evaluación.
+Un polinomio no nulo de grado 3 sobre un campo no puede tener más de tres raíces distintas. Por tanto, no es posible conseguir una probabilidad mayor.
 
-La probabilidad de falso positivo es:
+La cota teórica es:
 
-\[
-\boxed{P(\text{error})=\frac3{17}}
-\]
+$$
+\frac{d}{p}=\frac{3}{17}.
+$$
 
-**Conclusión:** Sí, se alcanza la cota de Schwartz-Zippel. Este es un caso óptimo para un polinomio diferencia no nulo de grado 3 sobre \(\mathbb Z_{17}\).
+En consecuencia, la cota también se alcanza en este caso.
 
-### 2. Afirmaciones falsas invisibles módulo 17
+#### Afirmaciones falsas sobre los enteros que la comprobación módulo 17 nunca detecta
 
-Existe un problema adicional: el test puede no detectar determinadas afirmaciones falsas con probabilidad del 100 %.
+La comprobación no puede detectar diferencias entre polinomios que se anulan para todos los elementos de $\mathbb{Z}_{17}$.
 
-Supongamos que la diferencia entre los polinomios es:
+Esto puede suceder de dos maneras:
 
-\[
-Q(x)-P(x)=17K(x)
-\]
+1. Cuando la diferencia entre los polinomios tiene todos sus coeficientes múltiplos de 17. Por ejemplo:
 
-donde:
+$$
+P(x)\quad\text{y}\quad P(x)+17x^2
+$$
 
-\[
-K(x)\in\mathbb Z[x],\qquad K(x)\neq0
-\]
+son polinomios distintos sobre los enteros, pero idénticos módulo 17.
 
-Entonces, al reducir los coeficientes módulo 17:
+2. Cuando la diferencia, reducida módulo 17, es múltiplo de $x^{17}-x$. Esto se debe a que todos los elementos de $\mathbb{Z}_{17}$ satisfacen:
 
-\[
-Q(x)-P(x)\equiv0\pmod{17}
-\]
+$$
+r^{17}=r.
+$$
 
-El polinomio diferencia se convierte en el polinomio cero dentro de \(\mathbb Z_{17}[x]\).
+Por ejemplo, la afirmación $x^{17}=x$ es falsa como igualdad de polinomios sobre los enteros, pero pasa la comprobación para todos los valores de $r\in\mathbb{Z}_{17}$.
 
-Por tanto:
+En general, si la diferencia de dos polinomios tiene una reducción módulo 17 divisible por $x^{17}-x$, la comprobación nunca podrá distinguirlos.
 
-\[
-Q(r)\equiv P(r)\pmod{17}
-\]
+### (d) Número de rondas independientes necesarias para reducir el error por debajo de $10^{-6}$
 
-para los 17 valores posibles de \(r\).
+Para la afirmación original, la diferencia entre los polinomios tiene grado 2. Según la cota, la probabilidad de error en una ronda es como máximo:
 
-Esto significa que el test siempre acepta la igualdad, aunque los polinomios originales sean diferentes en \(\mathbb Z[x]\).
+$$
+\frac{2}{17}.
+$$
 
-**Ejemplo:**
+Si realizamos $k$ rondas independientes, escogiendo un nuevo valor aleatorio de $r$ en cada una, la probabilidad de que todas las comprobaciones den un falso positivo queda acotada por:
 
-El producto correcto es:
+$$
+\left(\frac{2}{17}\right)^k.
+$$
 
-\[
-P(x)=4+13x+22x^2+15x^3
-\]
+Queremos que:
 
-Pero supongamos que alguien afirma que el resultado es:
-
-\[
-Q'(x)=21+13x+22x^2+15x^3
-\]
-
-La diferencia es:
-
-\[
-Q'(x)-P(x)=17
-\]
-
-Por tanto:
-
-\[
-Q'(x)\equiv P(x)\pmod{17}
-\]
-
-para cualquier valor de evaluación.
-
-El test no detectará el error, independientemente del valor de \(r\).
-
-**Advertencia:** La cota de Schwartz-Zippel exige que el polinomio diferencia sea no nulo en el cuerpo utilizado. Si todos sus coeficientes son múltiplos de 17, esa hipótesis no se cumple y no podemos aplicar la cota.
-
----
-
-## (d) Rondas independientes frente a reutilización de \(r\)
-
-Queremos reducir la probabilidad de falso positivo por debajo de:
-
-\[
-10^{-6}
-\]
-
-### 1. Rondas independientes
-
-Si elegimos un nuevo valor \(r_i\) uniformemente al azar e independientemente en cada ronda, la probabilidad de aceptar incorrectamente en todas las rondas se multiplica.
-
-Utilizando la cota general para polinomios diferencia de grado máximo 3:
-
-\[
-P(\text{error})\leq
-\left(\frac3{17}\right)^k
-\]
-
-Queremos encontrar el menor entero \(k\) que satisfaga:
-
-\[
-\left(\frac3{17}\right)^k<10^{-6}
-\]
-
-Tomando logaritmos:
-
-\[
-k\log_{10}\left(\frac3{17}\right)<-6
-\]
-
-Despejando:
-
-\[
-k>\frac{6}{\log_{10}(17/3)}
-\]
-
-Calculando:
-
-\[
-k>\frac6{0.7533}
-\]
-
-\[
-k>7.96
-\]
-
-Por tanto, necesitamos:
-
-\[
-\boxed{k=8\text{ rondas independientes}}
-\]
+$$
+\left(\frac{2}{17}\right)^k<10^{-6}.
+$$
 
 Comprobamos:
 
-\[
-\left(\frac3{17}\right)^8
-\approx9.40\times10^{-7}
-\]
+$$
+\left(\frac{2}{17}\right)^6
+\approx 2.65\cdot 10^{-6}>10^{-6},
+$$
 
-Y efectivamente:
+mientras que:
 
-\[
-9.40\times10^{-7}<10^{-6}
-\]
+$$
+\left(\frac{2}{17}\right)^7
+\approx 3.12\cdot 10^{-7}<10^{-6}.
+$$
 
-**Precisión para el ejemplo concreto del apartado (b):**
+Por tanto, para la afirmación original hacen falta:
 
-Como allí la diferencia tiene grado 2 y exactamente dos raíces, podemos utilizar la probabilidad real:
+$$
+\boxed{k=7\text{ rondas independientes}.}
+$$
 
-\[
-P(\text{error})=\frac2{17}
-\]
+Si aplicamos el mismo razonamiento al polinomio cúbico construido en el apartado (c), la cota de error por ronda es $3/17$. En ese caso:
 
-En ese caso necesitamos:
+$$
+\left(\frac{3}{17}\right)^7
+\approx 5.33\cdot 10^{-6}>10^{-6},
+$$
 
-\[
-\left(\frac2{17}\right)^k<10^{-6}
-\]
+$$
+\left(\frac{3}{17}\right)^8
+\approx 9.40\cdot 10^{-7}<10^{-6}.
+$$
 
-Tomando logaritmos:
+Por tanto, para el caso cúbico serían necesarias:
 
-\[
-k>\frac6{\log_{10}(17/2)}
-\]
+$$
+\boxed{k=8\text{ rondas independientes}.}
+$$
 
-\[
-k>6.46
-\]
+#### ¿Qué sucede si todas las rondas utilizan el mismo valor de $r$?
 
-Por tanto, bastan:
+En ese caso no se consigue reducir la probabilidad de error, porque las comprobaciones no son independientes.
 
-\[
-\boxed{k=7\text{ rondas independientes}}
-\]
+Si el valor elegido hace que los dos polinomios coincidan módulo 17, todas las rondas devolverán «sí». Si no coinciden, todas devolverán «no».
 
-Así, ocho rondas proporcionan la garantía general para grado 3, mientras que siete son suficientes para el polinomio concreto del apartado (b).
+Por tanto, repetir la comprobación utilizando el mismo $r$ mantiene la probabilidad de error original: $2/17$ para la afirmación del ejercicio o $3/17$ para el ejemplo cúbico.
 
-### 2. Reutilización del mismo valor \(r\)
-
-Supongamos que todas las rondas utilizan el mismo valor aleatorio \(r\).
-
-En ese caso, todas las evaluaciones son idénticas:
-
-\[
-P(r)\stackrel{?}{=}Q(r)
-\]
-
-Si el test acepta en la primera ronda, también aceptará en todas las siguientes.
-
-Si rechaza en la primera ronda, también rechazará en todas las siguientes.
-
-Por tanto, repetir la misma evaluación no aporta información adicional.
-
-La probabilidad de falso positivo permanece igual que en una sola ronda:
-
-- Para el polinomio del apartado (b):
-
-  \[
-  \boxed{\frac2{17}}
-  \]
-
-- Para el polinomio construido en el apartado (c):
-
-  \[
-  \boxed{\frac3{17}}
-  \]
-
-En consecuencia, reutilizar el mismo \(r\) no permite reducir la probabilidad de error por muchas veces que repitamos el test.
-
-**Conclusión:** La reducción exponencial de la probabilidad de falso positivo requiere valores de evaluación elegidos de manera independiente en cada ronda.
-
----
+Para reducir la probabilidad de error es imprescindible elegir un nuevo valor aleatorio e independiente de $r$ en cada ronda.

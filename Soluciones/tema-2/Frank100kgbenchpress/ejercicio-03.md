@@ -1,457 +1,288 @@
-# Ejercicio: Conversión de algoritmos Monte Carlo y Las Vegas
+```markdown
+## (a) Transformar un algoritmo Monte Carlo en uno Las Vegas mediante un verificador
 
-## (a) Construcción de un algoritmo Las Vegas y cota de tiempo esperado
+Dado un algoritmo Monte Carlo $M$ y un verificador determinista exacto $V$, podemos construir un algoritmo Las Vegas repitiendo ejecuciones de $M$ hasta obtener un resultado aceptado por $V$.
 
-Supongamos que tenemos:
+```text
+LasVegas(x):
+    repetir:
+        y = M(x)                 # corrida nueva, monedas frescas
+        si V(x, y) = acepta:
+            devolver y
 
-- Un algoritmo aleatorizado \(M(x)\) que produce una solución candidata en tiempo \(T\).
-- Un verificador determinista \(V(x,y)\) que determina si la solución candidata \(y\) es correcta en tiempo \(T'\).
-- Una probabilidad de éxito de \(M\) de al menos \(p>0\).
+```
 
-El verificador debe cumplir:
+Suponemos que:
 
-\[
-V(x,y)=\text{verdadero}
-\iff y\text{ es una solución correcta para }x
-\]
+* Cada ejecución de $M$ termina en un tiempo máximo $T$.
+* El verificador $V$ termina en un tiempo máximo $T'$.
+* Para toda entrada $x$, $M$ produce un resultado correcto con probabilidad al menos $p>0$.
+* Las ejecuciones de $M$ utilizan monedas aleatorias nuevas e independientes.
+* $V$ es determinista y exacto: acepta si y solo si el objeto proporcionado es correcto.
 
-### Algoritmo Las Vegas \(L(x)\)
+### Correctitud
 
-Construimos el siguiente algoritmo:
+Si $V$ acepta un resultado $y$, entonces $y$ es correcto, porque el verificador es determinista y exacto. Por tanto, el algoritmo nunca devuelve un objeto incorrecto.
 
-1. Ejecutar \(y\leftarrow M(x)\).
-2. Ejecutar el verificador determinista \(V(x,y)\).
-3. Si el verificador devuelve verdadero, retornar \(y\) y terminar.
-4. Si devuelve falso, repetir desde el paso 1, utilizando nuevos bits aleatorios independientes.
+### Tiempo esperado
 
-De esta manera, el algoritmo nunca devuelve una solución incorrecta. Si termina, su respuesta está garantizada.
+Para una entrada fija $x$, cada iteración tiene una probabilidad de éxito de al menos $p$. Como las ejecuciones son independientes, también lo son los intentos.
 
-### Requisito de independencia
+Sea $N$ el número de intentos hasta obtener el primer resultado aceptado. Entonces:
 
-Las ejecuciones sucesivas de \(M(x)\) deben utilizar cadenas de bits aleatorios independientes.
+$$\Pr[N>t]\leq (1-p)^t.$$
 
-Esto garantiza que la probabilidad de éxito de un nuevo intento sigue siendo al menos \(p\), independientemente de los resultados anteriores.
+Utilizando la fórmula de la cola para la esperanza de una variable aleatoria entera positiva:
 
-Si reutilizamos los mismos bits aleatorios, un fallo inicial podría repetirse indefinidamente.
-
-### Demostración del tiempo esperado
-
-Sea \(N\) el número de iteraciones necesarias hasta obtener una respuesta correcta.
-
-En cada iteración existe una probabilidad de éxito \(q\geq p\).
-
-Por la independencia de las ejecuciones, \(N\) sigue una distribución geométrica de parámetro \(q\).
+$$\mathbb{E}[N]
+=\sum_{t\geq 0}\Pr[N>t].$$
 
 Por tanto:
 
-\[
-E[N]=\frac1q
-\]
+$$\begin{aligned}
+\mathbb{E}[N]
+&\leq \sum_{t\geq 0}(1-p)^t\\
+&=\frac{1}{1-(1-p)}\\
+&=\frac{1}{p}.
+\end{aligned}$$
 
-Como \(q\geq p\):
+Cada intento cuesta como máximo $T+T'$, por lo que:
 
-\[
-\boxed{E[N]\leq\frac1p}
-\]
+$$\begin{aligned}
+\mathbb{E}[\text{tiempo}]
+&\leq (T+T')\mathbb{E}[N]\\
+&\leq (T+T')\frac{1}{p}.
+\end{aligned}$$
 
-Cada iteración cuesta como máximo:
+En conclusión:
 
-\[
-T+T'
-\]
+$$\boxed{\mathbb{E}[\text{tiempo}]\leq\frac{T+T'}{p}}.$$
 
-Por tanto, el tiempo total esperado satisface:
+Como $p>0$, el algoritmo termina con probabilidad 1. Por tanto, se obtiene un algoritmo Las Vegas.
 
-\[
-E[T_L]\leq E[N](T+T')
-\]
+### Condiciones necesarias
 
-Finalmente:
+Las ejecuciones de $M$ deben utilizar monedas aleatorias nuevas e independientes en cada intento; la probabilidad de éxito $p$ debe estar garantizada para toda entrada; y el verificador debe ser determinista y exacto.
 
-\[
-\boxed{
-E[T_L]\leq\frac{T+T'}p
-}
-\]
-
-Hemos construido un algoritmo Las Vegas: nunca devuelve una respuesta incorrecta y su tiempo esperado está acotado por la expresión anterior.
+Si $V$ acepta objetos incorrectos, se pierde la garantía Las Vegas. Si rechaza objetos correctos, también cambia la probabilidad de éxito y deja de ser válido el análisis anterior.
 
 ---
 
-## (b) ¿Por qué no se puede aplicar directamente a Freivalds?
+## (b) Por qué no se aplica directamente a Freivalds
 
-El algoritmo de Freivalds verifica si una multiplicación de matrices es correcta:
+El algoritmo de Freivalds es un algoritmo Monte Carlo de decisión: comprueba si dos matrices cumplen $AB=C$, devolviendo «sí» o «no».
 
-\[
-AB=C
-\]
+El problema es que no proporciona un objeto que permita verificar determinísticamente y de manera eficiente el resultado «sí».
 
-Su funcionamiento es probabilístico y presenta **error unilateral**.
+* Si Freivalds devuelve «no», puede proporcionar un vector $r$ que cumple:
 
-Sus propiedades son:
+$$A(Br)\neq Cr.$$
 
-- Si \(AB=C\), siempre responde SÍ.
-- Si \(AB\neq C\), puede responder SÍ por error con probabilidad como máximo \(1/2\).
-- Si \(AB\neq C\), responde NO con probabilidad de al menos \(1/2\).
+Este vector constituye un testigo de que $AB\neq C$, y se puede verificar determinísticamente en $O(n^2)$, mediante las multiplicaciones de matrices por vectores.
 
-El problema para aplicar la construcción del apartado (a) es que no disponemos de un verificador determinista rápido que certifique las respuestas positivas de Freivalds.
+* Si Freivalds devuelve «sí», el resultado no necesariamente es correcto, porque existe una probabilidad de falso positivo. El objeto que se tendría que verificar es la afirmación $AB=C$.
 
-### 1. No existe un certificado positivo rápido en la construcción habitual
+Verificar esta igualdad de manera determinista y exacta requiere comprobar el producto matricial. Con el algoritmo escolar, esto cuesta:
 
-Si Freivalds responde SÍ, no sabemos con certeza si:
+$$O(n^3).$$
 
-\[
-AB=C
-\]
+No se dispone, en el planteamiento usual, de un verificador determinista exacto de coste $O(n^2)$ para este resultado.
 
-Para verificarlo determinísticamente, habría que calcular el producto matricial exacto y compararlo con \(C\).
+Por tanto, no se puede aplicar directamente la transformación del apartado (a) con un verificador barato para ambos resultados.
 
-Esto requiere, mediante la multiplicación clásica:
+Si permitimos un verificador que recalcule el producto matricial, la construcción del apartado (a) funciona, pero su tiempo esperado queda dominado por:
 
-\[
-O(n^3)
-\]
+$$O\left(\frac{n^3}{p}\right).$$
 
-operaciones, o el costo de un algoritmo determinista de multiplicación matricial más rápido.
+Esto resulta peor que calcular directamente $AB$ una sola vez.
 
-Si ya disponemos de un procedimiento determinista para calcular y verificar el producto, utilizar Freivalds repetidamente para obtener la misma respuesta no proporciona una ventaja.
-
-### 2. El error unilateral tiene la dirección problemática
-
-Si Freivalds responde NO, sabemos con certeza que:
-
-\[
-AB\neq C
-\]
-
-Pero si responde SÍ, todavía existe la posibilidad de que la igualdad sea falsa.
-
-Por tanto, no podemos aceptar directamente las respuestas positivas como soluciones verificadas.
-
-Si repetimos Freivalds hasta obtener una respuesta NO, el algoritmo podría no terminar cuando \(AB=C\), porque en ese caso siempre responderá SÍ.
-
-**Conclusión:** No podemos convertir directamente Freivalds en un algoritmo Las Vegas mediante la construcción del apartado (a), porque no tenemos un verificador determinista eficiente que certifique las respuestas positivas.
+La transformación Monte Carlo a Las Vegas requiere un verificador determinista exacto y suficientemente eficiente. Freivalds no dispone de uno de estas características para verificar el resultado «sí».
 
 ---
 
-## (c) Aplicación a la contracción de Karger
+## (c) Aplicar la transformación a Karger utilizando el verificador basado en $n-1$ flujos máximos
 
-Consideremos un grafo no dirigido con:
+Una ejecución del algoritmo de contracción de Karger tiene una probabilidad de encontrar el corte mínimo global de al menos:
 
-- \(n\) vértices.
-- \(m\) aristas.
+$$p\geq\frac{2}{n(n-1)}.$$
 
-El algoritmo básico de contracción de Karger encuentra un corte mínimo global con probabilidad de éxito de al menos:
+Para verificar si el corte encontrado es realmente mínimo, podemos calcular el corte mínimo global mediante $n-1$ flujos máximos.
 
-\[
-\boxed{p=\frac{2}{n(n-1)}}
-\]
+### Construcción del verificador
 
-Su tiempo de ejecución depende de la implementación. Supongamos que utilizamos una implementación con:
+Fijamos un vértice $s$ de grado mínimo $\delta$ y calculamos un flujo máximo entre $s$ y cada uno de los otros $n-1$ vértices.
 
-\[
-T_K=O(n^2)
-\]
+El mínimo de estos valores de flujo es precisamente el corte mínimo global:
 
-También puede expresarse como \(O(m)\) utilizando una implementación apropiada.
+$$\lambda(G)=\min_{t\neq s}\lambda(s,t).$$
 
-### Construcción del verificador determinista
+Esto se debe a que todo corte que separa $s$ de algún vértice $t$ es también un corte global, por lo que:
 
-Para aplicar el apartado (a), necesitamos verificar si el corte encontrado por Karger es realmente mínimo.
+$$\lambda(G)\leq\lambda(s,t).$$
 
-Podemos construir un verificador determinista calculando el valor del corte mínimo global.
+Por otro lado, si tomamos un corte mínimo global, como $s$ pertenece a uno de sus lados, podemos elegir un vértice $t$ del otro lado. El corte mínimo entre $s$ y $t$ no puede ser mayor que ese corte global. Por tanto:
 
-Una posibilidad es fijar un vértice \(s\) y calcular los cortes mínimos entre \(s\) y cada uno de los otros \(n-1\) vértices mediante problemas de flujo máximo.
+$$\min_{t\neq s}\lambda(s,t)\leq\lambda(G).$$
 
-Para un grafo no dirigido, el mínimo de estos cortes \(s-t\) coincide con el corte mínimo global.
+De ambas desigualdades se obtiene la igualdad.
 
-Si \(T_{\text{flujo}}\) representa el costo de una ejecución de flujo máximo, entonces:
+### Costo del verificador
 
-\[
-\boxed{T_V=O(nT_{\text{flujo}})}
-\]
+Suponiendo un grafo no ponderado, con capacidades unitarias por arista, el algoritmo de Ford-Fulkerson tiene un costo de:
 
-El verificador compara el tamaño del corte devuelto por Karger con el valor mínimo calculado.
+$$O(m|f^*|),$$
 
-Si coinciden, acepta el corte candidato.
+donde $|f^*|$ es el valor del flujo máximo.
 
-### Costo esperado del algoritmo Las Vegas
+Como el grado de $s$ es $\delta$, el valor de cualquier flujo que sale de $s$ está acotado por:
 
-Aplicamos la cota obtenida en el apartado (a):
+$$|f^*|\leq\delta.$$
 
-\[
-E[T_L]\leq\frac{T_K+T_V}{p}
-\]
+Por tanto, cada cálculo de flujo máximo cuesta:
+
+$$O(m\delta).$$
+
+Como realizamos $n-1$ cálculos:
+
+$$T'=O(nm\delta).$$
+
+Además, el grado mínimo no puede superar el grado promedio:
+
+$$\delta\leq\frac{2m}{n}.$$
 
 Sustituyendo:
 
-\[
-E[T_L]
-=
-O\left(
-\frac{n^2+nT_{\text{flujo}}}{1/n^2}
-\right)
-\]
+$$\begin{aligned}
+T'
+&=O\left(nm\frac{2m}{n}\right)\\
+&=O(2m^2)\\
+&=\boxed{O(m^2)}.
+\end{aligned}$$
+
+El verificador calcula el corte mínimo global y acepta el resultado de Karger si el valor del corte encontrado coincide con el valor mínimo calculado.
+
+### Aplicación de la transformación
+
+Construimos un algoritmo Las Vegas que ejecuta Karger hasta que el verificador acepte el corte obtenido.
+
+Aplicando el resultado del apartado (a):
+
+$$\mathbb{E}[\text{tiempo}]
+\leq\frac{T+T'}{p}.$$
+
+Utilizando la cota de Karger:
+
+$$\begin{aligned}
+\mathbb{E}[\text{tiempo}]
+&\leq (T+O(m^2))\frac{n(n-1)}{2}\\
+&=O(n^2T+n^2m^2).
+\end{aligned}$$
 
 Por tanto:
 
-\[
-\boxed{
-E[T_L]=O(n^4+n^3T_{\text{flujo}})
-}
-\]
+$$\boxed{\mathbb{E}[\text{tiempo}]
+=O(n^2T+n^2m^2)}.$$
 
-Si suponemos un algoritmo de flujo máximo con:
+Si $T=O(m\alpha(n))$, obtenemos:
 
-\[
-T_{\text{flujo}}=O(n^3)
-\]
+$$O(n^2m\alpha(n)+n^2m^2)
+=O(n^2m^2).$$
 
-obtenemos:
+Si $T=O(n^2)$, como el grafo es conexo y $m\geq n-1$, también obtenemos:
 
-\[
-\boxed{E[T_L]=O(n^6)}
-\]
+$$O(n^4+n^2m^2)=O(n^2m^2).$$
 
-En el caso de Edmonds-Karp:
+### ¿Por qué no tiene sentido esta transformación?
 
-\[
-T_{\text{flujo}}=O(nm^2)
-\]
+Aunque la construcción es correcta, el verificador ya resuelve exactamente el problema original: calcula el corte mínimo global en $O(m^2)$.
 
-Por tanto:
+Por tanto, podríamos ejecutar directamente el verificador una sola vez y devolver el corte mínimo.
 
-\[
-\boxed{E[T_L]=O(n^4m^2+n^4)}
-\]
+En cambio, la transformación hace que se ejecute Karger y se invoque el verificador repetidamente, con un costo esperado acotado por $O(n^2m^2)$.
 
-Para grafos conectados con \(m\geq n-1\), el primer término domina y podemos expresar:
-
-\[
-\boxed{E[T_L]=O(n^4m^2)}
-\]
-
-### ¿Por qué no tiene sentido esta construcción?
-
-Aunque la conversión es matemáticamente válida, resulta poco útil por dos razones.
-
-**1. Redundancia del verificador:**
-
-El verificador ya calcula el valor del corte mínimo global de forma determinista.
-
-Por tanto, una vez realizado ese cálculo, podemos devolver directamente el corte mínimo que hemos obtenido mediante el procedimiento determinista.
-
-No tiene sentido volver a ejecutar Karger hasta conseguir por azar un resultado que ya podemos calcular exactamente.
-
-**2. Costo innecesario:**
-
-La conversión multiplica el costo de cada intento por el inverso de la probabilidad de éxito:
-
-\[
-\frac1p=\Theta(n^2)
-\]
-
-Esto introduce un factor cuadrático adicional.
-
-En consecuencia, la construcción no consigue una ventaja respecto a utilizar directamente el algoritmo determinista de corte mínimo.
+Así, la transformación Monte Carlo a Las Vegas es válida, pero resulta completamente innecesaria en este caso, porque el propio verificador ya proporciona una solución determinista y más eficiente.
 
 ---
 
-## (d) Relación con el ejercicio 7 del capítulo 8: Las Vegas → Monte Carlo → Las Vegas
+## (d) Aplicar la transformación al algoritmo Monte Carlo construido en el ejercicio 7 del capítulo 8
 
-El ejercicio 7 del capítulo 8 estudia la conversión de un algoritmo Las Vegas en uno Monte Carlo mediante truncamiento del tiempo de ejecución y la desigualdad de Markov.
+El ejercicio 7 del capítulo 8 plantea la transformación contraria: dado un algoritmo Las Vegas $A$ con tiempo esperado $T$, construir un algoritmo Monte Carlo $M_k$.
 
-Supongamos que tenemos un algoritmo Las Vegas \(A\), cuyo tiempo de ejecución es una variable aleatoria \(X\), con:
+Para ello, se ejecutan $k$ copias independientes de $A$, limitando cada ejecución a $2T$ pasos, y se devuelve la primera respuesta que termine.
 
-\[
-E[X]=\mu
-\]
+Si ninguna de las $k$ ejecuciones termina dentro de su límite, el algoritmo devuelve una respuesta arbitraria.
 
-Como \(A\) siempre devuelve una respuesta correcta, podemos construir un algoritmo Monte Carlo truncando su ejecución.
+Como el tiempo esperado de $A$ es $T$, por la desigualdad de Markov:
 
-### 1. Conversión de Las Vegas a Monte Carlo
+$$\Pr[\text{una ejecución de }A\text{ tarda más de }2T]
+\leq\frac{T}{2T}
+=\frac{1}{2}.$$
 
-Elegimos un tiempo límite:
+Por tanto, cada copia tiene una probabilidad de fallar por tiempo de como máximo $1/2$.
 
-\[
-T=c\mu
-\]
+Como las $k$ ejecuciones son independientes:
 
-donde \(c>1\).
+$$\Pr[\text{todas las copias fallan}]
+\leq\left(\frac{1}{2}\right)^k.$$
 
-Aplicando la desigualdad de Markov:
-
-\[
-P(X\geq T)\leq\frac{\mu}{T}
-\]
-
-Sustituyendo \(T=c\mu\):
-
-\[
-P(X\geq c\mu)\leq\frac1c
-\]
+Si alguna ejecución termina, su respuesta es correcta, porque $A$ es un algoritmo Las Vegas.
 
 Por tanto:
 
-\[
-P(X<c\mu)\geq1-\frac1c
-\]
+$$\Pr[M_k\text{ falla}]\leq 2^{-k}.$$
 
-Construimos el algoritmo \(M\):
+El tiempo máximo de $M_k$ es:
 
-1. Ejecuta \(A\) durante un máximo de \(c\mu\) unidades de tiempo.
-2. Si \(A\) termina, devuelve su respuesta exacta.
-3. Si no termina dentro del límite, devuelve un símbolo especial de fallo \(\bot\).
+$$T_{M_k}\leq 2kT.$$
 
-Como \(A\) nunca produce respuestas incorrectas, todas las respuestas diferentes de \(\bot\) son correctas.
+Así, $M_k$ es un algoritmo Monte Carlo con probabilidad de éxito al menos:
 
-La probabilidad de obtener una respuesta válida es:
+$$p_k\geq 1-2^{-k}.$$
 
-\[
-\boxed{p\geq1-\frac1c}
-\]
+### Aplicación de la transformación del apartado (a)
 
-Para \(c=2\):
+Suponiendo que existe un verificador determinista exacto $V$ para el problema original, cuyo costo es $T'$, podemos aplicar la transformación del apartado (a): repetir $M_k$ hasta que el verificador acepte.
 
-\[
-T=2\mu
-\]
+El tiempo esperado del nuevo algoritmo Las Vegas queda acotado por:
 
-y:
-
-\[
-\boxed{p\geq\frac12}
-\]
-
-### 2. Conversión de Monte Carlo nuevamente a Las Vegas
-
-Ahora aplicamos la construcción del apartado (a).
-
-El verificador determinista es muy sencillo:
-
-\[
-V(x,y)=
-\begin{cases}
-\text{verdadero},&y\neq\bot\\
-\text{falso},&y=\bot
-\end{cases}
-\]
-
-Esto es válido porque cualquier respuesta obtenida cuando \(A\) termina es necesariamente correcta.
-
-Si el algoritmo devuelve \(\bot\), simplemente reiniciamos la ejecución de \(A\) utilizando nuevos bits aleatorios.
-
-El costo máximo de cada intento es:
-
-\[
-T+T'
-\]
-
-donde \(T'=O(1)\) es el costo de comprobar si el resultado es \(\bot\).
-
-Aplicando la cota del apartado (a):
-
-\[
-E[T_{L'}]\leq\frac{T+T'}p
-\]
-
-Como:
-
-\[
-T=c\mu
-\]
-
-y:
-
-\[
-p\geq1-\frac1c
-\]
-
-obtenemos:
-
-\[
-E[T_{L'}]\leq
-\frac{c\mu+O(1)}{1-\frac1c}
-\]
-
-Simplificando:
-
-\[
-\boxed{
-E[T_{L'}]\leq
-\frac{c^2}{c-1}\mu+O(1)
-}
-\]
-
-Para \(c=2\):
-
-\[
-E[T_{L'}]\leq
-\frac{4}{1}\mu+O(1)
-\]
+$$\begin{aligned}
+\mathbb{E}[\text{tiempo}]
+&\leq\frac{T_{M_k}+T'}{p_k}\\
+&\leq\frac{2kT+T'}{1-2^{-k}}.
+\end{aligned}$$
 
 Por tanto:
 
-\[
-\boxed{E[T_{L'}]\leq4\mu+O(1)}
-\]
+$$\boxed{
+\mathbb{E}[\text{tiempo}]
+\leq\frac{2kT+T'}{1-2^{-k}}
+}.$$
 
-Hemos recuperado un algoritmo Las Vegas con tiempo esperado del mismo orden que el algoritmo original.
+De esta manera:
 
-### 3. ¿Qué aporta el ciclo Las Vegas → Monte Carlo → Las Vegas?
+* Se obtiene un algoritmo Las Vegas correcto.
+* No se reconstruye el algoritmo original $A$; se construye otro algoritmo Las Vegas mediante la combinación de $M_k$ y el verificador.
+* El tiempo esperado puede ser considerablemente mayor que el de $A$.
 
-Aunque recuperamos la misma clase de algoritmo, la distribución del tiempo de ejecución cambia.
+Por ejemplo, para $k=1$:
 
-El algoritmo original \(A\) puede tener una distribución de tiempos con una cola muy pesada: algunas ejecuciones pueden tardar muchísimo más que otras.
+$$\begin{aligned}
+\mathbb{E}[\text{tiempo}]
+&\leq\frac{2T+T'}{1-1/2}\\
+&=\boxed{4T+2T'}.
+\end{aligned}$$
 
-El nuevo algoritmo \(L'\) tiene las siguientes propiedades:
+Si $k$ aumenta, la probabilidad de error de $M_k$ disminuye, pero su tiempo de ejecución aumenta. Para $k$ grande:
 
-- Cada intento está limitado por un tiempo máximo \(T=c\mu\).
-- La probabilidad de éxito de cada intento es al menos \(1-1/c\).
-- Los intentos son independientes.
-- El número de intentos sigue una distribución geométrica.
+$$\frac{2kT+T'}{1-2^{-k}}
+\approx 2kT+T'.$$
 
-Por tanto, la probabilidad de necesitar más de \(k\) intentos está acotada por:
+Si el verificador fuera gratuito, es decir, $T'=0$, la mejor elección para minimizar esta cota es $k=1$, que da un tiempo esperado acotado por $4T$.
 
-\[
-P(N>k)\leq\left(\frac1c\right)^k
-\]
+Cuando $T'>0$, no necesariamente $k=1$ es la mejor elección, ya que aumentar $k$ puede reducir el número esperado de invocaciones del verificador, aunque también aumenta el costo de cada ejecución de $M_k$.
 
-Como cada intento consume como máximo \(T+T'\), también obtenemos una cola exponencial para el tiempo total:
+### Conclusión
 
-\[
-P(T_{L'}>k(T+T'))
-\leq
-\left(\frac1c\right)^k
-\]
+Las transformaciones Las Vegas a Monte Carlo y Monte Carlo a Las Vegas no son inversas. La primera permite convertir un algoritmo Las Vegas en uno Monte Carlo mediante truncamiento, mientras que la segunda necesita un verificador determinista exacto para garantizar que nunca se devuelva una respuesta incorrecta.
 
-Esto garantiza que el nuevo algoritmo tiene momentos finitos y evita las colas pesadas del algoritmo original.
-
-En particular, el número de reinicios tiene varianza finita, incluso cuando el tiempo de ejecución original puede tener varianza infinita.
-
-**Conclusión:** El procedimiento de truncar y reiniciar permite conservar un tiempo esperado del mismo orden y, al mismo tiempo, obtener una distribución de tiempos con una cola exponencial, siempre que dispongamos de una cota conocida para la esperanza original y utilicemos aleatoriedad independiente en cada reinicio.
-
----
-
-## Conclusión general
-
-Los cuatro apartados muestran distintas relaciones entre algoritmos Monte Carlo y Las Vegas:
-
-- **(a)** Un algoritmo Monte Carlo puede convertirse en Las Vegas si sus resultados pueden verificarse determinísticamente en tiempo eficiente.
-- **(b)** Freivalds no permite esta conversión directamente porque sus respuestas positivas no están certificadas.
-- **(c)** Karger puede convertirse formalmente en Las Vegas mediante un verificador determinista del corte mínimo, pero el costo de esa verificación hace que la construcción sea redundante.
-- **(d)** Un algoritmo Las Vegas puede truncarse para obtener uno Monte Carlo y, posteriormente, recuperarse como Las Vegas mediante reinicios independientes.
-
-La idea fundamental es:
-
-\[
-\boxed{
-\text{Verificación determinista}
-+
-\text{éxito probabilístico}
-\Longrightarrow
-\text{algoritmo Las Vegas}
-}
-\]
-
-Y, mediante el truncamiento y los reinicios, podemos conseguir que el algoritmo tenga una distribución de tiempos más controlada sin cambiar el orden de su tiempo esperado.
+Además, la conversión Monte Carlo a Las Vegas introduce un factor de repetición de hasta $1/p$, y puede resultar poco eficiente cuando el verificador es costoso o cuando ya resuelve el problema por sí mismo.
