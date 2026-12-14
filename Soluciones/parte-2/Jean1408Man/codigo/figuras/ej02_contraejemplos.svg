@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Los dos contraejemplos más chicos: cada clave paga f · (profundidad + 1)</text>
+<text x="20" y="58" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">regla (i), f = [2, 3, 4]</text>
+<line x1="470.0" y1="90" x2="370.0" y2="152" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="370.0" y1="152" x2="270.0" y2="214" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="470.0" cy="90" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="470.0" y="95" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">3</text>
+<text x="470.0" y="123" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 4</text>
+<circle cx="370.0" cy="152" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="370.0" y="157" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">2</text>
+<text x="370.0" y="185" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 3</text>
+<circle cx="270.0" cy="214" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="270.0" y="219" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">1</text>
+<text x="270.0" y="247" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 2</text>
+<text x="370.0" y="58" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">goloso</text>
+<text x="370.0" y="278" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">2·3 + 3·2 + 4·1 = 16</text>
+<line x1="720.0" y1="90" x2="620.0" y2="152" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="720.0" y1="90" x2="820.0" y2="152" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="720.0" cy="90" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="720.0" y="95" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">2</text>
+<text x="720.0" y="123" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 3</text>
+<circle cx="620.0" cy="152" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="620.0" y="157" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">1</text>
+<text x="620.0" y="185" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 2</text>
+<circle cx="820.0" cy="152" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="820.0" y="157" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">3</text>
+<text x="820.0" y="185" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 4</text>
+<text x="720.0" y="58" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">óptimo</text>
+<text x="720.0" y="278" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">2·2 + 3·1 + 4·2 = 15</text>
+<text x="20" y="333" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">regla (ii), f = [4, 2, 5]</text>
+<line x1="370.0" y1="365" x2="270.0" y2="427" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="370.0" y1="365" x2="470.0" y2="427" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="370.0" cy="365" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="370.0" y="370" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">2</text>
+<text x="370.0" y="398" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 2</text>
+<circle cx="270.0" cy="427" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="270.0" y="432" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">1</text>
+<text x="270.0" y="460" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 4</text>
+<circle cx="470.0" cy="427" r="17" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="470.0" y="432" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">3</text>
+<text x="470.0" y="460" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 5</text>
+<text x="370.0" y="333" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">goloso</text>
+<text x="370.0" y="553" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">4·2 + 2·1 + 5·2 = 20</text>
+<line x1="820.0" y1="365" x2="620.0" y2="427" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="620.0" y1="427" x2="720.0" y2="489" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="820.0" cy="365" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="820.0" y="370" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">3</text>
+<text x="820.0" y="398" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 5</text>
+<circle cx="620.0" cy="427" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="620.0" y="432" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">1</text>
+<text x="620.0" y="460" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 4</text>
+<circle cx="720.0" cy="489" r="17" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="720.0" y="494" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">2</text>
+<text x="720.0" y="522" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">f = 2</text>
+<text x="720.0" y="333" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">óptimo</text>
+<text x="720.0" y="553" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="normal">4·2 + 2·3 + 5·1 = 19</text>
+<text x="20" y="580" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">En (ii) la raíz 2 deja pesos 4 y 5 (máximo 5); la raíz 3 deja 6 y 0 (máximo 6), pero sube la clave de frecuencia 5.</text>
+</svg>

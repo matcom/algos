@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="108.8" y1="30" x2="108.8" y2="305" stroke="#e5e7eb"/>
+<text x="108.8" y="323" font-size="12" fill="#1f2937" text-anchor="middle">250</text>
+<line x1="229.3" y1="30" x2="229.3" y2="305" stroke="#e5e7eb"/>
+<text x="229.3" y="323" font-size="12" fill="#1f2937" text-anchor="middle">500</text>
+<line x1="349.8" y1="30" x2="349.8" y2="305" stroke="#e5e7eb"/>
+<text x="349.8" y="323" font-size="12" fill="#1f2937" text-anchor="middle">1000</text>
+<line x1="470.2" y1="30" x2="470.2" y2="305" stroke="#e5e7eb"/>
+<text x="470.2" y="323" font-size="12" fill="#1f2937" text-anchor="middle">2000</text>
+<line x1="590.7" y1="30" x2="590.7" y2="305" stroke="#e5e7eb"/>
+<text x="590.7" y="323" font-size="12" fill="#1f2937" text-anchor="middle">4000</text>
+<line x1="711.2" y1="30" x2="711.2" y2="305" stroke="#e5e7eb"/>
+<text x="711.2" y="323" font-size="12" fill="#1f2937" text-anchor="middle">8000</text>
+<line x1="70" y1="305.0" x2="750" y2="305.0" stroke="#e5e7eb"/>
+<text x="62" y="309.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>0</tspan></text>
+<line x1="70" y1="230.7" x2="750" y2="230.7" stroke="#e5e7eb"/>
+<text x="62" y="234.7" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>1</tspan></text>
+<line x1="70" y1="156.3" x2="750" y2="156.3" stroke="#e5e7eb"/>
+<text x="62" y="160.3" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="70" y1="82.0" x2="750" y2="82.0" stroke="#e5e7eb"/>
+<text x="62" y="86.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="70" y1="305" x2="750" y2="305" stroke="#1f2937"/>
+<line x1="70" y1="305" x2="70" y2="30" stroke="#1f2937"/>
+<text x="410.0" y="348" font-size="13" fill="#1f2937" text-anchor="middle">n</text>
+<text x="16" y="167.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 167.5)">comparaciones / n</text>
+<polyline points="108.8,149.2 229.3,126.8 349.8,104.4 470.2,82.0 590.7,59.6 711.2,37.2" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<polyline points="108.8,221.7 229.3,220.5 349.8,219.5 470.2,219.4 590.7,218.8 711.2,220.5" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="108.8" cy="149.2" r="4.5" fill="#dc2626"/>
+<circle cx="108.8" cy="221.7" r="4.5" fill="#16a34a"/>
+<circle cx="229.3" cy="126.8" r="4.5" fill="#dc2626"/>
+<circle cx="229.3" cy="220.5" r="4.5" fill="#16a34a"/>
+<circle cx="349.8" cy="104.4" r="4.5" fill="#dc2626"/>
+<circle cx="349.8" cy="219.5" r="4.5" fill="#16a34a"/>
+<circle cx="470.2" cy="82.0" r="4.5" fill="#dc2626"/>
+<circle cx="470.2" cy="219.4" r="4.5" fill="#16a34a"/>
+<circle cx="590.7" cy="59.6" r="4.5" fill="#dc2626"/>
+<circle cx="590.7" cy="218.8" r="4.5" fill="#16a34a"/>
+<circle cx="711.2" cy="37.2" r="4.5" fill="#dc2626"/>
+<circle cx="711.2" cy="220.5" r="4.5" fill="#16a34a"/>
+<text x="108.8" y="52.4" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">quickselect con pivotes de adversario: crece como n</text>
+<text x="229.3" y="208.5" font-size="13" fill="#16a34a" text-anchor="start" font-weight="normal">híbrido: a lo sumo 14,46 n</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Intentos del envoltorio sobre dos K₄ unidos por 2 puentes (20000 corridas)</text>
+<line x1="70" y1="280" x2="710" y2="280" stroke="#e5e7eb"/>
+<text x="62" y="284" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,00</text>
+<line x1="70" y1="235.0" x2="710" y2="235.0" stroke="#e5e7eb"/>
+<text x="62" y="239.0" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,05</text>
+<line x1="70" y1="190.0" x2="710" y2="190.0" stroke="#e5e7eb"/>
+<text x="62" y="194.0" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,10</text>
+<line x1="70" y1="145.0" x2="710" y2="145.0" stroke="#e5e7eb"/>
+<text x="62" y="149.0" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,15</text>
+<line x1="70" y1="100.0" x2="710" y2="100.0" stroke="#e5e7eb"/>
+<text x="62" y="104.0" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,20</text>
+<line x1="70" y1="55.0" x2="710" y2="55.0" stroke="#e5e7eb"/>
+<text x="62" y="59.0" font-size="11" fill="#9ca3af" text-anchor="end" font-weight="normal">0,25</text>
+<rect x="76" y="84.61000000000001" width="28" height="195.39" fill="#2563eb" opacity="0.8"/>
+<text x="90.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<rect x="116" y="130.06" width="28" height="149.94" fill="#2563eb" opacity="0.8"/>
+<text x="130.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<rect x="156" y="159.805" width="28" height="120.19500000000001" fill="#2563eb" opacity="0.8"/>
+<text x="170.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">3</text>
+<rect x="196" y="185.05" width="28" height="94.95" fill="#2563eb" opacity="0.8"/>
+<text x="210.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">4</text>
+<rect x="236" y="209.8" width="28" height="70.2" fill="#2563eb" opacity="0.8"/>
+<text x="250.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">5</text>
+<rect x="276" y="223.615" width="28" height="56.385" fill="#2563eb" opacity="0.8"/>
+<text x="290.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">6</text>
+<rect x="316" y="232.615" width="28" height="47.385000000000005" fill="#2563eb" opacity="0.8"/>
+<text x="330.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">7</text>
+<rect x="356" y="245.71" width="28" height="34.29" fill="#2563eb" opacity="0.8"/>
+<text x="370.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">8</text>
+<rect x="396" y="252.64" width="28" height="27.36" fill="#2563eb" opacity="0.8"/>
+<text x="410.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">9</text>
+<rect x="436" y="258.355" width="28" height="21.645" fill="#2563eb" opacity="0.8"/>
+<text x="450.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">10</text>
+<rect x="476" y="262.36" width="28" height="17.64" fill="#2563eb" opacity="0.8"/>
+<text x="490.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">11</text>
+<rect x="516" y="265.96" width="28" height="14.04" fill="#2563eb" opacity="0.8"/>
+<text x="530.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">12</text>
+<rect x="556" y="270.55" width="28" height="9.450000000000001" fill="#2563eb" opacity="0.8"/>
+<text x="570.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">13</text>
+<rect x="596" y="271.675" width="28" height="8.325" fill="#2563eb" opacity="0.8"/>
+<text x="610.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">14</text>
+<rect x="636" y="273.205" width="28" height="6.795" fill="#2563eb" opacity="0.8"/>
+<text x="650.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">15</text>
+<rect x="676" y="274.825" width="28" height="5.175" fill="#2563eb" opacity="0.8"/>
+<text x="690.0" y="296" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">16</text>
+<polyline points="90.0,87.47015787447054 130.0,128.65653577322752 170.0,161.0322394113511 210.0,186.48206626041815 250.0,206.48761405907084 290.0,222.2135341251576 330.0,234.57533318279727 370.0,244.2926708838204 410.0,251.93125581433415 450.0,257.9357790218098 490.0,262.6558023346473 530.0,266.36610859942994 570.0,269.28269855377255 610.0,271.57536561538797 650.0,273.3775806465376 690.0,274.7942621494389" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="90.0" cy="87.47015787447054" r="3.5" fill="#ea580c"/>
+<circle cx="130.0" cy="128.65653577322752" r="3.5" fill="#ea580c"/>
+<circle cx="170.0" cy="161.0322394113511" r="3.5" fill="#ea580c"/>
+<circle cx="210.0" cy="186.48206626041815" r="3.5" fill="#ea580c"/>
+<circle cx="250.0" cy="206.48761405907084" r="3.5" fill="#ea580c"/>
+<circle cx="290.0" cy="222.2135341251576" r="3.5" fill="#ea580c"/>
+<circle cx="330.0" cy="234.57533318279727" r="3.5" fill="#ea580c"/>
+<circle cx="370.0" cy="244.2926708838204" r="3.5" fill="#ea580c"/>
+<circle cx="410.0" cy="251.93125581433415" r="3.5" fill="#ea580c"/>
+<circle cx="450.0" cy="257.9357790218098" r="3.5" fill="#ea580c"/>
+<circle cx="490.0" cy="262.6558023346473" r="3.5" fill="#ea580c"/>
+<circle cx="530.0" cy="266.36610859942994" r="3.5" fill="#ea580c"/>
+<circle cx="570.0" cy="269.28269855377255" r="3.5" fill="#ea580c"/>
+<circle cx="610.0" cy="271.57536561538797" r="3.5" fill="#ea580c"/>
+<circle cx="650.0" cy="273.3775806465376" r="3.5" fill="#ea580c"/>
+<circle cx="690.0" cy="274.7942621494389" r="3.5" fill="#ea580c"/>
+<text x="390.0" y="318" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">número de intentos N</text>
+<rect x="390" y="70" width="14" height="14" fill="#2563eb" opacity="0.8"/>
+<text x="412" y="82" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">fracción medida</text>
+<line x1="390" y1="104" x2="404" y2="104" stroke="#ea580c" stroke-width="2.5"/>
+<text x="412" y="108" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">geométrica (1 − p)ᶦ⁻¹ p con p = 1/media = 0,214</text>
+<text x="390" y="132" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">media de N = 4,67; la cota 1/p con p = 2/(n(n−1)) da 28</text>
+</svg>

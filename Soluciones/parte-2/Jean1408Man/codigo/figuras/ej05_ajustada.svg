@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Una instancia donde la cota se alcanza tras la fase 1 y tras la fase 2 (|M*| = 6)</text>
+<text x="30" y="66" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">tras la fase 1: |M| = 3 = (1/2)·6, j = 1</text>
+<line x1="112" y1="100" x2="112" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="174" y1="100" x2="174" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="360" y1="100" x2="112" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="112" y1="100" x2="298" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="174" y1="100" x2="360" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="236" y1="100" x2="50" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="112" y1="100" x2="236" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="360" y1="100" x2="174" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="50" y1="100" x2="112" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="298" y1="100" x2="50" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="236" y1="100" x2="298" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<circle cx="50" cy="100" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="50" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x0</text>
+<circle cx="112" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="112" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x1</text>
+<circle cx="174" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="174" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x2</text>
+<circle cx="236" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="236" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x3</text>
+<circle cx="298" cy="100" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="298" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x4</text>
+<circle cx="360" cy="100" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="360" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x5</text>
+<circle cx="50" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="50" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y0</text>
+<circle cx="112" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="112" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y1</text>
+<circle cx="174" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="174" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y2</text>
+<circle cx="236" cy="210" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="236" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y3</text>
+<circle cx="298" cy="210" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="298" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y4</text>
+<circle cx="360" cy="210" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="360" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y5</text>
+<text x="450" y="66" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">tras la fase 2: |M| = 4 = (2/3)·6, j = 2</text>
+<line x1="532" y1="100" x2="532" y2="210" stroke="#cbd5e1" stroke-width="1.6"/>
+<line x1="594" y1="100" x2="594" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="780" y1="100" x2="532" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="532" y1="100" x2="718" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="594" y1="100" x2="780" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="656" y1="100" x2="470" y2="210" stroke="#2563eb" stroke-width="4"/>
+<line x1="532" y1="100" x2="656" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="780" y1="100" x2="594" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="470" y1="100" x2="532" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="718" y1="100" x2="470" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="656" y1="100" x2="718" y2="210" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<circle cx="470" cy="100" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="470" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x0</text>
+<circle cx="532" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="532" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x1</text>
+<circle cx="594" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="594" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x2</text>
+<circle cx="656" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="656" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x3</text>
+<circle cx="718" cy="100" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="718" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x4</text>
+<circle cx="780" cy="100" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="780" y="105" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x5</text>
+<circle cx="470" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="470" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y0</text>
+<circle cx="532" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="532" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y1</text>
+<circle cx="594" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="594" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y2</text>
+<circle cx="656" cy="210" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="656" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y3</text>
+<circle cx="718" cy="210" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="718" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y4</text>
+<circle cx="780" cy="210" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="780" y="215" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y5</text>
+<text x="20" y="262" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Fase 2: hay cuatro caminos de aumento con j = 1 (naranja, izquierda), pero se tocan; el flujo bloqueante usa uno solo,</text>
+<text x="20" y="280" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">x5 y1 x1 y4, y bloquea a los demás. Quedan dos caminos disjuntos con j = 2 que contienen las cuatro aristas de M (derecha).</text>
+</svg>

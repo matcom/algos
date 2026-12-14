@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="184.5" y1="40" x2="184.5" y2="385" stroke="#e5e7eb"/>
+<text x="184.5" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="472.3" y1="40" x2="472.3" y2="385" stroke="#e5e7eb"/>
+<text x="472.3" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="760.0" y1="40" x2="760.0" y2="385" stroke="#e5e7eb"/>
+<text x="760.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="70.0" y1="40" x2="70.0" y2="385" stroke="#e5e7eb"/>
+<text x="70.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">40</text>
+<line x1="357.7" y1="40" x2="357.7" y2="385" stroke="#e5e7eb"/>
+<text x="357.7" y="403" font-size="12" fill="#1f2937" text-anchor="middle">400</text>
+<line x1="645.5" y1="40" x2="645.5" y2="385" stroke="#e5e7eb"/>
+<text x="645.5" y="403" font-size="12" fill="#1f2937" text-anchor="middle">4000</text>
+<line x1="70" y1="385.0" x2="760" y2="385.0" stroke="#e5e7eb"/>
+<text x="62" y="389.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="70" y1="298.8" x2="760" y2="298.8" stroke="#e5e7eb"/>
+<text x="62" y="302.8" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="70" y1="212.5" x2="760" y2="212.5" stroke="#e5e7eb"/>
+<text x="62" y="216.5" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>5</tspan></text>
+<line x1="70" y1="126.2" x2="760" y2="126.2" stroke="#e5e7eb"/>
+<text x="62" y="130.2" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>6</tspan></text>
+<line x1="70" y1="40.0" x2="760" y2="40.0" stroke="#e5e7eb"/>
+<text x="62" y="44.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>7</tspan></text>
+<line x1="70" y1="385" x2="760" y2="385" stroke="#1f2937"/>
+<line x1="70" y1="385" x2="70" y2="40" stroke="#1f2937"/>
+<text x="415.0" y="428" font-size="13" fill="#1f2937" text-anchor="middle">V (vértices)</text>
+<text x="16" y="212.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 212.5)">operaciones contadas</text>
+<text x="70.0" y="24.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Trabajo contado: Dinic (línea llena) y FIFO con heurísticas (punteada)</text>
+<polyline points="146.9,338.2 310.5,263.8 408.8,219.6 479.3,188.0 579.2,143.2 650.5,111.3" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<polyline points="146.9,366.9 310.5,315.5 408.8,284.8 479.3,263.4 579.2,232.8 650.5,211.1" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+<circle cx="146.9" cy="338.2" r="3.5" fill="#2563eb"/>
+<circle cx="146.9" cy="366.9" r="3.5" fill="#2563eb"/>
+<circle cx="310.5" cy="263.8" r="3.5" fill="#2563eb"/>
+<circle cx="310.5" cy="315.5" r="3.5" fill="#2563eb"/>
+<circle cx="408.8" cy="219.6" r="3.5" fill="#2563eb"/>
+<circle cx="408.8" cy="284.8" r="3.5" fill="#2563eb"/>
+<circle cx="479.3" cy="188.0" r="3.5" fill="#2563eb"/>
+<circle cx="479.3" cy="263.4" r="3.5" fill="#2563eb"/>
+<circle cx="579.2" cy="143.2" r="3.5" fill="#2563eb"/>
+<circle cx="579.2" cy="232.8" r="3.5" fill="#2563eb"/>
+<circle cx="650.5" cy="111.3" r="3.5" fill="#2563eb"/>
+<circle cx="650.5" cy="211.1" r="3.5" fill="#2563eb"/>
+<polyline points="184.5,309.0 271.1,292.4 357.7,257.1 444.4,231.0 531.0,205.2" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<polyline points="184.5,307.3 271.1,291.4 357.7,265.5 444.4,235.3 531.0,204.1" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6,4"/>
+<circle cx="184.5" cy="309.0" r="3.5" fill="#ea580c"/>
+<circle cx="184.5" cy="307.3" r="3.5" fill="#ea580c"/>
+<circle cx="271.1" cy="292.4" r="3.5" fill="#ea580c"/>
+<circle cx="271.1" cy="291.4" r="3.5" fill="#ea580c"/>
+<circle cx="357.7" cy="257.1" r="3.5" fill="#ea580c"/>
+<circle cx="357.7" cy="265.5" r="3.5" fill="#ea580c"/>
+<circle cx="444.4" cy="231.0" r="3.5" fill="#ea580c"/>
+<circle cx="444.4" cy="235.3" r="3.5" fill="#ea580c"/>
+<circle cx="531.0" cy="205.2" r="3.5" fill="#ea580c"/>
+<circle cx="531.0" cy="204.1" r="3.5" fill="#ea580c"/>
+<polyline points="132.6,344.2 231.8,279.3 302.9,225.3 358.4,194.1 403.7,161.4 459.4,138.4" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<polyline points="132.6,339.7 231.8,298.0 302.9,263.4 358.4,222.6 403.7,197.3 459.4,187.0" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4"/>
+<circle cx="132.6" cy="344.2" r="3.5" fill="#16a34a"/>
+<circle cx="132.6" cy="339.7" r="3.5" fill="#16a34a"/>
+<circle cx="231.8" cy="279.3" r="3.5" fill="#16a34a"/>
+<circle cx="231.8" cy="298.0" r="3.5" fill="#16a34a"/>
+<circle cx="302.9" cy="225.3" r="3.5" fill="#16a34a"/>
+<circle cx="302.9" cy="263.4" r="3.5" fill="#16a34a"/>
+<circle cx="358.4" cy="194.1" r="3.5" fill="#16a34a"/>
+<circle cx="358.4" cy="222.6" r="3.5" fill="#16a34a"/>
+<circle cx="403.7" cy="161.4" r="3.5" fill="#16a34a"/>
+<circle cx="403.7" cy="197.3" r="3.5" fill="#16a34a"/>
+<circle cx="459.4" cy="138.4" r="3.5" fill="#16a34a"/>
+<circle cx="459.4" cy="187.0" r="3.5" fill="#16a34a"/>
+<line x1="90" y1="70" x2="120" y2="70" stroke="#2563eb" stroke-width="2.5"/>
+<text x="128" y="74" font-size="12" fill="#1f2937">escaleras bipartitas</text>
+<line x1="90" y1="90" x2="120" y2="90" stroke="#ea580c" stroke-width="2.5"/>
+<text x="128" y="94" font-size="12" fill="#1f2937">embudo</text>
+<line x1="90" y1="110" x2="120" y2="110" stroke="#16a34a" stroke-width="2.5"/>
+<text x="128" y="114" font-size="12" fill="#1f2937">capas al azar</text>
+</svg>

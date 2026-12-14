@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="184.5" y1="40" x2="184.5" y2="385" stroke="#e5e7eb"/>
+<text x="184.5" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="472.3" y1="40" x2="472.3" y2="385" stroke="#e5e7eb"/>
+<text x="472.3" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="760.0" y1="40" x2="760.0" y2="385" stroke="#e5e7eb"/>
+<text x="760.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="70.0" y1="40" x2="70.0" y2="385" stroke="#e5e7eb"/>
+<text x="70.0" y="403" font-size="12" fill="#1f2937" text-anchor="middle">40</text>
+<line x1="357.7" y1="40" x2="357.7" y2="385" stroke="#e5e7eb"/>
+<text x="357.7" y="403" font-size="12" fill="#1f2937" text-anchor="middle">400</text>
+<line x1="645.5" y1="40" x2="645.5" y2="385" stroke="#e5e7eb"/>
+<text x="645.5" y="403" font-size="12" fill="#1f2937" text-anchor="middle">4000</text>
+<line x1="70" y1="385.0" x2="760" y2="385.0" stroke="#e5e7eb"/>
+<text x="62" y="389.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-7</tspan></text>
+<line x1="70" y1="341.9" x2="760" y2="341.9" stroke="#e5e7eb"/>
+<text x="62" y="345.9" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-6</tspan></text>
+<line x1="70" y1="298.8" x2="760" y2="298.8" stroke="#e5e7eb"/>
+<text x="62" y="302.8" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-5</tspan></text>
+<line x1="70" y1="255.6" x2="760" y2="255.6" stroke="#e5e7eb"/>
+<text x="62" y="259.6" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-4</tspan></text>
+<line x1="70" y1="212.5" x2="760" y2="212.5" stroke="#e5e7eb"/>
+<text x="62" y="216.5" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-3</tspan></text>
+<line x1="70" y1="169.4" x2="760" y2="169.4" stroke="#e5e7eb"/>
+<text x="62" y="173.4" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-2</tspan></text>
+<line x1="70" y1="126.2" x2="760" y2="126.2" stroke="#e5e7eb"/>
+<text x="62" y="130.2" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>-1</tspan></text>
+<line x1="70" y1="83.1" x2="760" y2="83.1" stroke="#e5e7eb"/>
+<text x="62" y="87.1" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>0</tspan></text>
+<line x1="70" y1="40.0" x2="760" y2="40.0" stroke="#e5e7eb"/>
+<text x="62" y="44.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>1</tspan></text>
+<line x1="70" y1="385" x2="760" y2="385" stroke="#1f2937"/>
+<line x1="70" y1="385" x2="70" y2="40" stroke="#1f2937"/>
+<text x="415.0" y="428" font-size="13" fill="#1f2937" text-anchor="middle">V (vértices)</text>
+<text x="16" y="212.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 212.5)">medido / cota</text>
+<text x="70.0" y="24.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Lo medido dividido entre la cota que se aplica</text>
+<polyline points="146.9,62.7 310.5,63.1 408.8,63.4 479.3,63.5 579.2,63.7 650.5,63.8" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<polyline points="146.9,183.6 310.5,220.8 408.8,243.2 479.3,259.2 579.2,281.8 650.5,298.0" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2,3"/>
+<polyline points="146.9,186.5 310.5,234.4 408.8,263.3 479.3,284.3 579.2,313.9 650.5,335.1" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+<polyline points="184.5,201.6 271.1,232.2 357.7,253.5 444.4,279.4 531.0,305.5" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="2,3"/>
+<polyline points="184.5,173.7 271.1,204.6 357.7,230.6 444.4,254.5 531.0,277.8" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6,4"/>
+<polyline points="132.6,193.6 231.8,212.8 302.9,224.1 358.4,237.7 403.7,245.0 459.4,263.1" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="2,3"/>
+<polyline points="132.6,166.5 231.8,190.3 302.9,205.0 358.4,209.5 403.7,217.2 459.4,237.1" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4"/>
+<line x1="430" y1="108" x2="460" y2="108" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="468" y="112" font-size="12" fill="#1f2937">Dinic / (E √V), solo escaleras</text>
+<line x1="430" y1="128" x2="460" y2="128" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="2,3"/>
+<text x="468" y="132" font-size="12" fill="#1f2937">Dinic / (V² E)</text>
+<line x1="430" y1="148" x2="460" y2="148" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="6,4"/>
+<text x="468" y="152" font-size="12" fill="#1f2937">FIFO / V³</text>
+<line x1="90" y1="300" x2="120" y2="300" stroke="#2563eb" stroke-width="2.5"/>
+<text x="128" y="304" font-size="12" fill="#1f2937">escaleras</text>
+<line x1="90" y1="320" x2="120" y2="320" stroke="#ea580c" stroke-width="2.5"/>
+<text x="128" y="324" font-size="12" fill="#1f2937">embudo</text>
+<line x1="90" y1="340" x2="120" y2="340" stroke="#16a34a" stroke-width="2.5"/>
+<text x="128" y="344" font-size="12" fill="#1f2937">capas</text>
+<text x="650.5" y="53.8" font-size="12" fill="#2563eb" text-anchor="end" font-weight="normal">≈ 2,8: constante</text>
+</svg>

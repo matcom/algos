@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="262" viewBox="0 0 560 262" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Escalera con m = 5, tras la fase 1: |M| = 4, |M*| = 5</text>
+<line x1="60" y1="70" x2="60" y2="180" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="155" y1="70" x2="60" y2="180" stroke="#2563eb" stroke-width="4"/>
+<line x1="155" y1="70" x2="155" y2="180" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="250" y1="70" x2="155" y2="180" stroke="#2563eb" stroke-width="4"/>
+<line x1="250" y1="70" x2="250" y2="180" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="345" y1="70" x2="250" y2="180" stroke="#2563eb" stroke-width="4"/>
+<line x1="345" y1="70" x2="345" y2="180" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="440" y1="70" x2="345" y2="180" stroke="#2563eb" stroke-width="4"/>
+<line x1="440" y1="70" x2="440" y2="180" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+<circle cx="60" cy="70" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="60" y="75" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x0</text>
+<circle cx="155" cy="70" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="155" y="75" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x1</text>
+<circle cx="250" cy="70" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="250" y="75" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x2</text>
+<circle cx="345" cy="70" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="345" y="75" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x3</text>
+<circle cx="440" cy="70" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="440" y="75" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">x4</text>
+<circle cx="60" cy="180" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="60" y="185" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y0</text>
+<circle cx="155" cy="180" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="155" y="185" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y1</text>
+<circle cx="250" cy="180" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="250" y="185" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y2</text>
+<circle cx="345" cy="180" r="15" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="345" y="185" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y3</text>
+<circle cx="440" cy="180" r="15" fill="white" stroke="#ea580c" stroke-width="2.2"/>
+<text x="440" y="185" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">y4</text>
+<text x="20" y="225" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Azul: M. Naranja punteado: el único camino de aumento, x0 y0 x1 … y4, con j = 4 aristas de M.</text>
+<text x="20" y="245" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Vértices con borde naranja: libres. |M| = 4 = j/(j+1) · |M*|: la cota de (b) se alcanza.</text>
+</svg>

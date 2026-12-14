@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="24" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Comparaciones / n con n = 10⁵ (media de 30 corridas para los aleatorios)</text>
+<line x1="70" y1="280.0" x2="760" y2="280.0" stroke="#e5e7eb"/>
+<text x="62" y="284.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">0</text>
+<line x1="70" y1="239.4" x2="760" y2="239.4" stroke="#e5e7eb"/>
+<text x="62" y="243.38356435623456" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">2</text>
+<line x1="70" y1="198.8" x2="760" y2="198.8" stroke="#e5e7eb"/>
+<text x="62" y="202.76712871246914" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">4</text>
+<line x1="70" y1="158.2" x2="760" y2="158.2" stroke="#e5e7eb"/>
+<text x="62" y="162.15069306870373" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">6</text>
+<line x1="70" y1="117.5" x2="760" y2="117.5" stroke="#e5e7eb"/>
+<text x="62" y="121.53425742493829" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">8</text>
+<line x1="70" y1="76.9" x2="760" y2="76.9" stroke="#e5e7eb"/>
+<text x="62" y="80.91782178117285" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">10</text>
+<rect x="90.0" y="208.6" width="52" height="71.4" fill="#2563eb"/>
+<text x="116.0" y="202.59606243964652" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">3,52</text>
+<rect x="152.0" y="80.0" width="52" height="200.0" fill="#ea580c"/>
+<text x="178.0" y="74.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">9,85</text>
+<rect x="214.0" y="212.7" width="52" height="67.3" fill="#16a34a"/>
+<text x="240.0" y="206.67028356026074" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">3,32</text>
+<text x="178.0" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">al azar</text>
+<rect x="313.33333333333337" y="210.6" width="52" height="69.4" fill="#2563eb"/>
+<text x="339.33333333333337" y="204.58954417866627" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">3,42</text>
+<rect x="375.33333333333337" y="128.2" width="52" height="151.8" fill="#ea580c"/>
+<text x="401.33333333333337" y="122.23079883390213" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">7,47</text>
+<rect x="437.33333333333337" y="209.7" width="52" height="70.3" fill="#16a34a"/>
+<text x="463.33333333333337" y="203.73054041183036" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">3,46</text>
+<text x="401.33333333333337" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">ordenada</text>
+<rect x="536.6666666666667" y="259.7" width="52" height="20.3" fill="#2563eb"/>
+<text x="562.6666666666667" y="253.6919852602955" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">1,00</text>
+<rect x="598.6666666666667" y="208.9" width="52" height="71.1" fill="#ea580c"/>
+<text x="624.6666666666667" y="202.92184686994517" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">3,50</text>
+<rect x="660.6666666666667" y="259.7" width="52" height="20.3" fill="#16a34a"/>
+<text x="686.6666666666667" y="253.6919852602955" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">1,00</text>
+<text x="624.6666666666667" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">todas iguales</text>
+<line x1="70" y1="280" x2="760" y2="280" stroke="#1f2937"/>
+<rect x="90" y="314" width="14" height="14" fill="#2563eb"/>
+<text x="110" y="326" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">quickselect</text>
+<rect x="310" y="314" width="14" height="14" fill="#ea580c"/>
+<text x="330" y="326" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">mediana de las medianas</text>
+<rect x="530" y="314" width="14" height="14" fill="#16a34a"/>
+<text x="550" y="326" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">híbrido</text>
+</svg>
