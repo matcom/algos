@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="118.8" y1="40" x2="118.8" y2="345" stroke="#e5e7eb"/>
+<text x="118.8" y="363" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="196.2" y1="40" x2="196.2" y2="345" stroke="#e5e7eb"/>
+<text x="196.2" y="363" font-size="12" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="273.8" y1="40" x2="273.8" y2="345" stroke="#e5e7eb"/>
+<text x="273.8" y="363" font-size="12" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="351.2" y1="40" x2="351.2" y2="345" stroke="#e5e7eb"/>
+<text x="351.2" y="363" font-size="12" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="428.8" y1="40" x2="428.8" y2="345" stroke="#e5e7eb"/>
+<text x="428.8" y="363" font-size="12" fill="#1f2937" text-anchor="middle">7</text>
+<line x1="506.2" y1="40" x2="506.2" y2="345" stroke="#e5e7eb"/>
+<text x="506.2" y="363" font-size="12" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="583.8" y1="40" x2="583.8" y2="345" stroke="#e5e7eb"/>
+<text x="583.8" y="363" font-size="12" fill="#1f2937" text-anchor="middle">9</text>
+<line x1="661.2" y1="40" x2="661.2" y2="345" stroke="#e5e7eb"/>
+<text x="661.2" y="363" font-size="12" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="80" y1="345.0" x2="700" y2="345.0" stroke="#e5e7eb"/>
+<text x="72" y="349.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="80" y1="294.2" x2="700" y2="294.2" stroke="#e5e7eb"/>
+<text x="72" y="298.2" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>7</tspan></text>
+<line x1="80" y1="243.3" x2="700" y2="243.3" stroke="#e5e7eb"/>
+<text x="72" y="247.3" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>12</tspan></text>
+<line x1="80" y1="192.5" x2="700" y2="192.5" stroke="#e5e7eb"/>
+<text x="72" y="196.5" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>17</tspan></text>
+<line x1="80" y1="141.7" x2="700" y2="141.7" stroke="#e5e7eb"/>
+<text x="72" y="145.7" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>22</tspan></text>
+<line x1="80" y1="90.8" x2="700" y2="90.8" stroke="#e5e7eb"/>
+<text x="72" y="94.8" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>27</tspan></text>
+<line x1="80" y1="40.0" x2="700" y2="40.0" stroke="#e5e7eb"/>
+<text x="72" y="44.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>32</tspan></text>
+<line x1="80" y1="345" x2="700" y2="345" stroke="#1f2937"/>
+<line x1="80" y1="345" x2="80" y2="40" stroke="#1f2937"/>
+<text x="390.0" y="388" font-size="13" fill="#1f2937" text-anchor="middle">n (variables) o q (grupos)</text>
+<text x="16" y="192.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 192.5)">símbolos de la salida en unario</text>
+<polyline points="118.8,278.7 196.2,248.2 273.8,217.7 351.2,187.2 428.8,156.7 506.2,126.2 583.8,95.7 661.2,65.2" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="118.8" cy="278.7" r="4.5" fill="#dc2626"/>
+<circle cx="196.2" cy="248.2" r="4.5" fill="#dc2626"/>
+<circle cx="273.8" cy="217.7" r="4.5" fill="#dc2626"/>
+<circle cx="351.2" cy="187.2" r="4.5" fill="#dc2626"/>
+<circle cx="428.8" cy="156.7" r="4.5" fill="#dc2626"/>
+<circle cx="506.2" cy="126.2" r="4.5" fill="#dc2626"/>
+<circle cx="583.8" cy="95.7" r="4.5" fill="#dc2626"/>
+<circle cx="661.2" cy="65.2" r="4.5" fill="#dc2626"/>
+<polyline points="118.8,342.6 196.2,341.6 273.8,340.8 351.2,340.1 428.8,339.5 506.2,339.0 583.8,338.5 661.2,338.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="118.8" cy="342.6" r="4.5" fill="#2563eb"/>
+<circle cx="196.2" cy="341.6" r="4.5" fill="#2563eb"/>
+<circle cx="273.8" cy="340.8" r="4.5" fill="#2563eb"/>
+<circle cx="351.2" cy="340.1" r="4.5" fill="#2563eb"/>
+<circle cx="428.8" cy="339.5" r="4.5" fill="#2563eb"/>
+<circle cx="506.2" cy="339.0" r="4.5" fill="#2563eb"/>
+<circle cx="583.8" cy="338.5" r="4.5" fill="#2563eb"/>
+<circle cx="661.2" cy="338.1" r="4.5" fill="#2563eb"/>
+<text x="126.5" y="121.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">3-SAT → suma de subconjuntos</text>
+<text x="273.8" y="330.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="normal">3-PARTICIÓN → makespan</text>
+<text x="80" y="16" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Tamaño en unario de la salida de cada reducción</text>
+</svg>

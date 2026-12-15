@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="325" viewBox="0 0 700 325" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="24" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Instancia de conjunto independiente: 6 vértices, 8 aristas, k = 2</text>
+<line x1="120" y1="60" x2="60" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="120" y1="60" x2="180" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M120,60 Q260.0,30 400,60" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="60" y1="200" x2="180" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M180,200 Q320.0,170 460,200" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="400" y1="60" x2="340" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="400" y1="60" x2="460" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="340" y1="200" x2="460" y2="200" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="120" cy="60" r="26" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="120" y="65" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">x1</text>
+<circle cx="60" cy="200" r="26" fill="#ea580c" stroke="#1f2937" stroke-width="2"/>
+<text x="60" y="205" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x2</text>
+<circle cx="180" cy="200" r="26" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="180" y="205" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">¬x3</text>
+<circle cx="400" cy="60" r="26" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="65" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">¬x1</text>
+<circle cx="340" cy="200" r="26" fill="#ea580c" stroke="#1f2937" stroke-width="2"/>
+<text x="340" y="205" font-size="14" fill="white" text-anchor="middle" font-weight="bold">x2</text>
+<circle cx="460" cy="200" r="26" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="460" y="205" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">x3</text>
+<text x="120" y="258" font-size="12" fill="#9ca3af" text-anchor="middle" font-weight="normal">cláusula 1</text>
+<text x="400" y="258" font-size="12" fill="#9ca3af" text-anchor="middle" font-weight="normal">cláusula 2</text>
+<text x="20" y="288" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Líneas negras: triángulos de cada cláusula. Rojas discontinuas: literales opuestos (x1 con ¬x1, ¬x3 con x3).</text>
+<text x="20" y="308" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Naranja: un independiente de tamaño 2 que lee x1 = x3 = falso, x2 = verdadero (x2 en la cláusula 1, x2 en la 2).</text>
+</svg>
