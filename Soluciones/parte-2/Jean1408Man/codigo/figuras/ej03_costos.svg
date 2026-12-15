@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Costo esperado del envoltorio con Karger (operaciones elementales, escala logarítmica)</text>
+<line x1="80" y1="380.0" x2="760" y2="380.0" stroke="#e5e7eb"/>
+<text x="72" y="384.0" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">10<tspan dy='-6' font-size='9'>2</tspan></text>
+<line x1="80" y1="296.6666666666667" x2="760" y2="296.6666666666667" stroke="#e5e7eb"/>
+<text x="72" y="300.6666666666667" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="80" y1="213.33333333333334" x2="760" y2="213.33333333333334" stroke="#e5e7eb"/>
+<text x="72" y="217.33333333333334" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="80" y1="130.0" x2="760" y2="130.0" stroke="#e5e7eb"/>
+<text x="72" y="134.0" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">10<tspan dy='-6' font-size='9'>5</tspan></text>
+<rect x="95.0" y="221.4997590541059" width="23.5" height="158.5002409458941" fill="#dc2626" opacity="0.85"/>
+<rect x="121.5" y="289.15216009487403" width="23.5" height="90.84783990512598" fill="#2563eb" opacity="0.85"/>
+<rect x="148.0" y="328.9857353784482" width="23.5" height="51.01426462155175" fill="#ea580c" opacity="0.85"/>
+<rect x="174.5" y="347.8661438668073" width="23.5" height="32.13385613319267" fill="#9ca3af" opacity="0.85"/>
+<text x="148.0" y="398" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">dos K₄ + 2</text>
+<rect x="231.0" y="190.99085584929344" width="23.5" height="189.00914415070656" fill="#dc2626" opacity="0.85"/>
+<rect x="257.5" y="303.6334879413193" width="23.5" height="76.36651205868073" fill="#2563eb" opacity="0.85"/>
+<rect x="284.0" y="324.7278774499055" width="23.5" height="55.27212255009447" fill="#ea580c" opacity="0.85"/>
+<rect x="310.5" y="334.7645477534017" width="23.5" height="45.23545224659831" fill="#9ca3af" opacity="0.85"/>
+<text x="284.0" y="398" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">dos K₅ + 1</text>
+<rect x="367.0" y="138.59067993116457" width="23.5" height="241.40932006883543" fill="#dc2626" opacity="0.85"/>
+<rect x="393.5" y="230.42492059204022" width="23.5" height="149.57507940795978" fill="#2563eb" opacity="0.85"/>
+<rect x="420.0" y="281.02438575441494" width="23.5" height="98.97561424558505" fill="#ea580c" opacity="0.85"/>
+<rect x="446.5" y="293.3491204876375" width="23.5" height="86.65087951236254" fill="#9ca3af" opacity="0.85"/>
+<text x="420.0" y="398" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">dos K₆ + 3</text>
+<rect x="503.0" y="160.94630647628279" width="23.5" height="219.05369352371721" fill="#dc2626" opacity="0.85"/>
+<rect x="529.5" y="264.31151574403424" width="23.5" height="115.68848425596575" fill="#2563eb" opacity="0.85"/>
+<rect x="556.0" y="294.3046427726507" width="23.5" height="85.69535722734929" fill="#ea580c" opacity="0.85"/>
+<rect x="582.5" y="302.8477021146048" width="23.5" height="77.1522978853952" fill="#9ca3af" opacity="0.85"/>
+<text x="556.0" y="398" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">azar n = 10</text>
+<rect x="639.0" y="175.2471945788017" width="23.5" height="204.7528054211983" fill="#dc2626" opacity="0.85"/>
+<rect x="665.5" y="295.2509106322544" width="23.5" height="84.74908936774561" fill="#2563eb" opacity="0.85"/>
+<rect x="692.0" y="317.3095723786962" width="23.5" height="62.69042762130379" fill="#ea580c" opacity="0.85"/>
+<rect x="718.5" y="338.93663424776355" width="23.5" height="41.06336575223646" fill="#9ca3af" opacity="0.85"/>
+<text x="692.0" y="398" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">azar n = 12</text>
+<rect x="410" y="38" width="12" height="12" fill="#dc2626"/>
+<text x="430" y="48" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">cota (T + T′)/p con p = 2/(n(n−1))</text>
+<rect x="410" y="56" width="12" height="12" fill="#2563eb"/>
+<text x="430" y="66" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">costo medido, verificando con flujos en cada intento</text>
+<rect x="410" y="74" width="12" height="12" fill="#ea580c"/>
+<text x="430" y="84" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">costo medido, con λ calculado una sola vez</text>
+<rect x="410" y="92" width="12" height="12" fill="#9ca3af"/>
+<text x="430" y="102" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">un solo cálculo con flujos (T′)</text>
+</svg>

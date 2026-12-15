@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="117.8" y1="40" x2="117.8" y2="365" stroke="#e5e7eb"/>
+<text x="117.8" y="383" font-size="12" fill="#1f2937" text-anchor="middle">100</text>
+<line x1="266.4" y1="40" x2="266.4" y2="365" stroke="#e5e7eb"/>
+<text x="266.4" y="383" font-size="12" fill="#1f2937" text-anchor="middle">200</text>
+<line x1="415.0" y1="40" x2="415.0" y2="365" stroke="#e5e7eb"/>
+<text x="415.0" y="383" font-size="12" fill="#1f2937" text-anchor="middle">400</text>
+<line x1="563.6" y1="40" x2="563.6" y2="365" stroke="#e5e7eb"/>
+<text x="563.6" y="383" font-size="12" fill="#1f2937" text-anchor="middle">800</text>
+<line x1="712.2" y1="40" x2="712.2" y2="365" stroke="#e5e7eb"/>
+<text x="712.2" y="383" font-size="12" fill="#1f2937" text-anchor="middle">1600</text>
+<line x1="70" y1="365.0" x2="760" y2="365.0" stroke="#e5e7eb"/>
+<text x="62" y="369.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>3</tspan></text>
+<line x1="70" y1="300.0" x2="760" y2="300.0" stroke="#e5e7eb"/>
+<text x="62" y="304.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>4</tspan></text>
+<line x1="70" y1="235.0" x2="760" y2="235.0" stroke="#e5e7eb"/>
+<text x="62" y="239.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>5</tspan></text>
+<line x1="70" y1="170.0" x2="760" y2="170.0" stroke="#e5e7eb"/>
+<text x="62" y="174.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>6</tspan></text>
+<line x1="70" y1="105.0" x2="760" y2="105.0" stroke="#e5e7eb"/>
+<text x="62" y="109.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>7</tspan></text>
+<line x1="70" y1="40.0" x2="760" y2="40.0" stroke="#e5e7eb"/>
+<text x="62" y="44.0" font-size="12" fill="#1f2937" text-anchor="end">10<tspan dy='-6' font-size='9'>8</tspan></text>
+<line x1="70" y1="365" x2="760" y2="365" stroke="#1f2937"/>
+<line x1="70" y1="365" x2="70" y2="40" stroke="#1f2937"/>
+<text x="415.0" y="408" font-size="13" fill="#1f2937" text-anchor="middle">V (vértices)</text>
+<text x="16" y="202.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 202.5)">trabajo de FIFO</text>
+<text x="70.0" y="24.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">FIFO en el embudo: el trabajo con y sin heurísticas</text>
+<polyline points="117.8,227.7 266.4,186.6 415.0,146.7 563.6,107.2 712.2,69.8" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="117.8" cy="227.7" r="3.5" fill="#dc2626"/>
+<circle cx="266.4" cy="186.6" r="3.5" fill="#dc2626"/>
+<circle cx="415.0" cy="146.7" r="3.5" fill="#dc2626"/>
+<circle cx="563.6" cy="107.2" r="3.5" fill="#dc2626"/>
+<circle cx="712.2" cy="69.8" r="3.5" fill="#dc2626"/>
+<text x="712.2" y="59.8" font-size="12" fill="#dc2626" text-anchor="end" font-weight="normal">sin heurísticas: ≈ 13,6 V²</text>
+<polyline points="117.8,287.3 266.4,258.2 415.0,239.1 563.6,215.9 712.2,184.6" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="117.8" cy="287.3" r="3.5" fill="#ea580c"/>
+<circle cx="266.4" cy="258.2" r="3.5" fill="#ea580c"/>
+<circle cx="415.0" cy="239.1" r="3.5" fill="#ea580c"/>
+<circle cx="563.6" cy="215.9" r="3.5" fill="#ea580c"/>
+<circle cx="712.2" cy="184.6" r="3.5" fill="#ea580c"/>
+<text x="712.2" y="174.6" font-size="12" fill="#ea580c" text-anchor="end" font-weight="normal">relabel global en cada pasada</text>
+<polyline points="117.8,306.5 266.4,294.4 415.0,274.9 563.6,252.2 712.2,228.7" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="117.8" cy="306.5" r="3.5" fill="#2563eb"/>
+<circle cx="266.4" cy="294.4" r="3.5" fill="#2563eb"/>
+<circle cx="415.0" cy="274.9" r="3.5" fill="#2563eb"/>
+<circle cx="563.6" cy="252.2" r="3.5" fill="#2563eb"/>
+<circle cx="712.2" cy="228.7" r="3.5" fill="#2563eb"/>
+<text x="415.0" y="300.9" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal">relabel global cada V reetiquetados, y gap</text>
+</svg>

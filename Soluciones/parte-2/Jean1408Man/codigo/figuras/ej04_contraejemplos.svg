@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="484" viewBox="0 0 780 484" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(a) No es matroide: A = {[0, 2)}, B = {[0, 1), [1, 2)}</text>
+<rect x="41" y="44" width="298" height="16" rx="3" fill="#ea580c" stroke="#ea580c" stroke-width="1.6" opacity="0.85"/>
+<text x="348" y="57" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">A, peso 3</text>
+<rect x="41" y="68" width="148" height="16" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6" opacity="0.85"/>
+<text x="198" y="81" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">B, peso 2</text>
+<rect x="191" y="92" width="148" height="16" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6" opacity="0.85"/>
+<text x="348" y="105" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">B, peso 2</text>
+<line x1="40" y1="120" x2="340" y2="120" stroke="#9ca3af"/>
+<line x1="40" y1="117" x2="40" y2="123" stroke="#9ca3af"/>
+<text x="40" y="136" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<line x1="190" y1="117" x2="190" y2="123" stroke="#9ca3af"/>
+<text x="190" y="136" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<line x1="340" y1="117" x2="340" y2="123" stroke="#9ca3af"/>
+<text x="340" y="136" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<text x="20" y="158" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">Todo intervalo de B se solapa con el de A: falla (I3). El goloso por peso toma A (3); óptimo B (4).</text>
+<text x="20" y="196" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(b) Pesos todos 1: el orden de desempate decide</text>
+<rect x="41" y="210" width="448" height="16" rx="3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6" opacity="0.85"/>
+<text x="498" y="223" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">empieza primero lo toma: 1 intervalo</text>
+<rect x="191" y="234" width="148" height="16" rx="3" fill="#16a34a" stroke="#16a34a" stroke-width="1.6" opacity="0.85"/>
+<text x="348" y="247" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">termina primero</text>
+<rect x="341" y="258" width="148" height="16" rx="3" fill="#16a34a" stroke="#16a34a" stroke-width="1.6" opacity="0.85"/>
+<text x="498" y="271" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">termina primero: 2 intervalos</text>
+<line x1="40" y1="286" x2="490" y2="286" stroke="#9ca3af"/>
+<line x1="40" y1="283" x2="40" y2="289" stroke="#9ca3af"/>
+<text x="40" y="302" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<line x1="190" y1="283" x2="190" y2="289" stroke="#9ca3af"/>
+<text x="190" y="302" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<line x1="340" y1="283" x2="340" y2="289" stroke="#9ca3af"/>
+<text x="340" y="302" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<line x1="490" y1="283" x2="490" y2="289" stroke="#9ca3af"/>
+<text x="490" y="302" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">3</text>
+<text x="20" y="324" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">El goloso por peso con todos los pesos iguales es el goloso en el orden del desempate.</text>
+<text x="20" y="362" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(c) Con pesos, termina primero falla</text>
+<rect x="41" y="376" width="148" height="16" rx="3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6" opacity="0.85"/>
+<text x="198" y="389" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">peso 1: termina primero lo toma</text>
+<rect x="41" y="400" width="298" height="16" rx="3" fill="#16a34a" stroke="#16a34a" stroke-width="1.6" opacity="0.85"/>
+<text x="348" y="413" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">peso 2: el óptimo</text>
+<line x1="40" y1="428" x2="340" y2="428" stroke="#9ca3af"/>
+<line x1="40" y1="425" x2="40" y2="431" stroke="#9ca3af"/>
+<text x="40" y="444" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<line x1="190" y1="425" x2="190" y2="431" stroke="#9ca3af"/>
+<text x="190" y="444" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<line x1="340" y1="425" x2="340" y2="431" stroke="#9ca3af"/>
+<text x="340" y="444" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<text x="20" y="466" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">Dos intervalos bastan: la regla mira los fines y no los pesos.</text>
+</svg>

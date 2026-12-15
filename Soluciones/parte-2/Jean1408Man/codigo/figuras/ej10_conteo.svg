@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Conteos al probar la tarea 7 (plazo 2) sobre S = {1, 2, 4, 5, 6}, con m = 2</text>
+<rect x="105" y="238" width="45" height="52" fill="#2563eb" opacity="0.85"/>
+<rect x="152" y="238" width="45" height="52" fill="#16a34a" opacity="0.85"/>
+<text x="127" y="232" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">2</text>
+<text x="174" y="232" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="bold">2</text>
+<line x1="98" y1="238" x2="204" y2="238" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="151" y="310" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">t = 1</text>
+<rect x="235" y="186" width="45" height="104" fill="#2563eb" opacity="0.85"/>
+<rect x="282" y="160" width="45" height="130" fill="#dc2626" opacity="0.85"/>
+<text x="257" y="180" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">4</text>
+<text x="304" y="154" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">5</text>
+<line x1="228" y1="186" x2="334" y2="186" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="281" y="310" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">t = 2</text>
+<rect x="365" y="160" width="45" height="130" fill="#2563eb" opacity="0.85"/>
+<rect x="412" y="134" width="45" height="156" fill="#16a34a" opacity="0.85"/>
+<text x="387" y="154" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">5</text>
+<text x="434" y="128" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="bold">6</text>
+<line x1="358" y1="134" x2="464" y2="134" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="411" y="310" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">t = 3</text>
+<rect x="495" y="160" width="45" height="130" fill="#2563eb" opacity="0.85"/>
+<rect x="542" y="134" width="45" height="156" fill="#16a34a" opacity="0.85"/>
+<text x="517" y="154" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">5</text>
+<text x="564" y="128" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="bold">6</text>
+<line x1="488" y1="82" x2="594" y2="82" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="541" y="310" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">t = 4</text>
+<line x1="90" y1="290" x2="610" y2="290" stroke="#1f2937"/>
+<rect x="635" y="70" width="14" height="14" fill="#2563eb"/>
+<text x="657" y="82" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">N_t(S)</text>
+<rect x="635" y="96" width="14" height="14" fill="#16a34a"/>
+<text x="657" y="108" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">N_t(S + 7) ≤ m t</text>
+<rect x="635" y="122" width="14" height="14" fill="#dc2626"/>
+<text x="657" y="134" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">N_t(S + 7) &gt; m t</text>
+<line x1="635" y1="155" x2="649" y2="155" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="657" y="159" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">m t = 2 t turnos</text>
+<text x="635" y="200" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">En t = 2 hay 5 tareas</text>
+<text x="635" y="218" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">con plazo ≤ 2 y solo</text>
+<text x="635" y="236" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">4 turnos: se rechaza.</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="40" x2="70.0" y2="345" stroke="#e5e7eb"/>
+<text x="70.0" y="363" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<line x1="145.6" y1="40" x2="145.6" y2="345" stroke="#e5e7eb"/>
+<text x="145.6" y="363" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="221.1" y1="40" x2="221.1" y2="345" stroke="#e5e7eb"/>
+<text x="221.1" y="363" font-size="12" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="296.7" y1="40" x2="296.7" y2="345" stroke="#e5e7eb"/>
+<text x="296.7" y="363" font-size="12" fill="#1f2937" text-anchor="middle">7</text>
+<line x1="372.2" y1="40" x2="372.2" y2="345" stroke="#e5e7eb"/>
+<text x="372.2" y="363" font-size="12" fill="#1f2937" text-anchor="middle">9</text>
+<line x1="447.8" y1="40" x2="447.8" y2="345" stroke="#e5e7eb"/>
+<text x="447.8" y="363" font-size="12" fill="#1f2937" text-anchor="middle">11</text>
+<line x1="523.3" y1="40" x2="523.3" y2="345" stroke="#e5e7eb"/>
+<text x="523.3" y="363" font-size="12" fill="#1f2937" text-anchor="middle">13</text>
+<line x1="598.9" y1="40" x2="598.9" y2="345" stroke="#e5e7eb"/>
+<text x="598.9" y="363" font-size="12" fill="#1f2937" text-anchor="middle">15</text>
+<line x1="674.4" y1="40" x2="674.4" y2="345" stroke="#e5e7eb"/>
+<text x="674.4" y="363" font-size="12" fill="#1f2937" text-anchor="middle">17</text>
+<line x1="750.0" y1="40" x2="750.0" y2="345" stroke="#e5e7eb"/>
+<text x="750.0" y="363" font-size="12" fill="#1f2937" text-anchor="middle">19</text>
+<line x1="70" y1="345.0" x2="750" y2="345.0" stroke="#e5e7eb"/>
+<text x="62" y="349.0" font-size="12" fill="#1f2937" text-anchor="end">0.4</text>
+<line x1="70" y1="294.2" x2="750" y2="294.2" stroke="#e5e7eb"/>
+<text x="62" y="298.2" font-size="12" fill="#1f2937" text-anchor="end">0.5</text>
+<line x1="70" y1="243.3" x2="750" y2="243.3" stroke="#e5e7eb"/>
+<text x="62" y="247.3" font-size="12" fill="#1f2937" text-anchor="end">0.6</text>
+<line x1="70" y1="192.5" x2="750" y2="192.5" stroke="#e5e7eb"/>
+<text x="62" y="196.5" font-size="12" fill="#1f2937" text-anchor="end">0.7</text>
+<line x1="70" y1="141.7" x2="750" y2="141.7" stroke="#e5e7eb"/>
+<text x="62" y="145.7" font-size="12" fill="#1f2937" text-anchor="end">0.8</text>
+<line x1="70" y1="90.8" x2="750" y2="90.8" stroke="#e5e7eb"/>
+<text x="62" y="94.8" font-size="12" fill="#1f2937" text-anchor="end">0.9</text>
+<line x1="70" y1="40.0" x2="750" y2="40.0" stroke="#e5e7eb"/>
+<text x="62" y="44.0" font-size="12" fill="#1f2937" text-anchor="end">1.0</text>
+<line x1="70" y1="345" x2="750" y2="345" stroke="#1f2937"/>
+<line x1="70" y1="345" x2="70" y2="40" stroke="#1f2937"/>
+<text x="410.0" y="388" font-size="13" fill="#1f2937" text-anchor="middle">fases p</text>
+<text x="16" y="192.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 192.5)">|M| / |M*|</text>
+<polyline points="70.0,121.5 107.8,80.9 145.6,66.2 183.3,57.7 221.1,53.6 258.9,50.4 296.7,46.8 334.4,45.4 372.2,43.8 410.0,43.0 447.8,42.5 485.6,41.9 523.3,41.6 561.1,41.4 598.9,41.1 636.7,40.8 674.4,40.5 712.2,40.3 750.0,40.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="70.0" cy="121.5" r="3.5" fill="#2563eb"/>
+<circle cx="107.8" cy="80.9" r="3.5" fill="#2563eb"/>
+<circle cx="145.6" cy="66.2" r="3.5" fill="#2563eb"/>
+<circle cx="183.3" cy="57.7" r="3.5" fill="#2563eb"/>
+<circle cx="221.1" cy="53.6" r="3.5" fill="#2563eb"/>
+<circle cx="258.9" cy="50.4" r="3.5" fill="#2563eb"/>
+<circle cx="296.7" cy="46.8" r="3.5" fill="#2563eb"/>
+<circle cx="334.4" cy="45.4" r="3.5" fill="#2563eb"/>
+<circle cx="372.2" cy="43.8" r="3.5" fill="#2563eb"/>
+<circle cx="410.0" cy="43.0" r="3.5" fill="#2563eb"/>
+<circle cx="447.8" cy="42.5" r="3.5" fill="#2563eb"/>
+<circle cx="485.6" cy="41.9" r="3.5" fill="#2563eb"/>
+<circle cx="523.3" cy="41.6" r="3.5" fill="#2563eb"/>
+<circle cx="561.1" cy="41.4" r="3.5" fill="#2563eb"/>
+<circle cx="598.9" cy="41.1" r="3.5" fill="#2563eb"/>
+<circle cx="636.7" cy="40.8" r="3.5" fill="#2563eb"/>
+<circle cx="674.4" cy="40.5" r="3.5" fill="#2563eb"/>
+<circle cx="712.2" cy="40.3" r="3.5" fill="#2563eb"/>
+<circle cx="750.0" cy="40.0" r="3.5" fill="#2563eb"/>
+<polyline points="70.0,294.2 107.8,209.4 145.6,167.1 183.3,141.7 221.1,124.7 258.9,112.6 296.7,103.5 334.4,96.5 372.2,90.8 410.0,86.2 447.8,82.4 485.6,79.1 523.3,76.3 561.1,73.9 598.9,71.8 636.7,69.9 674.4,68.2 712.2,66.8 750.0,65.4" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<polyline points="70.0,294.2 107.8,294.2 145.6,209.4 183.3,209.4 221.1,167.1 258.9,167.1 296.7,141.7 334.4,141.7 372.2,124.7 410.0,124.7 447.8,112.6 485.6,112.6 523.3,103.5 561.1,103.5 598.9,96.5 636.7,96.5 674.4,90.8 712.2,90.8 750.0,86.2" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="410.0" y="34.5" font-size="13" fill="#2563eb" text-anchor="start" font-weight="normal">medido: X e Y de 2000 vértices al azar</text>
+<text x="466.7" y="62.9" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">cota p/(p+1): Lema 3 + paridad</text>
+<text x="466.7" y="141.7" font-size="13" fill="#9ca3af" text-anchor="start" font-weight="normal">sin la paridad: ⌈p/2⌉/(⌈p/2⌉+1)</text>
+<text x="81.3" y="309.4" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">los dos coinciden en p = 1: 1/2</text>
+</svg>

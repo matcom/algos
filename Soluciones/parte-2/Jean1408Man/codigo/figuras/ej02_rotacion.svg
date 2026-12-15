@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Subir la clave m un nivel con una rotación: no se mueven solo dos claves</text>
+<line x1="160" y1="80" x2="90" y2="150" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="160" y1="80" x2="240" y2="150" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="240" y1="150" x2="190" y2="220" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="240" y1="150" x2="290" y2="220" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="160" cy="80" r="18" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="160" y="85" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">p</text>
+<polygon points="90,142 64,186 116,186" fill="#f9fafb" stroke="#dc2626" stroke-width="1.6"/>
+<text x="90" y="178" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="240" cy="150" r="18" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="240" y="155" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">m</text>
+<polygon points="190,212 164,256 216,256" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="190" y="248" font-size="14" fill="#9ca3af" text-anchor="middle" font-weight="bold">B</text>
+<polygon points="290,212 264,256 316,256" fill="#f9fafb" stroke="#16a34a" stroke-width="1.6"/>
+<text x="290" y="248" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">A</text>
+<text x="190" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">antes</text>
+<text x="380" y="160" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="normal">⟶</text>
+<line x1="560" y1="80" x2="480" y2="150" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="560" y1="80" x2="640" y2="150" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="480" y1="150" x2="430" y2="220" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="480" y1="150" x2="530" y2="220" stroke="#9ca3af" stroke-width="1.6"/>
+<circle cx="560" cy="80" r="18" fill="white" stroke="#16a34a" stroke-width="2"/>
+<text x="560" y="85" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">m</text>
+<circle cx="480" cy="150" r="18" fill="white" stroke="#dc2626" stroke-width="2"/>
+<text x="480" y="155" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">p</text>
+<polygon points="640,142 614,186 666,186" fill="#f9fafb" stroke="#16a34a" stroke-width="1.6"/>
+<text x="640" y="178" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">A</text>
+<polygon points="430,212 404,256 456,256" fill="#f9fafb" stroke="#dc2626" stroke-width="1.6"/>
+<text x="430" y="248" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">C</text>
+<polygon points="530,212 504,256 556,256" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="530" y="248" font-size="14" fill="#9ca3af" text-anchor="middle" font-weight="bold">B</text>
+<text x="530" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">después</text>
+<text x="690" y="80" font-size="13" fill="#16a34a" text-anchor="start" font-weight="normal">verde: sube un nivel</text>
+<text x="690" y="104" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal">rojo: baja un nivel</text>
+<text x="690" y="128" font-size="13" fill="#9ca3af" text-anchor="start" font-weight="normal">gris: no se mueve</text>
+<text x="690" y="152" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal"></text>
+<text x="690" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">cambio de costo =</text>
+<text x="690" y="200" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">f_p + w(C) − f_m − w(A)</text>
+<text x="690" y="224" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold"></text>
+<text x="690" y="248" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">f_m ≥ f_p no basta:</text>
+<text x="690" y="272" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">w(C) puede ser mayor.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="388" viewBox="0 0 640 388" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">x: t = 1, d = 1  ·  y: t = 1, d = 2  ·  z: t = 2, d = 2</text>
+<text x="20" y="80" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">A = {z}</text>
+<text x="100" y="80" font-size="12" fill="#16a34a" text-anchor="start" font-weight="normal">a tiempo</text>
+<rect x="171" y="60" width="178" height="30" rx="4" fill="#ea580c" opacity="0.85"/>
+<text x="260.0" y="80" font-size="13" fill="white" text-anchor="middle" font-weight="bold">z (d = 2)</text>
+<line x1="350" y1="54" x2="350" y2="96" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.5"/>
+<text x="20" y="142" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">B = {x, y}</text>
+<text x="100" y="142" font-size="12" fill="#16a34a" text-anchor="start" font-weight="normal">a tiempo</text>
+<rect x="171" y="122" width="88" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="215.0" y="142" font-size="13" fill="white" text-anchor="middle" font-weight="bold">x (d = 1)</text>
+<rect x="261" y="122" width="88" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="305.0" y="142" font-size="13" fill="white" text-anchor="middle" font-weight="bold">y (d = 2)</text>
+<line x1="350" y1="116" x2="350" y2="158" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.5"/>
+<text x="20" y="204" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">A + x</text>
+<text x="100" y="204" font-size="12" fill="#dc2626" text-anchor="start" font-weight="normal">tarde</text>
+<rect x="171" y="184" width="88" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="215.0" y="204" font-size="13" fill="white" text-anchor="middle" font-weight="bold">x (d = 1)</text>
+<rect x="261" y="184" width="178" height="30" rx="4" fill="#dc2626" opacity="0.85"/>
+<text x="350.0" y="204" font-size="13" fill="white" text-anchor="middle" font-weight="bold">z (d = 2)</text>
+<line x1="350" y1="178" x2="350" y2="220" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.5"/>
+<text x="20" y="266" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">A + y</text>
+<text x="100" y="266" font-size="12" fill="#dc2626" text-anchor="start" font-weight="normal">tarde</text>
+<rect x="171" y="246" width="88" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="215.0" y="266" font-size="13" fill="white" text-anchor="middle" font-weight="bold">y (d = 2)</text>
+<rect x="261" y="246" width="178" height="30" rx="4" fill="#dc2626" opacity="0.85"/>
+<text x="350.0" y="266" font-size="13" fill="white" text-anchor="middle" font-weight="bold">z (d = 2)</text>
+<line x1="350" y1="240" x2="350" y2="282" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.5"/>
+<line x1="170" y1="308" x2="530" y2="308" stroke="#9ca3af"/>
+<line x1="170" y1="304" x2="170" y2="312" stroke="#9ca3af"/>
+<text x="170" y="326" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">0</text>
+<line x1="260" y1="304" x2="260" y2="312" stroke="#9ca3af"/>
+<text x="260" y="326" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">1</text>
+<line x1="350" y1="304" x2="350" y2="312" stroke="#9ca3af"/>
+<text x="350" y="326" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">2</text>
+<line x1="440" y1="304" x2="440" y2="312" stroke="#9ca3af"/>
+<text x="440" y="326" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">3</text>
+<line x1="530" y1="304" x2="530" y2="312" stroke="#9ca3af"/>
+<text x="530" y="326" font-size="11" fill="#9ca3af" text-anchor="middle" font-weight="normal">4</text>
+<text x="20" y="374" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">La línea roja es el plazo 2. A ∪ {x} y A ∪ {y} duran 3: alguna tarea termina después de 2.</text>
+</svg>

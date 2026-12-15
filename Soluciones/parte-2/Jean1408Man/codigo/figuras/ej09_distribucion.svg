@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="380" viewBox="0 0 780 380" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="40" x2="70.0" y2="325" stroke="#e5e7eb"/>
+<text x="70.0" y="343" font-size="12" fill="#1f2937" text-anchor="middle">1,5</text>
+<line x1="123.1" y1="40" x2="123.1" y2="325" stroke="#e5e7eb"/>
+<text x="123.1" y="343" font-size="12" fill="#1f2937" text-anchor="middle">2,0</text>
+<line x1="176.2" y1="40" x2="176.2" y2="325" stroke="#e5e7eb"/>
+<text x="176.2" y="343" font-size="12" fill="#1f2937" text-anchor="middle">2,5</text>
+<line x1="229.2" y1="40" x2="229.2" y2="325" stroke="#e5e7eb"/>
+<text x="229.2" y="343" font-size="12" fill="#1f2937" text-anchor="middle">3,0</text>
+<line x1="282.3" y1="40" x2="282.3" y2="325" stroke="#e5e7eb"/>
+<text x="282.3" y="343" font-size="12" fill="#1f2937" text-anchor="middle">3,5</text>
+<line x1="335.4" y1="40" x2="335.4" y2="325" stroke="#e5e7eb"/>
+<text x="335.4" y="343" font-size="12" fill="#1f2937" text-anchor="middle">4,0</text>
+<line x1="388.5" y1="40" x2="388.5" y2="325" stroke="#e5e7eb"/>
+<text x="388.5" y="343" font-size="12" fill="#1f2937" text-anchor="middle">4,5</text>
+<line x1="441.5" y1="40" x2="441.5" y2="325" stroke="#e5e7eb"/>
+<text x="441.5" y="343" font-size="12" fill="#1f2937" text-anchor="middle">5,0</text>
+<line x1="494.6" y1="40" x2="494.6" y2="325" stroke="#e5e7eb"/>
+<text x="494.6" y="343" font-size="12" fill="#1f2937" text-anchor="middle">5,5</text>
+<line x1="547.7" y1="40" x2="547.7" y2="325" stroke="#e5e7eb"/>
+<text x="547.7" y="343" font-size="12" fill="#1f2937" text-anchor="middle">6,0</text>
+<line x1="600.8" y1="40" x2="600.8" y2="325" stroke="#e5e7eb"/>
+<text x="600.8" y="343" font-size="12" fill="#1f2937" text-anchor="middle">6,5</text>
+<line x1="653.8" y1="40" x2="653.8" y2="325" stroke="#e5e7eb"/>
+<text x="653.8" y="343" font-size="12" fill="#1f2937" text-anchor="middle">7,0</text>
+<line x1="706.9" y1="40" x2="706.9" y2="325" stroke="#e5e7eb"/>
+<text x="706.9" y="343" font-size="12" fill="#1f2937" text-anchor="middle">7,5</text>
+<line x1="760.0" y1="40" x2="760.0" y2="325" stroke="#e5e7eb"/>
+<text x="760.0" y="343" font-size="12" fill="#1f2937" text-anchor="middle">8,0</text>
+<line x1="70" y1="325.0" x2="760" y2="325.0" stroke="#e5e7eb"/>
+<text x="62" y="329.0" font-size="12" fill="#1f2937" text-anchor="end">0</text>
+<line x1="70" y1="269.3" x2="760" y2="269.3" stroke="#e5e7eb"/>
+<text x="62" y="273.3" font-size="12" fill="#1f2937" text-anchor="end">100</text>
+<line x1="70" y1="213.6" x2="760" y2="213.6" stroke="#e5e7eb"/>
+<text x="62" y="217.6" font-size="12" fill="#1f2937" text-anchor="end">200</text>
+<line x1="70" y1="158.0" x2="760" y2="158.0" stroke="#e5e7eb"/>
+<text x="62" y="162.0" font-size="12" fill="#1f2937" text-anchor="end">300</text>
+<line x1="70" y1="102.3" x2="760" y2="102.3" stroke="#e5e7eb"/>
+<text x="62" y="106.3" font-size="12" fill="#1f2937" text-anchor="end">400</text>
+<line x1="70" y1="46.6" x2="760" y2="46.6" stroke="#e5e7eb"/>
+<text x="62" y="50.6" font-size="12" fill="#1f2937" text-anchor="end">500</text>
+<line x1="70" y1="325" x2="760" y2="325" stroke="#1f2937"/>
+<line x1="70" y1="325" x2="70" y2="40" stroke="#1f2937"/>
+<text x="415.0" y="368" font-size="13" fill="#1f2937" text-anchor="middle">comparaciones / n en una corrida (n = 10⁵, la mediana)</text>
+<text x="16" y="182.5" font-size="13" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 182.5)">corridas (de 10 000)</text>
+<rect x="70.5" y="311.6" width="9.6" height="13.4" fill="#2563eb" opacity="0.8"/>
+<rect x="81.1" y="294.4" width="9.6" height="30.6" fill="#2563eb" opacity="0.8"/>
+<rect x="91.7" y="256.0" width="9.6" height="69.0" fill="#2563eb" opacity="0.8"/>
+<rect x="102.3" y="250.4" width="9.6" height="74.6" fill="#2563eb" opacity="0.8"/>
+<rect x="113.0" y="230.3" width="9.6" height="94.7" fill="#2563eb" opacity="0.8"/>
+<rect x="123.6" y="215.3" width="9.6" height="109.7" fill="#2563eb" opacity="0.8"/>
+<rect x="134.2" y="183.0" width="9.6" height="142.0" fill="#2563eb" opacity="0.8"/>
+<rect x="144.8" y="176.3" width="9.6" height="148.7" fill="#2563eb" opacity="0.8"/>
+<rect x="155.4" y="146.8" width="9.6" height="178.2" fill="#2563eb" opacity="0.8"/>
+<rect x="166.0" y="128.4" width="9.6" height="196.6" fill="#2563eb" opacity="0.8"/>
+<rect x="176.7" y="129.6" width="9.6" height="195.4" fill="#2563eb" opacity="0.8"/>
+<rect x="187.3" y="108.4" width="9.6" height="216.6" fill="#2563eb" opacity="0.8"/>
+<rect x="197.9" y="97.8" width="9.6" height="227.2" fill="#2563eb" opacity="0.8"/>
+<rect x="208.5" y="80.6" width="9.6" height="244.4" fill="#2563eb" opacity="0.8"/>
+<rect x="219.1" y="92.8" width="9.6" height="232.2" fill="#2563eb" opacity="0.8"/>
+<rect x="229.7" y="73.3" width="9.6" height="251.7" fill="#2563eb" opacity="0.8"/>
+<rect x="240.3" y="70.5" width="9.6" height="254.5" fill="#2563eb" opacity="0.8"/>
+<rect x="251.0" y="95.0" width="9.6" height="230.0" fill="#2563eb" opacity="0.8"/>
+<rect x="261.6" y="116.8" width="9.6" height="208.2" fill="#2563eb" opacity="0.8"/>
+<rect x="272.2" y="106.2" width="9.6" height="218.8" fill="#2563eb" opacity="0.8"/>
+<rect x="282.8" y="134.0" width="9.6" height="191.0" fill="#2563eb" opacity="0.8"/>
+<rect x="293.4" y="131.2" width="9.6" height="193.8" fill="#2563eb" opacity="0.8"/>
+<rect x="304.0" y="145.1" width="9.6" height="179.9" fill="#2563eb" opacity="0.8"/>
+<rect x="314.7" y="164.1" width="9.6" height="160.9" fill="#2563eb" opacity="0.8"/>
+<rect x="325.3" y="170.2" width="9.6" height="154.8" fill="#2563eb" opacity="0.8"/>
+<rect x="335.9" y="194.1" width="9.6" height="130.9" fill="#2563eb" opacity="0.8"/>
+<rect x="346.5" y="180.2" width="9.6" height="144.8" fill="#2563eb" opacity="0.8"/>
+<rect x="357.1" y="190.8" width="9.6" height="134.2" fill="#2563eb" opacity="0.8"/>
+<rect x="367.7" y="203.6" width="9.6" height="121.4" fill="#2563eb" opacity="0.8"/>
+<rect x="378.3" y="220.3" width="9.6" height="104.7" fill="#2563eb" opacity="0.8"/>
+<rect x="389.0" y="241.5" width="9.6" height="83.5" fill="#2563eb" opacity="0.8"/>
+<rect x="399.6" y="245.9" width="9.6" height="79.1" fill="#2563eb" opacity="0.8"/>
+<rect x="410.2" y="249.3" width="9.6" height="75.7" fill="#2563eb" opacity="0.8"/>
+<rect x="420.8" y="255.4" width="9.6" height="69.6" fill="#2563eb" opacity="0.8"/>
+<rect x="431.4" y="271.0" width="9.6" height="54.0" fill="#2563eb" opacity="0.8"/>
+<rect x="442.0" y="272.7" width="9.6" height="52.3" fill="#2563eb" opacity="0.8"/>
+<rect x="452.7" y="281.6" width="9.6" height="43.4" fill="#2563eb" opacity="0.8"/>
+<rect x="463.3" y="286.6" width="9.6" height="38.4" fill="#2563eb" opacity="0.8"/>
+<rect x="473.9" y="294.9" width="9.6" height="30.1" fill="#2563eb" opacity="0.8"/>
+<rect x="484.5" y="294.9" width="9.6" height="30.1" fill="#2563eb" opacity="0.8"/>
+<rect x="495.1" y="296.0" width="9.6" height="29.0" fill="#2563eb" opacity="0.8"/>
+<rect x="505.7" y="305.0" width="9.6" height="20.0" fill="#2563eb" opacity="0.8"/>
+<rect x="516.3" y="307.2" width="9.6" height="17.8" fill="#2563eb" opacity="0.8"/>
+<rect x="527.0" y="305.5" width="9.6" height="19.5" fill="#2563eb" opacity="0.8"/>
+<rect x="537.6" y="311.6" width="9.6" height="13.4" fill="#2563eb" opacity="0.8"/>
+<rect x="548.2" y="318.9" width="9.6" height="6.1" fill="#2563eb" opacity="0.8"/>
+<rect x="558.8" y="317.2" width="9.6" height="7.8" fill="#2563eb" opacity="0.8"/>
+<rect x="569.4" y="319.4" width="9.6" height="5.6" fill="#2563eb" opacity="0.8"/>
+<rect x="580.0" y="319.4" width="9.6" height="5.6" fill="#2563eb" opacity="0.8"/>
+<rect x="590.7" y="320.5" width="9.6" height="4.5" fill="#2563eb" opacity="0.8"/>
+<rect x="601.3" y="320.5" width="9.6" height="4.5" fill="#2563eb" opacity="0.8"/>
+<rect x="611.9" y="320.5" width="9.6" height="4.5" fill="#2563eb" opacity="0.8"/>
+<rect x="622.5" y="320.5" width="9.6" height="4.5" fill="#2563eb" opacity="0.8"/>
+<rect x="633.1" y="321.7" width="9.6" height="3.3" fill="#2563eb" opacity="0.8"/>
+<rect x="643.7" y="321.1" width="9.6" height="3.9" fill="#2563eb" opacity="0.8"/>
+<rect x="654.3" y="321.7" width="9.6" height="3.3" fill="#2563eb" opacity="0.8"/>
+<rect x="675.6" y="323.9" width="9.6" height="1.1" fill="#2563eb" opacity="0.8"/>
+<rect x="686.2" y="323.3" width="9.6" height="1.7" fill="#2563eb" opacity="0.8"/>
+<rect x="696.8" y="324.4" width="9.6" height="0.6" fill="#2563eb" opacity="0.8"/>
+<rect x="707.4" y="323.9" width="9.6" height="1.1" fill="#2563eb" opacity="0.8"/>
+<rect x="728.7" y="324.4" width="9.6" height="0.6" fill="#2563eb" opacity="0.8"/>
+<rect x="749.9" y="323.9" width="9.6" height="1.1" fill="#2563eb" opacity="0.8"/>
+<line x1="269.2" y1="325.0" x2="269.2" y2="59.9" stroke="#1f2937" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="269.2" y="54.2" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">media 3,38</text>
+<line x1="340.9" y1="325.0" x2="340.9" y2="59.9" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="340.9" y="54.2" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="normal">1,2 · media</text>
+<line x1="448.4" y1="325.0" x2="448.4" y2="59.9" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="448.4" y="54.2" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">1,5 · media</text>
+<line x1="335.4" y1="325.0" x2="335.4" y2="125.5" stroke="#16a34a" stroke-width="1.8"/>
+<text x="760.0" y="230.2" font-size="12" fill="#16a34a" text-anchor="end" font-weight="normal">línea verde: 4n, donde el híbrido cambia</text>
+<text x="760.0" y="168.2" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">peor corrida: 7,96 = 2,36 · media</text>
+<text x="760.0" y="188.2" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">Markov solo garantiza que a lo sumo</text>
+<text x="760.0" y="204.2" font-size="12" fill="#9ca3af" text-anchor="end" font-weight="normal">la mitad pase de 2 · media</text>
+</svg>
