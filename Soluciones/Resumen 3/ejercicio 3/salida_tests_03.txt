@@ -1,0 +1,30 @@
+ok  test_a_con_vertices_aislados
+ok  test_a_lema5_exhaustivo_n_hasta_5
+ok  test_a_orden_que_produce_cualquier_maximal
+ok  test_a_prueba_directa_por_contradiccion
+ok  test_a_sale_independiente_y_complemento_de_cubrimiento
+ok  test_a_salidas_posibles_son_los_emparejamientos_maximales
+ok  test_a_vacio_es_independiente
+ok  test_b_arreglar_el_vacio_no_basta
+ok  test_b_bipartito_completo_alfa_es_m
+ok  test_b_bipartito_completo_todos_los_maximales_son_perfectos
+ok  test_b_el_camino_depende_del_orden
+ok  test_b_ninguna_constante_funciona
+ok  test_b_perfecto_cualquier_orden
+ok  test_b_perfecto_devuelve_vacio_y_alfa_es_n_medios
+ok  test_c_ajustada_en_cada_c_con_mezclas
+ok  test_c_ajustada_p3_disjuntos_con_cualquier_orden
+ok  test_c_al_azar_n_hasta_9
+ok  test_c_certificado_a_posteriori
+ok  test_c_cota_dura_exhaustiva_n_hasta_5
+ok  test_c_sin_la_hipotesis_falla
+ok  test_d_complemento_si_conserva_el_valor
+ok  test_d_conserva_el_error_absoluto
+ok  test_d_conserva_el_optimo_exacto
+ok  test_d_conserva_la_respuesta_teorema_6
+ok  test_d_el_parametro_no_se_conserva
+ok  test_d_formula_de_la_razon
+ok  test_d_la_misma_razon_2_da_razones_distintas_al_otro_lado
+ok  test_peor_orden_es_n_menos_2_nu
+
+28 pruebas, todas pasan

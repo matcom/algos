@@ -1,0 +1,26 @@
+ok  test_bateria_conteo_de_coloreos_generico_vs_gadgets
+ok  test_bateria_la_insatisfacible_clasica
+ok  test_bateria_las_tres_reducciones_son_correctas
+ok  test_col_asignaciones_sin_coloreo
+ok  test_col_conteo_independiente_de_la_reduccion
+ok  test_col_cuantos_coloreos_por_clausula
+ok  test_col_el_decisor_del_libro
+ok  test_col_literales_de_a_star
+ok  test_col_soluciones_de_a_star
+ok  test_col_tamano
+ok  test_comparacion_a_star
+ok  test_comparacion_todas_las_asignaciones
+ok  test_formula_la_asignacion_del_enunciado
+ok  test_formula_seis_asignaciones_la_cumplen
+ok  test_is_doble_conteo
+ok  test_is_el_maximo_es_2_y_hay_siete
+ok  test_is_lectura_de_vuelta
+ok  test_is_soluciones_de_a_star
+ok  test_is_tamano
+ok  test_suma_exactamente_una_solucion_por_asignacion
+ok  test_suma_las_holguras_son_unicas
+ok  test_suma_sin_acarreos
+ok  test_suma_solucion_de_a_star
+ok  test_suma_tamano_y_numeros
+
+24 pruebas, todas pasan

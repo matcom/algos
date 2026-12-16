@@ -1,0 +1,29 @@
+ok  test_a_emparejamiento_es_maximal
+ok  test_a_en_c5_todo_orden_da_4
+ok  test_a_garantia_teorema_2
+ok  test_a_paso_a_paso
+ok  test_a_resultado_exacto
+ok  test_b_arbol_k2_forma
+ok  test_b_arbol_k3_encuentra_013
+ok  test_b_coincide_con_fuerza_bruta_todo_k
+ok  test_b_k2_no_con_7_nodos
+ok  test_b_k3_si_con_5_nodos
+ok  test_b_traza_propia_igual_a_la_del_libro
+ok  test_c_certificado_dual_por_inspeccion
+ok  test_c_enumeracion_de_vertices_del_poliedro
+ok  test_c_lp_menor_igual_opt_y_cota_del_emparejamiento
+ok  test_c_redondeo
+ok  test_c_redondeo_independiente_del_orden
+ok  test_c_si_se_redondeara_con_estricto_se_rompe
+ok  test_c_unicidad_del_optimo_por_muestreo
+ok  test_c_valor_y_punto
+ok  test_d_biyeccion_cubrimientos_minimos_independientes_maximos
+ok  test_d_independiente_maximo
+ok  test_d_lema5_en_las_dos_direcciones_c5
+ok  test_d_tres_vertices_siempre_tienen_arista
+ok  test_entrada_es_c5
+ok  test_extension_ciclos_impares
+ok  test_optimo_es_3
+ok  test_tabla_de_razones
+
+27 pruebas, todas pasan
