@@ -372,57 +372,19 @@
 
   var EXAMPLES = [['sat', 'Saturación'], ['tri', 'Triángulo (grafo)'], ['c5', 'Ciclo de 5 (grafo)'], ['fail', 'El voraz falla (grafo)'],
     ['ex2', 'Ejemplo del paso 2'], ['rand', 'Grafo aleatorio'], ['barrio', 'Barrio de 6 casas']];
-  var TOUR = [
-    { preset: 'sat', title: '1 · El problema',
-      text: '<p>Cada <b>casa</b> puede llevar un panel con batería y cada <b>hora crítica</b> pide una demanda <span class="math">d<sub>h</sub></span>. La energía <b>satura</b>: lo que sobra de una hora llena se pierde (franja roja en la ficha).</p>' +
-        '<span class="eq">f(X) = Σ<sub>h</sub> w<sub>h</sub> · min{ d<sub>h</sub>, Σ<sub>j∈X</sub> a<sub>jh</sub> }</span>' +
-        '<p>Por eso el valor de una casa depende de cuáles ya están instaladas, y hay que elegir en conjunto.</p>',
-      tryit: 'Instala la casa 1 y luego la 2 y mira la ficha de 8–9 h: pide 4, llegan 6 y solo cuentan 4.',
-      ref: 'Definición formal: <b>Enunciado, «Modelo y notación»</b>.' },
-    { preset: 'tri', title: '2 · Es difícil (paso 1)',
-      text: '<p>Un <b>grafo</b> es un barrio particular: vértice = casa, arista = hora alimentada solo por sus dos extremos (d = w = a = 1). Por la saturación, una arista tocada por los dos extremos cuenta una vez, así que <span class="math">f(X)</span> = aristas tocadas y «cobertura de tamaño k» equivale a «<span class="math">f(X) ≥ |E|</span>».</p>' +
-        '<p>Si supiéramos resolver CCH-S rápido, resolveríamos la cobertura de vértices rápido. Por eso es NP-difícil.</p>',
-      tryit: 'Pulsa «Buscar cobertura» y mira los dos veredictos: siempre coinciden. Con k = 1 el triángulo no tiene cobertura; con k = 2 sí.',
-      ref: 'Demostración: <b>Paso 1, Lema 1 y Teorema 1</b>.' },
-    { preset: 'ex2', title: '3 · Se puede aproximar (paso 2)',
-      text: '<p>El <b>voraz</b> instala en cada paso la casa de mayor ganancia marginal (burbujas). Es rápido y no es perfecto, pero la submodularidad garantiza al menos <span class="math">1 − (1 − 1/q)<sup>q</sup> ≥ 63 %</span> del óptimo.</p>' +
-        '<p>El óptimo solo se calcula aquí por fuerza bruta (hasta 16 casas). Que ningún algoritmo rápido mejore el 63 % en general no se puede ver con ejemplos.</p>',
-      tryit: 'Pulsa «Voraz completo» y luego «Mostrar óptimo»: el voraz saca 5 y el óptimo 6, y la fila de garantía se cumple.',
-      ref: 'Demostraciones: <b>Paso 2, Lema 2, Teorema 1 y Teorema 2</b>.' }
-  ];
-  function tourGo(n) {
-    if (n < 0 || n >= TOUR.length) { st.tour = null; renderTab(); renderStats(); return; }
-    st.tour = n; st.example = TOUR[n].preset; load(TOUR[n].preset); renderStats(); $('tabBody').scrollTop = 0;
-  }
-
   function renderTab() {
     var body = $('tabBody'), scroll = body.scrollTop, inst = st.inst, h = '', top = '';
     var graph = C.isGraphForm(inst), q = Math.min(inst.k, inst.n);
-    if (st.tour != null) {
-      var T = TOUR[st.tour];
-      top += '<div class="tour"><div class="tour-head"><b>' + T.title + '</b><span>' + (st.tour + 1) + ' de ' + TOUR.length + '</span></div>' + T.text +
-        '<p class="try"><b>Pruébalo.</b> ' + T.tryit + '</p><p class="ref">' + T.ref + '</p>' +
-        '<div class="row"><button class="btn" data-act="tourPrev"' + (st.tour === 0 ? ' disabled' : '') + '>← Anterior</button>' +
-        '<button class="btn primary" data-act="tourNext">' + (st.tour === TOUR.length - 1 ? 'Terminar' : 'Siguiente →') + '</button>' +
-        '<button class="btn" data-act="tourEnd">Salir</button></div></div>';
-    } else {
-      top += '<h2>CCH-S en una maqueta</h2>' +
-        '<p>Elige dónde instalar paneles (k a la vez) para cubrir las horas críticas. La energía de una hora <b>satura</b>: lo que supera su demanda se pierde. Edita la maqueta con las herramientas de la izquierda y prueba las acciones de abajo.</p>' +
-        '<div class="row"><button class="btn primary" data-act="tourStart">▶ Recorrido guiado (3 pasos)</button></div>';
-    }
+    top += '<h2>CCH-S en una maqueta</h2>' +
+      '<p>Elige dónde instalar paneles (k a la vez) para cubrir las horas críticas. La energía de una hora <b>satura</b>: lo que supera su demanda se pierde. Edita la maqueta con las herramientas de la izquierda y prueba las acciones de abajo.</p>';
     var log = st.log.length ? '<ol class="log">' + st.log.map(function (s) { return '<li>' + s.replace(/^Paso \d+: /, '') + '</li>'; }).join('') + '</ol>' : '';
     h += '<div class="group"><label class="glabel" for="exSel">Ejemplo</label><select id="exSel" class="btn" data-sel="example" aria-label="Ejemplo">' +
       opts(EXAMPLES, st.example || 'sat') + '</select><button class="btn" data-act="clearX">Quitar paneles</button></div>' +
-      '<div class="group"><span class="glabel">Voraz</span><button class="btn' + (st.tour === 2 ? ' primary' : '') + '" data-act="greedyStep">Paso a paso</button><button class="btn" data-act="greedyAll">Completo</button></div>' +
+      '<div class="group"><span class="glabel">Voraz</span><button class="btn" data-act="greedyStep">Paso a paso</button><button class="btn" data-act="greedyAll">Completo</button></div>' +
       '<div class="group"><span class="glabel">Óptimo</span><button class="btn" data-act="showOpt">Mostrar</button><button class="btn" data-act="applyOpt">Instalar</button></div>' +
-      (graph ? '<div class="group"><span class="glabel">Grafo</span><button class="btn' + (st.tour === 1 ? ' primary' : '') + '" data-act="findCover">Buscar cobertura de vértices</button></div>' : '') +
+      (graph ? '<div class="group"><span class="glabel">Grafo</span><button class="btn" data-act="findCover">Buscar cobertura de vértices</button></div>' : '') +
       log;
-    h = top + h +
-      '<details class="why"><summary>¿Qué se demuestra aquí?</summary>' +
-      '<p><b>Saturación.</b> El valor de una casa depende de las ya instaladas; esa propiedad (submodularidad) es la que hace funcionar al voraz.</p>' +
-      '<p><b>Dificultad (paso 1).</b> Cuando la instancia tiene forma de grafo aparece el panel de veredictos: «¿hay cobertura de vértices?» y «¿se alcanza K = |E|?» siempre coinciden. Es la equivalencia de la reducción vista en ejemplos; la demostración está en <b>Paso 1, Teorema 1</b>.</p>' +
-      '<p><b>Aproximación (paso 2).</b> El voraz logra al menos 1 − (1 − 1/q)<sup>q</sup> del óptimo (q = ' + q + ' ahora). Demostración en <b>Paso 2, Teorema 1</b>; la cota no se puede mejorar en general (<b>Teorema 2</b>, Feige), cosa que ningún ejemplo puede mostrar.</p>' +
-      '<p>Con más de dos casas por hora, demandas o pesos distintos ya no es una instancia de la reducción: es el problema general, y el voraz y su garantía siguen valiendo.</p></details>';
+    h = top + h;
     body.innerHTML = h;
     body.scrollTop = scroll;
   }
@@ -450,7 +412,6 @@
           '<div>CCH-S: ¿existe X con f(X) ≥ K = |E| = ' + E_ + '? (óptimo = ' + fmt(opt) + ') <b class="' + (yes ? 'ok' : 'no') + '">' + (yes ? 'sí' : 'no') + '</b></div>' +
           '<div class="' + ((!!cov) === yes ? 'ok' : 'no') + '">' + ((!!cov) === yes ? '✓ Los dos veredictos coinciden' : '✗ No coinciden') + '</div></div>';
       } else {
-        if (st.tour === 1) html += '<div class="verdict warn">Esta instancia ya no tiene la forma de la reducción (cada hora con exactamente dos casas, aportes 1, d = w = 1).</div>';
       }
     }
     $('stats').innerHTML = html;
@@ -519,10 +480,6 @@
     else if (a === 'showOpt') showOpt();
     else if (a === 'applyOpt') applyOpt();
     else if (a === 'findCover') findCover();
-    else if (a === 'tourStart') tourGo(0);
-    else if (a === 'tourNext') tourGo(st.tour + 1);
-    else if (a === 'tourPrev') tourGo(st.tour - 1);
-    else if (a === 'tourEnd') { st.tour = null; renderTab(); }
     else if (a === 'addHour') addHour();
     else if (a === 'delHour' && st.sel && st.sel.type === 'hour') removeHour(st.sel.i);
     else if (a === 'clearX') { st.X = []; st.install = {}; st.log = []; touchX(); renderTab(); }
@@ -534,7 +491,7 @@
   $('hourChips').addEventListener('mouseleave', function () { st.hoverHour = null; });
   document.addEventListener('change', function (e) {
     var t = e.target;
-    if (t.dataset && t.dataset.sel === 'example') { st.example = t.value; st.tour = null; load(t.value); renderStats(); return; }
+    if (t.dataset && t.dataset.sel === 'example') { st.example = t.value; load(t.value); renderStats(); return; }
     if (t.id === 'kRange' || t.id === 'timeRange') return;
     if (t.dataset && t.dataset.f && st.sel) {
       var inst = st.inst;

@@ -234,12 +234,6 @@ select.btn { padding-right: 6px; }
 .hud-edit .mini.danger:hover { border-color: #e5484d; color: #e5484d; }
 @media (max-width: 980px) { .sky-hud.mini { max-width: calc(100% - 24px); } }
 
-.tour { border: 1px solid var(--accent); border-radius: 12px; padding: 10px 12px 2px; margin-bottom: 12px; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
-.tour-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; font-size: 1rem; }
-.tour-head span { font-size: .75rem; color: var(--muted); font-weight: 700; }
 .group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 8px; }
 .glabel { font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); min-width: 62px; }
-.why { margin: 10px 0 8px; font-size: .88rem; }
-.why summary { cursor: pointer; font-weight: 700; color: var(--accent); }
-.why p { margin: 6px 0; }
 .btn:disabled { opacity: .45; cursor: default; }
