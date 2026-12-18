@@ -26,6 +26,12 @@ proyecto se publican tal como están aquí.
 - `Lectures/2026/`: el curso actual. `plan.md` fija qué entra en cada conferencia y
   el orden. Cada conferencia vive en `NN-tema/`, y `figuras.py` es el módulo de
   figuras que comparten todas.
+- `Lectures/2026/libro/`: el libro del curso, con cada conferencia como un capítulo.
+  Su sitio se publica en <https://matcom.github.io/algos/> y el PDF completo en
+  <https://matcom.github.io/algos/daa.pdf>. El PDF lo construye el CI, porque necesita
+  unos 3,5 GB de memoria; en local se construye con `--only libro` en una máquina que
+  los tenga, y no se sube al repositorio.
+  Cómo se agrega un capítulo está en `know-how/escribiendo-un-capitulo-del-libro.md`.
 - `Lectures/*.md`: notas de cursos anteriores, en inglés. Son material de consulta y
   no se editan como parte del curso 2026.
 - `Problems/`: problemas de práctica por tema.
@@ -37,8 +43,12 @@ proyecto se publican tal como están aquí.
 Los cambios van directo a `main`, sin issue ni PR. El material se publica al ritmo del
 curso, y un PR pendiente retrasaría una conferencia que los estudiantes ya esperan.
 
-No hay `make` ni CI. Las comprobaciones de una conferencia (render, trazas, figuras,
-páginas y números) están en el know-how.
+No hay `make`. El único workflow, `libro`, construye el sitio y el PDF del libro y los
+publica en GitHub Pages en cada push a `main` que toque `Lectures/2026/`. Por eso, antes
+de subir a `main` un cambio en `Lectures/2026/`, se construye el sitio en local
+(`scriptorium render scriptorium.yaml --only sitio` en `Lectures/2026/libro/`) y se
+cuentan sus tracebacks y figuras: un push con un bloque roto publica el traceback. Las comprobaciones de una conferencia (render,
+trazas, figuras, páginas y números) están en el know-how.
 
 El menú de procedimientos se imprime con:
 
