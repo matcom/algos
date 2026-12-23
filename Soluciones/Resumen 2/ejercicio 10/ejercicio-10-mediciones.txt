@@ -1,0 +1,16 @@
+m = 2, plazos 1..n//(2m)+1, promedio de 5 instancias por tamaño; operaciones (aristas/pasos examinados)
+    n       conteo  incremental             hk  hk/conteo  s conteo   s incr     s hk
+   10          145          126            783          5    0.0000    0.000    0.000
+   20          579          953           7309         13    0.0000    0.000    0.001
+   40         2246         4637          54572         24    0.0001    0.001    0.004
+   80         8907        37388         499933         56    0.0002    0.014    0.035
+  160        35434       270279        5088253        144    0.0007    0.038    0.350
+  320       141081      2171647       50438123        358    0.0028    0.285    3.414
+pendientes log-log: conteo 1.98  incremental 2.79  hk 3.18
+
+n = 120, promedio de 5 instancias, según el número de máquinas
+  m     conteo  incremental           hk  hk/conteo
+  1      19837        99720      1806100         91
+  2      19933       114523      1852110         93
+  4      20090       134501      1838894         92
+  8      20070       140194      1705405         85
