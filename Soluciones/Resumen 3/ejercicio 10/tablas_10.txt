@@ -1,0 +1,59 @@
+
+======== (a) la noche de 200 trabajos, m = 4  (semilla 10)
+T = 1970  mayor tarea = 71  T/m = 492.5  cota inferior = 493
+LPT: makespan 493  cargas [493, 493, 492, 492]  Graham (orden de llegada): 499
+
+======== (a) 1000 noches: LPT contra la cota inferior
+diferencia LPT - cota: {0: 990, 1: 10}
+peor razón certificada L/cota: 1.0021645021645023
+
+======== (a) la entrada donde LPT alcanza la garantía
+m=3: tareas [5, 5, 4, 4, 3, 3, 3]  LPT 11  OPT 9  razón 11/9  garantía 11/9
+m=4: tareas [7, 7, 6, 6, 5, 5, 4, 4, 4]  LPT 15  OPT 12  razón 5/4  garantía 5/4
+m=5: tareas [9, 9, 8, 8, 7, 7, 6, 6, 5, 5, 5]  LPT 19  OPT 15  razón 19/15  garantía 19/15
+
+======== (a) costo del PTAS (m^k asignaciones) con n = 200
+m=  4 eps=1/2  k=  4  m^k = 10^2.4  cota 1+(1-1/m)eps = 1.3750  (LPT: 1.2500)
+m=  4 eps=1/3  k=  8  m^k = 10^4.8  cota 1+(1-1/m)eps = 1.2500  (LPT: 1.2500)
+m=  4 eps=1/4  k= 12  m^k = 10^7.2  cota 1+(1-1/m)eps = 1.1875  (LPT: 1.2500)
+m=  4 eps=1/5  k= 16  m^k = 10^9.6  cota 1+(1-1/m)eps = 1.1500  (LPT: 1.2500)
+m=  4 eps=1/10 k= 36  m^k = 10^21.7  cota 1+(1-1/m)eps = 1.0750  (LPT: 1.2500)
+m=200 eps=1/2  k=200  m^k = 10^460.2  cota 1+(1-1/m)eps = 1.4975  (LPT: 1.3317)
+m=200 eps=1/3  k=200  m^k = 10^460.2  cota 1+(1-1/m)eps = 1.3317  (LPT: 1.3317)
+m=200 eps=1/4  k=200  m^k = 10^460.2  cota 1+(1-1/m)eps = 1.2488  (LPT: 1.3317)
+m=200 eps=1/5  k=200  m^k = 10^460.2  cota 1+(1-1/m)eps = 1.1990  (LPT: 1.3317)
+m=200 eps=1/10 k=200  m^k = 10^460.2  cota 1+(1-1/m)eps = 1.0995  (LPT: 1.3317)
+
+======== (a) m = 200
+5000 trabajos, 200 servidores: LPT 249  cota 249  razón <= 1.0
+garantía LPT con m=200: 1.3316666666666668  Graham: 1.995
+200 trabajos y 200 servidores: LPT = 106  mayor tarea = 106
+
+======== (b) un servidor, W = 480 min  (semilla 11)
+T = 2124 min de trabajo contra 480 disponibles; beneficio total 2714
+tabla por pesos : valor 889, 51 trabajos, 480 min, 96200 celdas, 0.0058 s
+tabla por valores: valor 889, 543000 celdas, 0.0357 s
+FPTAS eps=1/2: valor 889 (1.0000 del óptimo), 2628600 celdas, 0.193 s
+FPTAS eps=1/10: valor 889 (1.0000 del óptimo), 13220000 celdas, 0.998 s
+FPTAS eps=1/100: 132370200 celdas
+goloso por densidad: valor 889 (1.0000 del óptimo)
+1000 noches: el goloso queda por debajo del óptimo en 115; peor fracción 0.9943
+goloso sin razón: W=480, (p=1,v=2), (p=480,v=480): 2 contra 480
+
+======== (b) varios servidores: mochilas sucesivas (heurística, sin garantía del libro)
+300 entradas pequeñas: peor fracción 0.636; dejó de ser óptima en 62
+4 servidores de 480, 200 trabajos, sucesivas: 2417 | cota superior trivial: suma de beneficios = 2566 | 1 servidor: 837
+
+======== (c) 12 locales  (semilla 21)
+Held-Karp: 39.99 min, 0.011 s; operaciones 2^n n^2 = 589824
+árbol mínimo 30.07 | doble árbol 48.74 (1.2188) | Christofides 42.87 (1.0721), impares 4, w(M) 13.40
+20 mapas de 12 locales: doble árbol peor 1.407, medio 1.218; Christofides peor 1.158, medio 1.079
+
+======== (c) 120 locales  (semilla 23)
+w(T) = 90.83, w(M) = 30.69, cota inferior max(w(T), 2w(M)) = 90.83
+doble árbol 141.60 (razón certificada <= 1.559); 0.002 s
+vértices de grado impar en el árbol: 50
+Christofides-Edmonds 115.33 (<= 1.270); 0.156 s
++ 2-opt sobre doble árbol 114.01 (<= 1.255); sobre Christofides 106.10 (<= 1.168); 0.008 s
+Held-Karp n=120: 1.914e+40 operaciones = 6.07e+23 años a 10^9 op/s; cociente con n=12: 3.25e+34
+memoria Held-Karp n=120: 2^119 * 120 = 7.98e+37 celdas

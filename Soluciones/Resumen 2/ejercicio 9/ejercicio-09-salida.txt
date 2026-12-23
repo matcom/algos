@@ -1,0 +1,64 @@
+
+== (a) quickselect, n = 100,000, k = 49,999 (la mediana), 10,000 corridas sobre la MISMA entrada ==
+media medida        3.3930 n   (error estándar 0.0097)
+media exacta        3.3854 n   (fórmula verificada contra la recurrencia); z = +0.78
+desviación estándar 0.9686 n
+mínimo / máximo     1.538 n / 8.378 n
+cuantiles 50 / 90 / 99 / 99.9 %: 3.265 / 4.711 / 6.052 / 7.273
+
+    t  corridas >= t·media  fracción    IC 95 % (Wilson)  Markov 1/t  medido/Markov
+  1.1                3,265    0.3265    [0.3174, 0.3358]      0.9091          0.359
+  1.2                2,301    0.2301    [0.2220, 0.2385]      0.8333          0.276
+  1.5                  550    0.0550    [0.0507, 0.0596]      0.6667          0.083
+    2                   29    0.0029    [0.0020, 0.0042]      0.5000          0.006
+    3                    0    0.0000    [0.0000, 0.0004]      0.3333          0.000
+
+Pr[C >= 4n] = 0.2489  [0.2405, 0.2575]   (4n = 1.179 veces la media; Markov: 0.848)
+corridas con C >= 8n (la cota del libro, sobre la ESPERANZA): 3 de 10,000
+
+== (c) n = 100,000, k = la mediana; quickselect y híbrido: 1 000 corridas; mediana de medianas: determinista ==
+  entrada |                quickselect | mediana de medianas |                    híbrido |  cambia | ms por corrida (media)
+          |   media      mín      máx   |            comp / n |   media      mín      máx   |         |    QS     MM    híb
+     azar |   3.411    1.562    7.725   |               9.907 |   3.756    1.562   12.348   |   0.246 |   2.0   35.4    4.6   extra pareado +0.345
+ ordenada |   3.407    1.556    7.812   |               7.473 |   3.605    1.556    9.170   |   0.248 |   0.6   34.2    2.8   extra pareado +0.198
+  iguales |   1.000    1.000    1.000   |               3.500 |   1.000    1.000    1.000   |   0.000 |   0.1    2.8    0.1   extra pareado +0.000
+(mediana de medianas con entrada al azar: promedio de 20 permutaciones distintas, cuyo rango es 9.721 a 9.980)
+
+== (c) el híbrido según k (entrada al azar, n = 100 000, 1 000 corridas por k) ==
+      k  quickselect   híbrido  extra pareado   cambia
+      0        1.992     2.007         +0.015    0.010
+  10000        2.655     2.752         +0.097    0.086
+  25000        3.151     3.382         +0.230    0.172
+  49999        3.397     3.706         +0.308    0.256
+  99999        2.001     2.013         +0.013    0.013
+
+== (c) escala: la mediana de una entrada al azar, comparaciones por elemento ==
+        n  corridas  quickselect  mediana de medianas   híbrido  extra pareado   cambia
+    1,000     2,000        3.328                8.878     3.546         +0.218    0.212
+   10,000     2,000        3.388                9.605     3.702         +0.315    0.251
+  100,000     1,000        3.411                9.939     3.756         +0.345    0.246
+1,000,000       300        3.283               10.039     3.556         +0.273    0.223
+
+== (b) peor caso medido: el pivote lo elige un adversario (la mediana) ==
+quickselect puro contra el adversario "siempre el mínimo"  (cuenta exacta (k+1)(n-1) - k(k+1)/2):
+       n   comparaciones  por elemento         fórmula
+   1,000         374,750         374.8         374,750
+   3,000       3,374,250        1124.8       3,374,250
+  10,000      37,497,500        3749.8      37,497,500
+  30,000     337,492,500       11249.8     337,492,500
+
+híbrido contra los cuatro adversarios y tres entradas (comparaciones por elemento; peor de las 12 combinaciones):
+        n  quickselect  + mediana de medianas   total   cota demostrada 5 + U(n)/n
+    1,000         4.99                   9.25   14.23                        48.22
+   10,000         5.00                   9.67   14.67                        47.21
+  100,000         5.00                   9.93   14.93                        46.46
+1,000,000         5.00                  10.06   15.06                        46.01
+(la cota demostrada es 5n + U(n); el mayor U(m)/m para m <= 10^6 es 44.6324, en m = 136; lo que se demuestra es U(m) <= 80 m, o sea un total de 85 n)
+
+== (c) todas las claves iguales con el reparto en dos partes (el error plantado del capítulo 8, §6) ==
+                             algoritmo         n   comparaciones  por elemento
+      quickselect, tres partes (libro)     2,000           1,999          1.00
+               quickselect, dos partes     2,000       1,499,500         749.8
+              híbrido sobre dos partes   100,000         849,965          8.50   (5.00 n + 3.50 n)
+
+(tiempo total 85 s)

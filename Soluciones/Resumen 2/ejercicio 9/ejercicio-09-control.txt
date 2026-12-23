@@ -1,0 +1,5 @@
+quickselect_libro, n = 100,000, k = 49,999, 10,000 corridas con Random(9): 125 s
+corridas con el MISMO número de comparaciones que la versión con numpy: 10,000 de 10,000
+media del código del libro 3.3930 n; máximo 8.378 n; Pr[C >= 4n] = 0.2489
+seleccionar_libro (mediana de medianas): 0.13 s por corrida sobre listas de Python
+hibrido_libro (monedas al azar, presupuesto 4n): 0.02 s por corrida sobre listas de Python

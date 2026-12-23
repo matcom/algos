@@ -1,0 +1,22 @@
+ok  test_a_aislados_no_cambian_el_lp
+ok  test_a_ejemplos_de_cada_cota
+ok  test_a_lema1_todo_emparejamiento_cabe_bajo_todo_cubrimiento
+ok  test_a_lp_es_cota_inferior_del_optimo
+ok  test_a_relajacion_vale_al_menos_cada_emparejamiento
+ok  test_b_cota_valida_en_cada_nodo_visitado
+ok  test_b_exacto_con_las_cuatro_cotas
+ok  test_b_igual_a_cover_k_del_libro
+ok  test_b_invariante_cada_poda_cumple_la_desigualdad
+ok  test_b_no_depende_del_orden_de_las_aristas
+ok  test_b_poda_estricta_tambien_es_exacta_pero_visita_mas
+ok  test_casos_borde
+ok  test_contraejemplo_minimo_de_la_cota_mala
+ok  test_cotas_falsas_dan_respuestas_malas
+ok  test_datos_medidos_coinciden_con_la_teoria
+ok  test_ejemplos_del_texto
+ok  test_empates_poda_estricta_pierde_todo_el_ahorro_en_p4
+ok  test_familia_p4_formulas_de_nodos
+ok  test_monotonia_de_nodos
+
+19 pruebas, todas pasan
+errores de las cotas falsas sobre 600 grafos: {'aristas': 91, 'doble': 108, 'emparejamiento': 0, 'LP': 0}
