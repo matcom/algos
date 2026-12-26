@@ -1,0 +1,5 @@
+Ejemplo: e(v) = {'s': -1, 'a': -1, 'b': 1, 't': 1} D = 2 flujo máximo S->T = 2
+  red auxiliar: [('s->a', 2), ('s->b', 2), ('a->b', 2), ('a->t', 2), ('b->t', 2), ('t->s', inf), ('S->b', 1), ('S->t', 1), ('s->T', 1), ('a->T', 1)]
+  flujo factible f = {'sa': 2, 'sb': 0, 'ab': 2, 'at': 0, 'bt': 2} valor 2
+Ejemplo sin solución: e(v) = {'s': 0, 'a': -3, 'b': 3, 't': 0} D = 3 flujo máximo = 2 | lado de S del corte: ['b']
+800 redes al azar: 458 factibles y 342 no factibles; la reducción coincide con la fuerza bruta en todas y el f = lam + g que devuelve cumple las cotas y la conservación
