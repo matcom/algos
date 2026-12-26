@@ -1,0 +1,12 @@
+(c) pi(T) >= T/ln T para todo T entero en [17, 20000000]: True; razón mínima 1.06800 en T = 19904196 (pi = 1264853)
+    por debajo de 17 falla en T = [2, 3, 4, 5, 6, 9, 10]
+n = 1000: hace falta pi(T) >= n^2 = 1000000. El menor T con T/ln T >= n^2 es 16626509 (T/ln T = 1000000.0; con T - 1: 999999.9); ahí pi(T) = 1068792
+    el menor T con pi(T) >= n^2 (por la criba) es 15485863, el primo número 1000000
+    bits: p y x mod p, cada uno < T = 16626509 < 2^24: 2 * 24 = 48 bits, contra n = 1000
+    peor caso: x - y = producto de los primeros 129 primos (hasta 727), < 2^1000; lo dividen 129 primos <= T, error = 129/1068792 = 1.21e-04 (cota n/pi(T) = 9.36e-04, 1/n = 1e-03)
+    simulación: 200000 primos al azar <= T contra ese x - y: lo dividen 24 (1.20e-04)
+(d) T = ceil(4 n^2 ln n) cumple T/ln T >= n^2 para n = 3..10^6: True
+    n = 10: T = 922, bits = 2 ceil(log2 T) = 20 (4 log2 n = 13.3)
+    n = 1000: T = 27631022, bits = 2 ceil(log2 T) = 50 (4 log2 n = 39.9)
+    n = 1000000: T = 55262042231858, bits = 2 ceil(log2 T) = 92 (4 log2 n = 79.7)
+    n = 1000000000: T = 82893063347785646080, bits = 2 ceil(log2 T) = 134 (4 log2 n = 119.6)
