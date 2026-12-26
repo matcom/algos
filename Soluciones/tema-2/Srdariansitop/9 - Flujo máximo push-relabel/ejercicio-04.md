@@ -8,7 +8,7 @@
 
 - El **invariante** de la §3: $h(t) = 0$ y $h(x) \le h(y) + 1$ para toda arista residual $(x, y)$. Sumado a lo largo de un camino residual de $k$ aristas de $x$ a $y$: $h(x) \le h(y) + k$.
 - El **lema del camino de vuelta** de la §4: todo vértice con exceso tiene un camino residual a $s$.
-- Que el genérico termina (§9) y que al terminar el preflujo es un flujo máximo (§5).
+- Que el genérico termina (§6 a §8) y que al terminar el preflujo es un flujo máximo (§4).
 
 ## Si $h(u) \ge V$, no hay camino residual de $u$ a $t$
 
@@ -20,10 +20,10 @@
 2. Sus $k + 1$ vértices son distintos, así que $k + 1 \le V$, y $k \le V - 1$.
 3. Por el invariante sumado sobre el camino, $h(u) \le h(t) + k = k \le V - 1$.
 4. Si $u \ne s$, el camino no puede pasar por $s$: si pasara, el tramo de $s$ a $t$ sería un camino residual de $s$ a $t$, que da $V = h(s) \le 0 + (V - 1)$, absurdo. Entonces sus vértices están en $V \setminus \{s\}$, son a lo sumo $V - 1$, y $k \le V - 2$. Queda $h(u) \le V - 2$.
-5. El mismo argumento con $u = s$ (paso 3) da $V \le V - 1$, absurdo: **nunca hay camino residual de $s$ a $t$**, que es el lema de la §5.
+5. El mismo argumento con $u = s$ (paso 3) da $V \le V - 1$, absurdo: **nunca hay camino residual de $s$ a $t$**, que es la última línea de la demostración de la §4 (y lo que la §5 muestra que se rompe si $h(s) < V$).
 6. Contrarrecíproco: si $h(u) \ge V$ (y de hecho basta $h(u) \ge V - 1$), no hay camino residual de $u$ a $t$. $\blacksquare$
 
-La demostración es la de la §5 aplicada a $u$ en lugar de $s$: la altura es una cota inferior de la distancia residual a $t$, y un camino simple no puede medir más de $V - 1$ aristas.
+La demostración es la de la última línea de la §4 aplicada a $u$ en lugar de $s$: la altura es una cota inferior de la distancia residual a $t$, y un camino simple no puede medir más de $V - 1$ aristas.
 
 ## ¿Qué quiere decir esto sobre el exceso de $u$?
 
@@ -35,8 +35,8 @@ Llamemos $N$ al conjunto de vértices, distintos de $s$, que en un momento dado 
 
 **Consecuencias para el exceso de $u$ cuando $h(u) \ge V$:**
 
-1. **No llegará a $t$ mientras $u$ no tenga camino a $t$.** Cada empuje lo lleva a vértices sin camino a $t$, o a $s$. Lo que necesitaría para llegar a $t$ es que se abra un camino nuevo, y eso solo pasa cuando un empuje de otro vértice crea la arista inversa. Para $u$ eso no sirve: su altura no baja nunca, y mientras $h(u) \ge V - 1$ el primer lema le prohíbe tener camino a $t$. Desde que $u$ alcanza la altura $V$, **ningún camino residual de $u$ a $t$ vuelve a aparecer**.
-2. **Vuelve a $s$.** Por el lema del camino de vuelta, $u$ sí tiene un camino residual a $s$, y cuando el genérico termina no queda exceso en ningún vértice interno (§9). El exceso de $u$ solo puede salir por empujes y, por lo anterior, va pasando entre vértices de $N$ hasta acabar en $s$. Es el exceso que el preflujo inicial mandó de más y que el flujo máximo no puede usar.
+1. **$u$ no puede mandarlo hacia $t$.** Cada empuje de $u$ lo lleva a un vértice sin camino a $t$, o a $s$ (segundo lema). Y esto no cambia más adelante: la altura de $u$ no baja nunca, y mientras $h(u) \ge V - 1$ el primer lema le prohíbe tener camino a $t$. Desde que $u$ alcanza la altura $V$, **ningún camino residual de $u$ a $t$ vuelve a aparecer**.
+2. **El camino que sí tiene es hacia $s$.** Por el lema del camino de vuelta, mientras $u$ tenga exceso hay un camino residual de $u$ a $s$. El algoritmo termina sin activos (§4; termina por las §6 a §8), así que $u$ se queda sin exceso, y todo lo que tenía salió por empujes a vértices sin camino a $t$, o a $s$. Es el exceso que el preflujo inicial mandó de más y que no cabe hacia $t$ desde $u$. Lo habitual es que termine en $s$, como en el ejemplo de abajo. Que las unidades no se pueden seguir una a una lo muestra la precisión de más abajo: un vértice de $N$ de altura baja puede volver a llegar a $t$.
 3. **Por eso puede subir sin miedo.** El algoritmo no "sabe" que el exceso de $u$ es sobrante: lo descubre subiendo $u$ por encima de $h(s) = V$, momento en que $u$ puede empujar hacia $s$ por la inversa de una arista de $s$ o por una cadena de vértices que también subieron. Las heurísticas de la §11 adelantan justo esto: el relabel global pone de una vez $h(u) = V + d_s(u)$ a los vértices sin camino a $t$, y el gap los sube por encima de $V$ en cuanto se ve que no pueden bajar a $t$.
 
 **Una precisión.** El conjunto $N$ en general **no** es monótono: un vértice de altura baja que no llega a $t$ puede volver a llegar si un vecino que sí llega le empuja exceso, porque entonces aparece la inversa. En las redes al azar del script pasó 412 veces, y en todas el vértice nunca había pasado de $V - 2$, como exige el primer lema. Lo que sí es definitivo es superar $V - 2$.
