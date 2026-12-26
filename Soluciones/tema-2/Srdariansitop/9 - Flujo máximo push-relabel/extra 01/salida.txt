@@ -1,0 +1,31 @@
+Orden de las aristas de cada vértice (ady, con inversas):
+  s: s->a, s->b
+  a: a->s (inv), a->b, a->c
+  b: b->s (inv), b->a (inv), b->c, b->t
+  c: c->a (inv), c->b (inv), c->t
+  t: t->b (inv), t->c (inv)
+paso | operación | alturas s a b c t | excesos a b c | recibido por t
+   0 | inicio: saturar s->a, s->b | [5, 0, 0, 0, 0] | [3, 3, 0] | 0
+   1 | reetiquetar a (sube 1) | [5, 1, 0, 0, 0] | [3, 3, 0] | 0
+   2 | empujar 2 por a->b, saturante | [5, 1, 0, 0, 0] | [1, 5, 0] | 0
+   3 | empujar 1 por a->c, no saturante | [5, 1, 0, 0, 0] | [0, 5, 1] | 0
+   4 | reetiquetar b (sube 1) | [5, 1, 1, 0, 0] | [0, 5, 1] | 0
+   5 | empujar 1 por b->c, saturante | [5, 1, 1, 0, 0] | [0, 4, 2] | 0
+   6 | empujar 2 por b->t, saturante | [5, 1, 1, 0, 0] | [0, 2, 2] | 2
+   7 | reetiquetar b (sube 1) | [5, 1, 2, 0, 0] | [0, 2, 2] | 2
+   8 | empujar 2 por b->a (inv), saturante | [5, 1, 2, 0, 0] | [2, 0, 2] | 2
+   9 | empujar 1 por a->c, saturante | [5, 1, 2, 0, 0] | [1, 0, 3] | 2
+  10 | reetiquetar a (sube 2) | [5, 3, 2, 0, 0] | [1, 0, 3] | 2
+  11 | empujar 1 por a->b, no saturante | [5, 3, 2, 0, 0] | [0, 1, 3] | 2
+  12 | reetiquetar b (sube 2) | [5, 3, 4, 0, 0] | [0, 1, 3] | 2
+  13 | empujar 1 por b->a (inv), saturante | [5, 3, 4, 0, 0] | [1, 0, 3] | 2
+  14 | reetiquetar a (sube 2) | [5, 5, 4, 0, 0] | [1, 0, 3] | 2
+  15 | empujar 1 por a->b, no saturante | [5, 5, 4, 0, 0] | [0, 1, 3] | 2
+  16 | reetiquetar b (sube 2) | [5, 5, 6, 0, 0] | [0, 1, 3] | 2
+  17 | empujar 1 por b->s (inv), no saturante | [5, 5, 6, 0, 0] | [0, 0, 3] | 2
+  18 | reetiquetar c (sube 1) | [5, 5, 6, 1, 0] | [0, 0, 3] | 2
+  19 | empujar 3 por c->t, saturante | [5, 5, 6, 1, 0] | [0, 0, 0] | 5
+cuenta: {'reetiquetar': 8, 'saturante': 7, 'no saturante': 4} total 19
+flujo final: 5 | por arista: {'sa': 3, 'sb': 2, 'ab': 1, 'ac': 2, 'bc': 1, 'bt': 2, 'ct': 3}
+alturas finales: {'s': 5, 'a': 5, 'b': 6, 'c': 1, 't': 0} | devuelto a s: 1
+corte mínimo por fuerza bruta: 5
