@@ -1,0 +1,32 @@
+6000 redes al azar (V = 3..8), 48728 estados: nunca hay camino residual de s a t; ningún vértice con h >= V - 1 llega a t; ningún empuje sale de N hacia un vértice que llega a t
+  412 veces un vértice de N volvió a llegar a t (por un empuje que le llegó); en todas, ese vértice nunca había pasado de V - 2
+  V = 3: mayor altura de un vértice que llega a t = 1 (V - 2 = 1); estados con h >= V - 1: 1183
+  V = 4: mayor altura de un vértice que llega a t = 2 (V - 2 = 2); estados con h >= V - 1: 3450
+  V = 5: mayor altura de un vértice que llega a t = 3 (V - 2 = 3); estados con h >= V - 1: 6577
+  V = 6: mayor altura de un vértice que llega a t = 3 (V - 2 = 4); estados con h >= V - 1: 10012
+  V = 7: mayor altura de un vértice que llega a t = 3 (V - 2 = 5); estados con h >= V - 1: 13084
+  V = 8: mayor altura de un vértice que llega a t = 4 (V - 2 = 6); estados con h >= V - 1: 14468
+Ejemplo de la §2: (paso, alturas, N, exceso en N, recibido por t, devuelto a s)
+   0 inicio        h=[5, 0, 0, 0, 0] N=[] exceso en N=0 t=0 s=0
+   1 reetiquetar   h=[5, 1, 0, 0, 0] N=[] exceso en N=0 t=0 s=0
+   2 saturante     h=[5, 1, 0, 0, 0] N=[] exceso en N=0 t=0 s=0
+   3 saturante     h=[5, 1, 0, 0, 0] N=['a'] exceso en N=0 t=0 s=0
+   4 reetiquetar   h=[5, 1, 1, 0, 0] N=['a'] exceso en N=0 t=0 s=0
+   5 saturante     h=[5, 1, 1, 0, 0] N=['a'] exceso en N=0 t=0 s=0
+   6 saturante     h=[5, 1, 1, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+   7 reetiquetar   h=[5, 1, 2, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+   8 saturante     h=[5, 1, 2, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+   9 reetiquetar   h=[5, 3, 2, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  10 saturante     h=[5, 3, 2, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  11 reetiquetar   h=[5, 3, 4, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  12 saturante     h=[5, 3, 4, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  13 reetiquetar   h=[5, 5, 4, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  14 saturante     h=[5, 5, 4, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  15 reetiquetar   h=[5, 5, 6, 0, 0] N=['a', 'b'] exceso en N=1 t=1 s=0
+  16 no saturante  h=[5, 5, 6, 0, 0] N=['a', 'b'] exceso en N=0 t=1 s=1
+  17 reetiquetar   h=[5, 5, 6, 1, 0] N=['a', 'b'] exceso en N=0 t=1 s=1
+  18 saturante     h=[5, 5, 6, 1, 0] N=['a', 'b', 'c'] exceso en N=2 t=3 s=1
+  19 reetiquetar   h=[5, 5, 6, 6, 0] N=['a', 'b', 'c'] exceso en N=2 t=3 s=1
+  20 no saturante  h=[5, 5, 6, 6, 0] N=['a', 'b', 'c'] exceso en N=2 t=3 s=1
+  21 reetiquetar   h=[5, 6, 6, 6, 0] N=['a', 'b', 'c'] exceso en N=2 t=3 s=1
+  22 no saturante  h=[5, 6, 6, 6, 0] N=['a', 'b', 'c'] exceso en N=0 t=3 s=3
