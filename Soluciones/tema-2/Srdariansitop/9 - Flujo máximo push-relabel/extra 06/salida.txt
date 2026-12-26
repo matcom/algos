@@ -1,0 +1,6 @@
+3000 redes al azar (V = 3..8): genérico con gap tras cada operación (subiendo a V + 1); 554 gaps aplicados; en cada paso se cumplió el invariante, ninguna altura bajó ni pasó de 2V - 1, y el flujo coincidió con el corte mínimo. Con la variante 'subir a V' también.
+  operaciones (sin contar los gaps): con gap 13302, sin gap 22176; menos en 529 redes, más en 0, iguales en 2471
+mayor_etiqueta(gap=True) del capítulo: 1000 redes al azar, coincide con el oráculo
+subir solo a los activos: contraejemplo con V = 4, aristas [(0, 2, 1), (2, 1, 1)]
+  hueco en 1; alturas antes [4, 2, 3, 0], después [4, 2, 5, 0]; excesos [-1, 0, 1, 0]
+  aristas residuales que violan el invariante: [(2, 1)]
