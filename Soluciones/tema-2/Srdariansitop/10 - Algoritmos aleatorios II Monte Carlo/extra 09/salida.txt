@@ -1,0 +1,15 @@
+impares 5 <= n < 10^6: 78496 primos y 421502 compuestos; Miller-Rabin con 10 rondas difiere de la criba en 0 números []
+comprobado: para todo primo 5 <= p < 2000, todas las bases dicen "primo"
+compuestos impares 9 <= n < 10^4: 3771; mayor fracción de bases que dicen "primo": 14/59 = 0.2373 en n = 1891 = 31·61, n - 1 = 2^s d con (s, d) = (1, 945)
+   los 8 mayores: 1891 (14/59 = 0.2373), 703 (8/35 = 0.2286), 8911 (445/2227 = 0.1998), 91 (2/11 = 0.1818), 2701 (242/1349 = 0.1794), 6533 (528/3265 = 0.1617), 5461 (440/2729 = 0.1612), 1541 (120/769 = 0.1560)
+   compuestos sin ninguna base mentirosa en {2..n-2}: 2552 de 3771; con fracción > 1/4: 0
+Carmichael 561: engañan a Fermat 318 bases de 558 (0.5699); a Miller-Rabin 8 (0.01434); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 3.67e-19
+Carmichael 1105: engañan a Fermat 766 bases de 1102 (0.6951); a Miller-Rabin 28 (0.02541); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 1.12e-16
+Carmichael 1729: engañan a Fermat 1294 bases de 1726 (0.7497); a Miller-Rabin 160 (0.09270); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 4.69e-11
+Carmichael 2465: engañan a Fermat 1790 bases de 2462 (0.7271); a Miller-Rabin 68 (0.02762); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 2.58e-16
+Carmichael 2821: engañan a Fermat 2158 bases de 2818 (0.7658); a Miller-Rabin 268 (0.09510); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 6.05e-11
+Carmichael 6601: engañan a Fermat 5278 bases de 6598 (0.7999); a Miller-Rabin 328 (0.04971); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 9.22e-14
+Carmichael 8911: engañan a Fermat 7126 bases de 8908 (0.8000); a Miller-Rabin 1780 (0.19982); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 1.01e-07
+Carmichael 10585: engañan a Fermat 8062 bases de 10582 (0.7619); a Miller-Rabin 628 (0.05935); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 5.42e-13
+Carmichael 15841: engañan a Fermat 12958 bases de 15838 (0.8182); a Miller-Rabin 808 (0.05102); 10 rondas dicen "primo" con probabilidad exacta (m/(n-3))^10 = 1.19e-13
+8911 con Miller-Rabin: fracción 445/2227; rondas para error < 1e-9: 13 (8.10e-10 < 1e-9 <= 4.05e-09)
