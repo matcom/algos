@@ -1,0 +1,15 @@
+Red de Zwick con M = 3: flujo máximo (Dinic, aritmética exacta) = 7.000000 = 7 + 0 sqrt5 | fases (distancia, aumentos): [(2, 2), (3, 1)]
+  corte mínimo por fuerza bruta: 7.000000
+Orientaciones y capacidades de las especiales con las que p0 y 6 rondas (p1,p2,p1,p3) son posibles: [[('v2', 'v1', 1), ('v2', 'v3', 1), ('v4', 'v3', 'r')]]
+Ford-Fulkerson con los caminos elegidos: 1 + 4*40 aumentos; el invariante (residuos (r^n, 0, r^(n+1)) antes de cada ronda, aristas M con residuo > 1) pasó en las 40 rondas
+  p0: manda 1.000000, valor 1.000000, residuos especiales [1.000000, 0.000000, 0.618034]
+  p1: manda 0.618034, valor 1.618034, residuos especiales [0.381966, 0.618034, 0.000000]
+  p2: manda 0.618034, valor 2.236068, residuos especiales [0.381966, 0.000000, 0.618034]
+  p1: manda 0.381966, valor 2.618034, residuos especiales [0.000000, 0.381966, 0.236068]
+  p3: manda 0.381966, valor 3.000000, residuos especiales [0.381966, 0.000000, 0.236068]
+  p1: manda 0.236068, valor 3.236068, residuos especiales [0.145898, 0.236068, 0.000000]
+  p2: manda 0.236068, valor 3.472136, residuos especiales [0.145898, 0.000000, 0.236068]
+  p1: manda 0.145898, valor 3.618034, residuos especiales [0.000000, 0.145898, 0.090170]
+  p3: manda 0.145898, valor 3.763932, residuos especiales [0.145898, 0.000000, 0.090170]
+  valor tras 161 aumentos: 4.236067977500; límite 3 + 2r = 4.236067977500; diferencia exacta 2 r^79 = 6.180e-17
+289 redes con capacidades a + b sqrt5 (exactas): Dinic termina, la distancia sube en cada fase, fases <= V - 1, aumentos por fase <= E, y valor = corte mínimo, en todas

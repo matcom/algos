@@ -1,0 +1,32 @@
+Edmonds-Karp y dinic hacen exactamente los mismos aumentos (caminos y cantidades) en 3000 redes al azar y en capas
+Promedios de 5 redes por punto, capacidades 1..100. Los dos algoritmos dan el mismo valor en todas.
+
+Redes en capas con w = 8, variando k
+    k     V      E   EK exam.  aum EK Dinic exam. fases  aum D EK/Dinic    E/V A/(P+1)
+    2    18     47       1810    18.8         462   2.4   18.8     3.91   2.62    5.53
+    4    34    113       5260    23.2         537   1.2   23.2     9.79   3.33   10.55
+    8    66    236      21603    45.4        1795   1.6   45.4    12.04   3.58   17.46
+   16   130    487      78826    79.8        3649   1.0   79.8    21.60   3.75   39.90
+   32   258    999     285079   141.6       10593   1.0  141.6    26.91   3.87   70.80
+   64   514   2020     614406   151.6       20586   1.0  151.6    29.85   3.93   75.80
+
+Redes en capas con k = 8, variando w
+    w     V      E   EK exam.  aum EK Dinic exam. fases  aum D EK/Dinic    E/V A/(P+1)
+    2    18     19         36     0.2          47   0.2    0.2     0.77   1.06    0.17
+    4    34     64       1455    11.0         372   1.0   11.0     3.92   1.89    5.50
+    8    66    249      20797    41.8        1278   1.0   41.8    16.28   3.77   20.90
+   16   130    937     184714    98.4        4090   1.0   98.4    45.16   7.20   49.20
+   24   194   2058     688322   167.2        8334   1.0  167.2    82.60  10.61   83.60
+   32   258   3660    1656226   225.6       18618   1.0  225.6    88.96  14.19  112.80
+
+Redes densas al azar (p = 0.6), variando V
+    V     V      E   EK exam.  aum EK Dinic exam. fases  aum D EK/Dinic    E/V A/(P+1)
+   10    10     45        850     8.4         511   2.4    8.4     1.66   4.52    2.47
+   20    20    206       8890    21.2        2432   3.0   21.2     3.65  10.28    5.30
+   40    40    903      97573    53.4       11194   3.0   53.4     8.72  22.57   13.35
+   60    60   2065     303962    73.2       23015   2.8   73.2    13.21  34.42   19.26
+   80    80   3677     739738   100.4       39013   2.8  100.4    18.96  45.96   26.42
+  100   100   5780    1453985   125.8       53395   2.6  125.8    27.23  57.80   34.94
+capas k, último punto: Dinic BFS 7250 + empujar 13336; EK por aumento 4053 = 1.00 * 2E
+capas w, último punto: Dinic BFS 11702 + empujar 6916; EK por aumento 7341 = 1.00 * 2E
+densas, último punto: Dinic BFS 30111 + empujar 23283; EK por aumento 11558 = 1.00 * 2E
