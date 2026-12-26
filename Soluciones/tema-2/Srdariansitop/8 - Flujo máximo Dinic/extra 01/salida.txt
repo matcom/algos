@@ -1,0 +1,42 @@
+listas de adyacencia (posición: arista):
+  s: 0:sa, 2:sb
+  a: 1:as*, 5:ab*, 6:ac, 8:ad
+  b: 3:bs*, 4:ba, 10:bc, 17:bd*
+  c: 7:ca*, 11:cb*, 12:ct
+  d: 9:da*, 14:dt, 16:db
+  t: 13:tc*, 15:td*
+FASE 1: niveles s=0, a=1, b=1, c=2, d=2, t=3  distancia 3
+  grafo de niveles (arista, residual): [('sa', 4), ('sb', 8), ('ac', 4), ('ad', 2), ('bc', 7), ('ct', 9), ('dt', 9)]
+  residuales fuera del grafo de niveles: [('ba', 1), ('db', 2)]
+  búsqueda 1: s→a a→c c→t  ⇒ camino s a c t, manda 4; saturadas: ['sa', 'ac']
+  búsqueda 2: s→b b→c c→t  ⇒ camino s b c t, manda 5; saturadas: ['ct']
+  búsqueda 3: s→b b→c (vuelve c→b) (vuelve b→s)  ⇒ 0, fin de la fase
+  flujo bloqueante de la fase: 9
+  empujado por arista de nivel: {'sa': 4, 'sb': 5, 'ac': 4, 'bc': 5, 'ct': 9}
+  flujo acumulado (aristas de la red): {'sa': 4, 'sb': 5, 'ba': 0, 'ac': 4, 'ad': 0, 'bc': 5, 'ct': 9, 'dt': 0, 'db': 0}
+FASE 2: niveles s=0, a=2, b=1, c=2, d=3, t=4  distancia 4
+  grafo de niveles (arista, residual): [('sb', 3), ('ba', 1), ('ad', 2), ('bc', 2), ('dt', 9)]
+  residuales fuera del grafo de niveles: [('as', 4), ('bs', 5), ('ca', 4), ('cb', 5), ('tc', 9), ('db', 2)]
+  búsqueda 1: s→b b→a a→d d→t  ⇒ camino s b a d t, manda 1; saturadas: ['ba']
+  búsqueda 2: s→b b→c (vuelve c→b) (vuelve b→s)  ⇒ 0, fin de la fase
+  flujo bloqueante de la fase: 1
+  empujado por arista de nivel: {'sb': 1, 'ba': 1, 'ad': 1, 'dt': 1}
+  flujo acumulado (aristas de la red): {'sa': 4, 'sb': 6, 'ba': 1, 'ac': 4, 'ad': 1, 'bc': 5, 'ct': 9, 'dt': 1, 'db': 0}
+FASE 3: niveles s=0, a=3, b=1, c=2, d=4, t=5  distancia 5
+  grafo de niveles (arista, residual): [('sb', 2), ('ca', 4), ('ad', 1), ('bc', 2), ('dt', 8)]
+  residuales fuera del grafo de niveles: [('as', 4), ('bs', 6), ('ab', 1), ('da', 1), ('cb', 5), ('tc', 9), ('td', 1), ('db', 2)]
+  búsqueda 1: s→b b→c c→a a→d d→t  ⇒ camino s b c a d t, manda 1; saturadas: ['ad']
+  búsqueda 2: s→b b→c c→a (vuelve a→c) (vuelve c→b) (vuelve b→s)  ⇒ 0, fin de la fase
+  flujo bloqueante de la fase: 1
+  empujado por arista de nivel: {'sb': 1, 'ca': 1, 'ad': 1, 'bc': 1, 'dt': 1}
+  flujo acumulado (aristas de la red): {'sa': 4, 'sb': 7, 'ba': 1, 'ac': 3, 'ad': 2, 'bc': 6, 'ct': 9, 'dt': 2, 'db': 0}
+FINAL: niveles s=0, a=3, b=1, c=2, d=∞, t=∞   t inalcanzable
+valor de Dinic: 11
+flujo final: {'sa': '4/4', 'sb': '7/8', 'ba': '1/1', 'ac': '3/4', 'ad': '2/2', 'bc': '6/7', 'ct': '9/9', 'dt': '2/9', 'db': '0/2'}
+residual final (capacidad > 0): [('as', 4), ('sb', 1), ('bs', 7), ('ab', 1), ('ac', 1), ('ca', 3), ('da', 2), ('bc', 1), ('cb', 6), ('tc', 9), ('dt', 7), ('td', 2), ('db', 2)]
+S = alcanzables desde s en la residual final: ['a', 'b', 'c', 's']
+aristas de S a T: [('ad', '2/2'), ('ct', '9/9')]
+aristas de T a S: [('db', '0/2')]
+capacidad del corte: 11
+fuerza bruta: corte mínimo 11 | cortes mínimos: ['sabc']
+fuerza bruta sobre todos los flujos enteros: máximo 11

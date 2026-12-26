@@ -1,0 +1,34 @@
+vértices: s = 0, x0..x4 = 1..5, y1..y4 = 6..9, t = 10
+  lista de s: x0, x1, x2, x3, x4
+  lista de x0: s*, y2, y3, y4
+  lista de x1: s*, y1, y2, y3
+  lista de x2: s*, y2
+  lista de x3: s*, y1
+  lista de x4: s*, y2
+  lista de y1: x1*, x3*, t
+  lista de y2: x0*, x1*, x2*, x4*, t
+  lista de y3: x0*, x1*, t
+  lista de y4: x0*, t
+  lista de t: y1*, y2*, y3*, y4*
+FASE 1: distancia 3; niveles s=0, x0=1, x1=1, x2=1, x3=1, x4=1, y1=2, y2=2, y3=2, y4=2, t=3
+  búsqueda 1: s→x0 x0→y2 y2→t ⇒ camino s x0 y2 t
+  búsqueda 2: s→x1 x1→y1 y1→t ⇒ camino s x1 y1 t
+  búsqueda 3: s→x2 x2→y2 (vuelve y2→x2) (vuelve x2→s) s→x3 x3→y1 (vuelve y1→x3) (vuelve x3→s) s→x4 x4→y2 (vuelve y2→x4) (vuelve x4→s) ⇒ 0, fin de la fase
+  la fase manda 2; emparejamiento: [('x0', 'y2'), ('x1', 'y1')] (tamaño 2)
+FASE 2: distancia 5; niveles s=0, x0=3, x1=3, x2=1, x3=1, x4=1, y1=2, y2=2, y3=4, y4=4, t=5
+  búsqueda 1: s→x2 x2→y2 y2→x0 x0→y3 y3→t ⇒ camino s x2 y2 x0 y3 t
+  búsqueda 2: s→x3 x3→y1 y1→x1 x1→y3 (vuelve y3→x1) (vuelve x1→y1) (vuelve y1→x3) (vuelve x3→s) s→x4 x4→y2 (vuelve y2→x4) (vuelve x4→s) ⇒ 0, fin de la fase
+  la fase manda 1; emparejamiento: [('x0', 'y3'), ('x1', 'y1'), ('x2', 'y2')] (tamaño 3)
+FASE 3: distancia 7; niveles s=0, x0=5, x1=3, x2=3, x3=1, x4=1, y1=2, y2=2, y3=4, y4=6, t=7
+  búsqueda 1: s→x3 x3→y1 y1→x1 x1→y3 y3→x0 x0→y4 y4→t ⇒ camino s x3 y1 x1 y3 x0 y4 t
+  búsqueda 2: s→x4 x4→y2 y2→x2 (vuelve x2→y2) (vuelve y2→x4) (vuelve x4→s) ⇒ 0, fin de la fase
+  la fase manda 1; emparejamiento: [('x0', 'y4'), ('x1', 'y3'), ('x2', 'y2'), ('x3', 'y1')] (tamaño 4)
+FINAL: niveles s=0, x0=∞, x1=∞, x2=3, x3=∞, x4=1, y1=∞, y2=2, y3=∞, y4=∞, t=∞
+emparejamiento final: [('x0', 'y4'), ('x1', 'y3'), ('x2', 'y2'), ('x3', 'y1')] tamaño 4
+S = ['s', 'x2', 'x4', 'y2']
+C = (X - S) u (Y n S) = ['x0', 'x1', 'x3', 'y2']  |C| = 4
+aristas no tocadas por C: []
+aristas de X n S a Y - S: []
+aristas del corte (S a T): [('s', 'x0'), ('s', 'x1'), ('s', 'x3'), ('y2', 't')]  capacidad 4
+cada arista del emparejamiento tiene exactamente un extremo en C: True
+control (enumeración, no hace falta para la demostración): emparejamiento máximo 4 | cubrimiento mínimo 4 con 4 soluciones: [('x0', 'x1', 'x3', 'y2'), ('x0', 'x1', 'y1', 'y2'), ('x0', 'y1', 'y2', 'y3'), ('y1', 'y2', 'y3', 'y4')]

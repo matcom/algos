@@ -1,0 +1,18 @@
+C = 3, Ford-Fulkerson alternado: (camino, sobrante, flujo sa sb at bt ab)
+   sabt 1 [1, 0, 0, 1, 1]
+   sbat 1 [1, 1, 1, 1, 0]
+   sabt 1 [2, 1, 1, 2, 1]
+   sbat 1 [2, 2, 2, 2, 0]
+   sabt 1 [3, 2, 2, 3, 1]
+   sbat 1 [3, 3, 3, 3, 0]
+  valor 6 aumentos 6
+C=     1: FF alternado      2 aumentos (valor 2); Edmonds-Karp 2 aumentos [('sat', 1), ('sbt', 1)], con s->b primero [('sbt', 1), ('sat', 1)]; Dinic 1 fase(s)
+C=     2: FF alternado      4 aumentos (valor 4); Edmonds-Karp 2 aumentos [('sat', 2), ('sbt', 2)], con s->b primero [('sbt', 2), ('sat', 2)]; Dinic 1 fase(s)
+C=     3: FF alternado      6 aumentos (valor 6); Edmonds-Karp 2 aumentos [('sat', 3), ('sbt', 3)], con s->b primero [('sbt', 3), ('sat', 3)]; Dinic 1 fase(s)
+C=    10: FF alternado     20 aumentos (valor 20); Edmonds-Karp 2 aumentos [('sat', 10), ('sbt', 10)], con s->b primero [('sbt', 10), ('sat', 10)]; Dinic 1 fase(s)
+C=   100: FF alternado    200 aumentos (valor 200); Edmonds-Karp 2 aumentos [('sat', 100), ('sbt', 100)], con s->b primero [('sbt', 100), ('sat', 100)]; Dinic 1 fase(s)
+C=  1000: FF alternado   2000 aumentos (valor 2000); Edmonds-Karp 2 aumentos [('sat', 1000), ('sbt', 1000)], con s->b primero [('sbt', 1000), ('sat', 1000)]; Dinic 1 fase(s)
+C= 10000: FF alternado  20000 aumentos (valor 20000); Edmonds-Karp 2 aumentos [('sat', 10000), ('sbt', 10000)], con s->b primero [('sbt', 10000), ('sat', 10000)]; Dinic 1 fase(s)
+C=100000: FF alternado 200000 aumentos (valor 200000); Edmonds-Karp 2 aumentos [('sat', 100000), ('sbt', 100000)], con s->b primero [('sbt', 100000), ('sat', 100000)]; Dinic 1 fase(s)
+C = 100000: 17 bits por capacidad, entrada de unos 85 bits; aumentos de FF alternado 2C = 200000
+C = 1073741824: 31 bits por capacidad, entrada de unos 155 bits; aumentos de FF alternado 2C = 2147483648
