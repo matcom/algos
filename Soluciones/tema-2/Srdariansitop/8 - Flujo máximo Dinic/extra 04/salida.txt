@@ -1,0 +1,13 @@
+Red del capítulo: valor 9
+  aumento 1: distancias {'s': 0, 'a': 1, 'b': 1, 'c': 2, 'd': 2, 't': 3}, camino sact, manda 3, críticas ['s->a', 'a->c']
+  aumento 2: distancias {'s': 0, 'a': 2, 'b': 1, 'c': 2, 'd': 3, 't': 3}, camino sbct, manda 1, críticas ['c->t']
+  aumento 3: distancias {'s': 0, 'a': 2, 'b': 1, 'c': 2, 'd': 3, 't': 4}, camino sbadt, manda 2, críticas ['b->a']
+  aumento 4: distancias {'s': 0, 'a': 3, 'b': 1, 'c': 2, 'd': 4, 't': 5}, camino sbcadt, manda 3, críticas ['c->a']
+  final: distancias {'s': 0, 'a': 'inf', 'b': 1, 'c': 2, 'd': 'inf', 't': 'inf'}
+1992 redes: los asserts de (1) distancias que no bajan, (2) salto >= 2 y (3) aumentos <= VE pasaron en todas
+  máximo de aumentos / (V E): 0.25
+  máximo de veces crítica de una misma posición: 1
+Red construida: V = 16, E = 19, valor 3, 3 aumentos, una arista crítica 2 veces
+  aumento 1: s u v t  (l(u) = 1, l(v) = 2)
+  aumento 2: s a v u b1 b2 b3 t  (l(u) = 3, l(v) = 2)
+  aumento 3: s c1 c2 c3 u v e1 e2 e3 e4 e5 t  (l(u) = 4, l(v) = 5)

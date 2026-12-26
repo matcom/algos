@@ -1,0 +1,5 @@
+Ejemplo: flujo 2 | caminos ['u a d w', 'u b e w'] | separador ['d', 'e'] | corte [('dᵢ', 'dₒ'), ('eᵢ', 'eₒ')]
+  fuerza bruta: caminos disjuntos 2 separador mínimo 2
+600 grafos dirigidos al azar (3 a 8 vértices): caminos disjuntos (bruto) = separador mínimo (bruto) = flujo con capacidad INF, V-1 y 1, en todos
+  el corte de la residual usa aristas originales: con INF 0 , con V-1 0 , con 1 250
+  ejemplo con capacidad 1: n=7, arcos=[(0, 3), (2, 4), (3, 6), (4, 3), (4, 5)], corte (vértices de G': 2v = v_in, 2v+1 = v_out) = [(1, 6)]
