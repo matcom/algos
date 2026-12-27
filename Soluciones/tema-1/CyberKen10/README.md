@@ -33,5 +33,4 @@ Los ejercicios 1 a 7 y 12 verifican los invariantes o potenciales correspondient
 
 ## Material adicional
 
-- [Aislamiento mínimo con margen](../../sub%20problema%20ML/TU-USUARIO/subproblema.md). Incluye la reducción, el certificado, la garantía y la cota de inaproximabilidad.
 - [Resumen de resultados y pruebas adicionales](RESULTADOS.md).
