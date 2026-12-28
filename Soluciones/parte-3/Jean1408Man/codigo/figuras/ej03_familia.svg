@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="270" viewBox="0 0 780 270" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="24" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Cuatro aristas disjuntas (n = 8): el algoritmo devuelve el vacío</text>
+<text x="190" y="60" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">El algoritmo: C = V, así que S = vacío</text>
+<line x1="60" y1="110" x2="60" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="60" cy="110" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="60" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="60" cy="190" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="60" y="195" font-size="13" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<line x1="150" y1="110" x2="150" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="150" cy="110" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="150" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="150" cy="190" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="150" y="195" font-size="13" fill="white" text-anchor="middle" font-weight="bold">3</text>
+<line x1="240" y1="110" x2="240" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="240" cy="110" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="240" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="240" cy="190" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="240" y="195" font-size="13" fill="white" text-anchor="middle" font-weight="bold">5</text>
+<line x1="330" y1="110" x2="330" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="330" cy="110" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="330" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="330" cy="190" r="18" fill="#dc2626" stroke="#1f2937" stroke-width="1.8"/>
+<text x="330" y="195" font-size="13" fill="white" text-anchor="middle" font-weight="bold">7</text>
+<text x="580" y="60" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">El óptimo: un extremo por arista, alfa = 4</text>
+<line x1="450" y1="110" x2="450" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="450" cy="110" r="18" fill="#ea580c" stroke="#1f2937" stroke-width="1.8"/>
+<text x="450" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="450" cy="190" r="18" fill="white" stroke="#1f2937" stroke-width="1.8"/>
+<text x="450" y="195" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="540" y1="110" x2="540" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="540" cy="110" r="18" fill="#ea580c" stroke="#1f2937" stroke-width="1.8"/>
+<text x="540" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="540" cy="190" r="18" fill="white" stroke="#1f2937" stroke-width="1.8"/>
+<text x="540" y="195" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="630" y1="110" x2="630" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="630" cy="110" r="18" fill="#ea580c" stroke="#1f2937" stroke-width="1.8"/>
+<text x="630" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="630" cy="190" r="18" fill="white" stroke="#1f2937" stroke-width="1.8"/>
+<text x="630" y="195" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<line x1="720" y1="110" x2="720" y2="190" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="720" cy="110" r="18" fill="#ea580c" stroke="#1f2937" stroke-width="1.8"/>
+<text x="720" y="115" font-size="13" fill="white" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="720" cy="190" r="18" fill="white" stroke="#1f2937" stroke-width="1.8"/>
+<text x="720" y="195" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<text x="20" y="250" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Rojo: vértices del cubrimiento C que devuelve el emparejamiento maximal (los 8). Naranja: un independiente máximo.</text>
+</svg>

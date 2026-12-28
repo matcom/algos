@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="510" viewBox="0 0 780 510" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="22" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Instancia de 3-coloración: 21 vértices, 36 aristas</text>
+<line x1="50" y1="90" x2="50" y2="420" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="50" y1="420" x2="140" y2="255" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="50" y1="90" x2="140" y2="255" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="310" y1="55" x2="310" y2="115" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="310" y1="55" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="310" y1="115" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="310" y1="195" x2="310" y2="255" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="310" y1="195" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="310" y1="255" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="310" y1="345" x2="310" y2="405" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="310" y1="345" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="310" y1="405" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="470" y1="40" x2="470" y2="110" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="110" x2="540" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="40" x2="540" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="40" x2="310" y2="55" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="470" y1="110" x2="310" y2="195" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="620" y1="75" x2="620" y2="145" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="145" x2="690" y2="110" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="75" x2="690" y2="110" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="75" x2="540" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="145" x2="310" y2="405" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="690" y1="110" x2="50" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="690" y1="110" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="470" y1="290" x2="470" y2="360" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="360" x2="540" y2="325" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="290" x2="540" y2="325" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="290" x2="310" y2="115" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="470" y1="360" x2="310" y2="195" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="620" y1="325" x2="620" y2="395" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="395" x2="690" y2="360" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="325" x2="690" y2="360" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="325" x2="540" y2="325" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="620" y1="395" x2="310" y2="345" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="690" y1="360" x2="50" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="690" y1="360" x2="140" y2="255" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="50" cy="90" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="50" y="94" font-size="11" fill="white" text-anchor="middle" font-weight="bold">T</text>
+<circle cx="50" cy="420" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="50" y="424" font-size="11" fill="white" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="140" cy="255" r="17" fill="#2563eb" stroke="#1f2937" stroke-width="1.6"/>
+<text x="140" y="259" font-size="11" fill="white" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="310" cy="55" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="59" font-size="11" fill="white" text-anchor="middle" font-weight="bold">x1</text>
+<circle cx="310" cy="115" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="119" font-size="11" fill="white" text-anchor="middle" font-weight="bold">¬x1</text>
+<circle cx="310" cy="195" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="199" font-size="11" fill="white" text-anchor="middle" font-weight="bold">x2</text>
+<circle cx="310" cy="255" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="259" font-size="11" fill="white" text-anchor="middle" font-weight="bold">¬x2</text>
+<circle cx="310" cy="345" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="349" font-size="11" fill="white" text-anchor="middle" font-weight="bold">x3</text>
+<circle cx="310" cy="405" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="310" y="409" font-size="11" fill="white" text-anchor="middle" font-weight="bold">¬x3</text>
+<circle cx="470" cy="40" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="470" y="44" font-size="11" fill="white" text-anchor="middle" font-weight="bold">p1</text>
+<circle cx="470" cy="110" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="470" y="114" font-size="11" fill="white" text-anchor="middle" font-weight="bold">q1</text>
+<circle cx="540" cy="75" r="17" fill="#2563eb" stroke="#1f2937" stroke-width="1.6"/>
+<text x="540" y="79" font-size="11" fill="white" text-anchor="middle" font-weight="bold">r1</text>
+<circle cx="620" cy="75" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="620" y="79" font-size="11" fill="white" text-anchor="middle" font-weight="bold">p2</text>
+<circle cx="620" cy="145" r="17" fill="#2563eb" stroke="#1f2937" stroke-width="1.6"/>
+<text x="620" y="149" font-size="11" fill="white" text-anchor="middle" font-weight="bold">q2</text>
+<circle cx="690" cy="110" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="690" y="114" font-size="11" fill="white" text-anchor="middle" font-weight="bold">r2</text>
+<circle cx="470" cy="290" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="470" y="294" font-size="11" fill="white" text-anchor="middle" font-weight="bold">p1</text>
+<circle cx="470" cy="360" r="17" fill="#2563eb" stroke="#1f2937" stroke-width="1.6"/>
+<text x="470" y="364" font-size="11" fill="white" text-anchor="middle" font-weight="bold">q1</text>
+<circle cx="540" cy="325" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="540" y="329" font-size="11" fill="white" text-anchor="middle" font-weight="bold">r1</text>
+<circle cx="620" cy="325" r="17" fill="#dc2626" stroke="#1f2937" stroke-width="1.6"/>
+<text x="620" y="329" font-size="11" fill="white" text-anchor="middle" font-weight="bold">p2</text>
+<circle cx="620" cy="395" r="17" fill="#2563eb" stroke="#1f2937" stroke-width="1.6"/>
+<text x="620" y="399" font-size="11" fill="white" text-anchor="middle" font-weight="bold">q2</text>
+<circle cx="690" cy="360" r="17" fill="#16a34a" stroke="#1f2937" stroke-width="1.6"/>
+<text x="690" y="364" font-size="11" fill="white" text-anchor="middle" font-weight="bold">r2</text>
+<text x="580" y="24" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">cláusula 1</text>
+<text x="580" y="274" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal">cláusula 2</text>
+<circle cx="28" cy="470" r="8" fill="#16a34a" stroke="#1f2937"/>
+<text x="42" y="474" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">color de T (verdadero)</text>
+<circle cx="228" cy="470" r="8" fill="#dc2626" stroke="#1f2937"/>
+<text x="242" y="474" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">color de F (falso)</text>
+<circle cx="428" cy="470" r="8" fill="#2563eb" stroke="#1f2937"/>
+<text x="442" y="474" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">color de B (base)</text>
+<text x="20" y="496" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal">Coloreo que lee x1 = x3 = falso, x2 = verdadero. Las líneas gris claro son las aristas de los gadgets hacia F y B.</text>
+</svg>
