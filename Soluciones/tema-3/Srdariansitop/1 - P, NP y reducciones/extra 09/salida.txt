@@ -1,0 +1,4 @@
+ejemplo: a = [7, 3, 11, 5, 8, 2], T = 15: certificado 000111 (suma de [5, 8, 2]); 7 llamadas a D
+600 instancias (suma de subconjuntos y clique, n de 1 a 10): certificados malos o no hallados 0, certificados para instancias 'no' 0, corridas con más de p(|x|) + 1 llamadas 0
+    n = 5: llamadas a D máx 6, certificados mirados por D máx 120
+    n = 10: llamadas a D máx 11, certificados mirados por D máx 3955
