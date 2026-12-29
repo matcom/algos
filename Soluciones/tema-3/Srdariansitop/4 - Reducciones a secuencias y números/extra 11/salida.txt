@@ -1,0 +1,15 @@
+φ = (x1 ∨ x2 ∨ x3) ∧ (x1 ∨ x2 ∨ ¬x3) ∧ (x1 ∨ ¬x2 ∨ x3) ∧ (x1 ∨ ¬x2 ∨ ¬x3) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ x2 ∨ ¬x3) ∧ (¬x1 ∨ ¬x2 ∨ x3) ∧ (¬x1 ∨ ¬x2 ∨ ¬x3)
+φ satisfacible: False
+base 2: 22 números, T = 2812; subconjuntos que suman T: 1536
+base 10: 22 números, T = 11144444444; subconjuntos que suman T: 0
+subconjunto con menos números: ['y1', 'z1', 'z3', 'g1', 'g3', 'g5'] (6 números)
+     y1: dígitos 10011110000 -> valor en base 2 = 1264
+     z1: dígitos 10000001111 -> valor en base 2 = 1039
+     z3: dígitos 00101010101 -> valor en base 2 = 341
+     g1: dígitos 00010000000 -> valor en base 2 = 128
+     g3: dígitos 00000100000 -> valor en base 2 = 32
+     g5: dígitos 00000001000 -> valor en base 2 = 8
+    suma = 2812 = T = 2812 (T en binario: 101011111100)
+    sumas por columna (x1, x2, x3, C1, C2, C3, C4, C5, C6, C7, C8): [2, 0, 1, 2, 2, 2, 2, 2, 2, 1, 2]; dígitos de T: [1, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4]
+    diferencias d = suma − T por columna: [1, -1, 0, -2, -2, -2, -2, -2, -2, -3, -2]; Σ d_j·2^j = 0
+    variables con un número de y/z distinto de 1 (no es una asignación): ['x1', 'x2']
