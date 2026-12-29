@@ -1,0 +1,3 @@
+ejemplo: φ = ((x1 ∧ x2) ∨ (¬x1 ∨ ¬x3)); tautología: False; certificados: [(1, 0, 1)]
+2400 fórmulas al azar con n de 1 a 8: diferencias entre 'algún certificado aceptado' y 'no es tautología', o entre 'φ tautología' y '¬φ insatisfacible': 0; certificados mal formados aceptados: 0; pasos del verificador / tamaño de la fórmula: máximo 1.000
+fracción de tautologías: n = 1: 0.120, n = 2: 0.153, n = 4: 0.087, n = 8: 0.087
