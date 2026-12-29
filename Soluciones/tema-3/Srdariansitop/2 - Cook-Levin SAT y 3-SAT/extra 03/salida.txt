@@ -1,0 +1,10 @@
+n = 1: la distributividad da 2 cláusulas de 1 literales; equivalente a la fórmula en las 4 asignaciones: True
+n = 2: la distributividad da 4 cláusulas de 2 literales; equivalente a la fórmula en las 16 asignaciones: True
+n = 3: la distributividad da 8 cláusulas de 3 literales; equivalente a la fórmula en las 64 asignaciones: True
+n = 4: la distributividad da 16 cláusulas de 4 literales; equivalente a la fórmula en las 256 asignaciones: True
+n = 8: la distributividad da 256 cláusulas de 8 literales; equivalente a la fórmula en las 65536 asignaciones: True
+n = 10: la distributividad da 1024 cláusulas de 10 literales
+n = 1: 5 cláusulas implicadas de 8; 2 minimales (todas positivas con un literal de cada par: True); implicadas que fallan en algún α_c sin contener todos los z_i: 0; asignaciones falsas 3 = 3^n; FNC mínima: 2 cláusulas
+n = 2: 25 cláusulas implicadas de 80; 4 minimales (todas positivas con un literal de cada par: True); implicadas que fallan en algún α_c sin contener todos los z_i: 0; asignaciones falsas 9 = 3^n; FNC mínima: 4 cláusulas
+n = 3: 125 cláusulas implicadas de 728; 8 minimales (todas positivas con un literal de cada par: True); implicadas que fallan en algún α_c sin contener todos los z_i: 0; asignaciones falsas 27 = 3^n; FNC mínima: 8 cláusulas
+n = 4: 625 cláusulas implicadas de 6560; 16 minimales (todas positivas con un literal de cada par: True); implicadas que fallan en algún α_c sin contener todos los z_i: 0; asignaciones falsas 81 = 3^n; FNC mínima: 16 cláusulas
