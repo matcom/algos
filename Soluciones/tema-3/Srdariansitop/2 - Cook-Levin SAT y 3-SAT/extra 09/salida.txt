@@ -1,0 +1,15 @@
+x y z = 000: cláusula False; extensiones (a b c d) = []
+x y z = 001: cláusula True; extensiones (a b c d) = ['0010']
+x y z = 010: cláusula True; extensiones (a b c d) = ['0000']
+x y z = 011: cláusula True; extensiones (a b c d) = ['0001']
+x y z = 100: cláusula True; extensiones (a b c d) = ['0100']
+x y z = 101: cláusula True; extensiones (a b c d) = ['0101', '1010']
+x y z = 110: cláusula True; extensiones (a b c d) = ['1000']
+x y z = 111: cláusula True; extensiones (a b c d) = ['1001']
+casos en que 'hay extensión' difiere de 'x ∨ y ∨ z': 0 de 8
+con las 8 combinaciones de signos en la cláusula original: 0 fallos en 64 casos
+n = 3, m = 1..8: 150 fórmulas (135 satisfacibles, 15 no); respuesta distinta en 0
+n = 4, m = 1..4: 150 fórmulas (150 satisfacibles, 0 no); respuesta distinta en 0
+fuerza bruta sobre todas las variables (60 fórmulas de hasta 3 cláusulas, hasta 15 variables): 0 fallos
+    signos que funcionan: x ¬, y , z ¬
+de las 8 elecciones de signo para x, y, z en esta forma, funcionan 1
