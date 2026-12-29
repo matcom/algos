@@ -1,0 +1,8 @@
+grafo: ciclo de 10 vértices, aristas dobles salvo dos simples, m = 18; lambda = 2 (corte mínimo único)
+T' (verificador, n - 1 = 9 flujos): 294 aristas examinadas
+una corrida de Karger: a lo sumo 34 aristas examinadas (2m = 36); p medido = 2220/20000 = 0.1110; cota 2/(n(n-1)) = 0.0222
+(a) esquema, 5000 ejecuciones: corridas medias 9.20 (1/p medido = 9.01, cota C(n,2) = 45); siempre devuelve un corte de tamaño lambda
+    costo medio 3,003; (T + T')/p_medido = 2,955; (T + T')·C(n,2) = 14,760
+(c) el verificador solo cuesta 294; el esquema, 10.2 veces eso en promedio
+(d) quicksort aleatorio, n = 60: T = 2n ln n = 491.3; E[comparaciones] medido 330.7; reiniciado en 2T: media 331.2 (cota 4T = 1965.3), 0 cortes en 3000
+    juguete X = 2^G: E[X] = 3/2 (medido 1.509); reiniciado en 2T = 3: media 1.404 (cota 4T = 6), 6734 cortes en 100000
