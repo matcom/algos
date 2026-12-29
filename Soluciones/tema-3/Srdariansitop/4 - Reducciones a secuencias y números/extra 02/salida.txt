@@ -1,0 +1,8 @@
+2 vértices: 4 digrafos (1 con ciclo hamiltoniano); respuesta distinta con tres vértices: 0; con dos vértices: 0 (de ellas, sin ciclo en el construido habiendo ciclo dirigido: 0)
+3 vértices: 64 digrafos (15 con ciclo hamiltoniano); respuesta distinta con tres vértices: 0; con dos vértices: 3 (de ellas, sin ciclo en el construido habiendo ciclo dirigido: 0)
+4 vértices: 4096 digrafos (1194 con ciclo hamiltoniano); respuesta distinta con tres vértices: 0; con dos vértices: 384 (de ellas, sin ciclo en el construido habiendo ciclo dirigido: 0)
+contraejemplo más chico (menos vértices, luego menos arcos): 3 vértices, arcos ['a→b', 'a→c', 'b→a', 'c→a']
+    ciclo hamiltoniano dirigido: None
+    ciclo en el grafo de dos vértices por vértice: a0 — c1 — c0 — a1 — b0 — b1 — a0
+    con tres vértices por vértice: ¿ciclo? False
+    vértices v cuyo par v0—v1 no usa el ciclo: ['a']
