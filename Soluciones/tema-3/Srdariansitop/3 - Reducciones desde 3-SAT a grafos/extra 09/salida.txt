@@ -1,0 +1,8 @@
+300 grafos de grado máximo 3 con 1 a 10 vértices, 2196 pares (G, k): fallos 0; clique máximo: {1: 31, 2: 64, 3: 193, 4: 12}
+K4 (grado 3): clique de 4: [0, 1, 2, 3]; de 5: None
+n = 100: k = 4 -> no; subconjuntos probados 88 (<= 3n = 300); 0.1 ms
+n = 1000: k = 4 -> no; subconjuntos probados 864 (<= 3n = 3000); 0.9 ms
+n = 10000: k = 4 -> no; subconjuntos probados 8600 (<= 3n = 30000); 8.6 ms
+n = 100000: k = 4 -> no; subconjuntos probados 86234 (<= 3n = 300000); 104.2 ms
+ejemplo de 10 vértices: grado máximo 3; el complemento tiene grado mínimo 6 y máximo 8
+    mayor independiente de G = mayor clique del complemento = 5 = 5; mayor clique de G = 2
