@@ -1,0 +1,4 @@
+SUMA -> PARTICIÓN: 400 instancias (215 sí, 185 no); respuesta distinta en 0; casos {'T > S': 62, 'S = 2T': 9, 'x = S − 2T': 159, 'x = 2T − S': 170}
+PARTICIÓN -> EMPAQUETAMIENTO: 300 instancias (79 sí, 221 no); respuesta distinta en 0
+ejemplo: números [3, 5, 7, 8, 9], T = 12, S = 32; x = S − 2T: instancia de partición [3, 5, 7, 8, 9, 8] (suma 40); A = [3, 9]; grupos [3, 8, 9] y [5, 7, 8], de suma 20 cada uno
+ejemplo con T > S/2: T = 26; x = 2T − S: se agrega 20; suma 52; partición: False
