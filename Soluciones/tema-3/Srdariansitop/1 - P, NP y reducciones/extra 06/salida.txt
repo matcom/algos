@@ -1,0 +1,12 @@
+ejemplo: ciclo (0, 1, 2, 3, 4); camino en f(G): ['s', '0', '1', '2', '3', '4', "0'", 't']
+n = 0: 1 grafos, 0 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 0
+n = 1: 1 grafos, 0 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 1
+n = 2: 2 grafos, 0 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 1
+n = 3: 8 grafos, 1 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 3
+n = 4: 64 grafos, 10 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 24
+n = 5: 1024 grafos, 218 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 415
+n = 6: 32768 grafos, 10078 con ciclo hamiltoniano; f cambia la respuesta en 0; f(G) = G falla en 13290
+total: 33868 grafos, 0 fallos de f
+con n <= 5: 794 caminos hamiltonianos de f(G) convertidos en ciclo, 0 conversiones malas
+DP de ciclos y caminos contra las permutaciones, n <= 5: 0 diferencias
+tamaño: f(G) tiene n + 3 vértices y m + deg(0) + 2 aristas
