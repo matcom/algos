@@ -1,0 +1,11 @@
+gadget correcto: TTT:4, TTF:2, TFT:4, TFF:2, FTT:4, FTF:2, FFT:2, FFF:0
+gadget cambiado: TTT:0, TTF:2, TFT:2, TFF:4, FTT:2, FTF:4, FFT:2, FFF:4
+    TTT: debería colorearse y no se colorea -> colorea de menos
+    FFF: debería no colorearse y se colorea -> colorea de más
+el gadget cambiado se colorea en los casos: ['TTF', 'TFT', 'TFF', 'FTT', 'FTF', 'FFT', 'FFF']
+colores posibles de r2 sin las dos aristas finales: TTT:T, TTF:BFT, TFT:BFT, TFF:BFT, FTT:BFT, FTF:BFT, FFT:BFT, FFF:F
+fórmulas con todos los literales positivos: 100; la reducción cambiada responde bien en 100
+ejemplo (x1 ∨ x2 ∨ x3)(x2 ∨ x3 ∨ x4)(x1 ∨ x3 ∨ x4): ¿hay coloreo con todos los positivos en F? True; ¿y con alguno en T? True
+150 fórmulas generales con 3 variables (29 insatisfacibles): bien 150, mal 0 (0 'sí' equivocados, 0 'no' equivocados)
+el gadget cambiado es el correcto con T y F intercambiados: True
+100 fórmulas al azar con 3 a 5 variables y 4 a 14 cláusulas (1 insatisfacibles): la reducción cambiada acierta en 100
