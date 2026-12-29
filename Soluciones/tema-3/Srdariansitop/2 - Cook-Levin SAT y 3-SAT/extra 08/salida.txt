@@ -1,0 +1,5 @@
+simetría: 3506 pares (instancia NAE, asignación que la cumple) al azar; el complemento no la cumple en 0
+n = 3, m = 1..8: 200 fórmulas (150 satisfacibles, 50 no); respuesta distinta en 0
+n = 4, m = 4..10: 200 fórmulas (200 satisfacibles, 0 no); respuesta distinta en 0
+n = 5, m = 1..6: 200 fórmulas (200 satisfacibles, 0 no); respuesta distinta en 0
+la extensión z = ¬(a ∨ b), s = falso falla en 0 asignaciones que satisfacen la fórmula 3-SAT
