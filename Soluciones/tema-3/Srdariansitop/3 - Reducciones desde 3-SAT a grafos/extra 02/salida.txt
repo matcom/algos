@@ -1,0 +1,16 @@
+gadget completo: TTT:4, TTF:2, TFT:4, TFF:2, FTT:4, FTF:2, FFT:2, FFF:0
+sin (p1, q1) : TTT:10, TTF:5, TFT:7, TFF:3, FTT:7, FTF:3, FFT:7, FFF:2  -> cambian: ['FFF']
+sin (q1, r1) : TTT:6, TTF:3, TFT:9, TFF:5, FTT:7, FTF:3, FFT:5, FFF:2  -> cambian: ['FFF']
+sin (p1, r1) : TTT:6, TTF:3, TFT:7, TFF:3, FTT:9, FTF:5, FFT:5, FFF:2  -> cambian: ['FFF']
+sin (p1, a)  : TTT:6, TTF:3, TFT:5, TFF:2, FTT:6, FTF:3, FFT:5, FFF:2  -> cambian: ['FFF']
+sin (q1, b)  : TTT:6, TTF:3, TFT:6, TFF:3, FTT:5, FTF:2, FFT:5, FFF:2  -> cambian: ['FFF']
+sin (p2, q2) : TTT:8, TTF:4, TFT:8, TFF:4, FTT:8, FTF:4, FFT:4, FFF:2  -> cambian: ['FFF']
+sin (q2, r2) : TTT:4, TTF:6, TFT:4, TFF:6, FTT:4, FTF:6, FFT:2, FFF:2  -> cambian: ['FFF']
+sin (p2, r2) : TTT:4, TTF:2, TFT:8, TFF:4, FTT:8, FTF:4, FFT:6, FFF:2  -> cambian: ['FFF']
+sin (p2, r1) : TTT:4, TTF:2, TFT:6, TFF:3, FTT:6, FTF:3, FFT:4, FFF:2  -> cambian: ['FFF']
+sin (q2, c)  : TTT:4, TTF:4, TFT:4, TFF:4, FTT:4, FTF:4, FFT:2, FFF:2  -> cambian: ['FFF']
+sin (r2, F)  : TTT:4, TTF:4, TFT:6, TFF:6, FTT:6, FTF:6, FFT:4, FFF:4  -> cambian: ['FFF']
+sin (r2, B)  : TTT:4, TTF:4, TFT:6, TFF:4, FTT:6, FTF:4, FFT:4, FFF:0  -> cambian: ninguno
+aristas que sobran (ningún caso cambia): ['(r2, B)']
+pares de aristas que se pueden quitar juntas sin cambiar ningún caso: []
+en el caso FFF, sin las dos aristas de r2, r2 solo puede ser: ['F']
