@@ -1,0 +1,15 @@
+partición: (x1 ∨ ¬x2 ∨ y1) ∧ (¬y1 ∨ x3 ∨ y2) ∧ (¬y2 ∨ x4 ∨ ¬x5)
+x3 único literal verdadero: extensiones (y1, y2) que cumplen las tres partes: [(True, False)]
+asignaciones con 0 literales verdaderos: número de extensiones -> cuántas: {0: 1}
+asignaciones con 1 literales verdaderos: número de extensiones -> cuántas: {1: 5}
+asignaciones con 2 literales verdaderos: número de extensiones -> cuántas: {3: 4, 2: 4, 1: 2}
+asignaciones con 3 literales verdaderos: número de extensiones -> cuántas: {3: 4, 4: 4, 2: 2}
+asignaciones con 4 literales verdaderos: número de extensiones -> cuántas: {4: 4, 3: 1}
+asignaciones con 5 literales verdaderos: número de extensiones -> cuántas: {4: 1}
+con un solo literal verdadero (c1..c5): extensiones [1, 1, 1, 1, 1]
+relleno de (x1): (x1 ∨ y ∨ z) ∧ (x1 ∨ y ∨ ¬z) ∧ (x1 ∨ ¬y ∨ z) ∧ (x1 ∨ ¬y ∨ ¬z)
+    x1 = 1: extensiones 4 de 4; x1 = 0: 0; con x1 = 0, cada (y, z) hace falsa exactamente [1, 1, 1, 1] cláusulas
+k = 3, 4, 5 y m = 1..9: cláusula verdadera <=> hay extensión, fallos 0; conteos distintos de la fórmula cerrada: 0
+    k = 3: (cláusulas, nuevas) para m = 1..9: [(4, 2), (2, 1), (1, 0), (2, 1), (3, 2), (4, 3), (5, 4), (6, 5), (7, 6)]
+    k = 4: (cláusulas, nuevas) para m = 1..9: [(8, 3), (4, 2), (2, 1), (1, 0), (3, 2), (2, 1), (4, 3), (3, 2), (5, 4)]
+    k = 5: (cláusulas, nuevas) para m = 1..9: [(16, 4), (8, 3), (4, 2), (2, 1), (1, 0), (5, 3), (3, 2), (2, 1), (6, 4)]
