@@ -1,0 +1,22 @@
+columnas: x1 x2 x3 x4 C1 C2 C3
+    y1: 1000100  = 1000100
+    z1: 1000001  = 1000001
+    y2: 0100010  = 100010
+    z2: 0100100  = 100100
+    y3: 0010011  = 10011
+    z3: 0010100  = 10100
+    y4: 0001001  = 1001
+    z4: 0001010  = 1010
+    g1: 0000100  = 100
+    h1: 0000200  = 200
+    g2: 0000010  = 10
+    h2: 0000020  = 20
+    g3: 0000001  = 1
+    h3: 0000002  = 2
+    T:  1111444  = 1111444
+C1: literales verdaderos ['x1'] (1); falta 3: holguras ['g1', 'h1']
+C2: literales verdaderos ['x2', 'x3'] (2); falta 2: holguras ['h2']
+C3: literales verdaderos ['x3', 'x4'] (2); falta 2: holguras ['h3']
+subconjunto: ['y1', 'y2', 'y3', 'y4', 'g1', 'h1', 'h2', 'h3']; suma 1111444; T = 1111444; igual: True
+asignaciones que cumplen φ: 10 de 16; subconjuntos que suman T: 10 de 2^14
+asignaciones que cumplen (x1 x2 x3 x4): 0000, 0010, 0011, 0100, 0101, 1010, 1011, 1101, 1110, 1111
