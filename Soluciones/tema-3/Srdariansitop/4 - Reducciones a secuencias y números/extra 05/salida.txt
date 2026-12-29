@@ -1,0 +1,6 @@
+holguras (1, 2), meta 4: formas de completar según t = 0..3: {0: 0, 1: 1, 2: 1, 3: 1}
+holguras (1, 1), meta 3: formas de completar según t = 0..3: {0: 0, 1: 1, 2: 2, 3: 1}
+300 fórmulas al azar (60 insatisfacibles):
+    {1, 2}, meta 4: subconjuntos ≠ asignaciones en 0
+    {1, 1}, meta 3: subconjuntos ≠ asignaciones en 240; ≠ Σ 2^(cláusulas con t = 2) en 0; la respuesta sí/no difiere de SAT en 0
+ejemplo (x1 ∨ x2 ∨ x3): asignaciones 7; {1, 2}: 7 subconjuntos; {1, 1}: 10 subconjuntos
