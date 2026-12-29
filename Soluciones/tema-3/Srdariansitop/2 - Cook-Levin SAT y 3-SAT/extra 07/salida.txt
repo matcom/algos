@@ -1,0 +1,10 @@
+intento (a ∨ y)(¬y ∨ b)(¬y ∨ c): difiere de (a ∨ b ∨ c) en abc = ['010', '001']
+intento (a ∨ y)(¬y ∨ b)(b ∨ c): difiere de (a ∨ b ∨ c) en abc = ['100', '001']
+intento (a ∨ y)(¬y ∨ z)(¬z ∨ b)(¬z ∨ c): difiere de (a ∨ b ∨ c) en abc = ['010', '001']
+intento (a ∨ b)(b ∨ c)(a ∨ c): difiere de (a ∨ b ∨ c) en abc = ['100', '010', '001']
+intento (a ∨ y)(b ∨ ¬y)(c ∨ y): difiere de (a ∨ b ∨ c) en abc = ['100', '001']
+2-FNC sobre (a, b, c) y 0 variables nuevas: 166 relaciones distintas sobre (a, b, c); (a ∨ b ∨ c) entre ellas: False; todas cerradas bajo la mayoría: True
+2-FNC sobre (a, b, c) y 1 variables nuevas: 166 relaciones distintas sobre (a, b, c); (a ∨ b ∨ c) entre ellas: False; todas cerradas bajo la mayoría: True
+2-FNC sobre (a, b, c) y 2 variables nuevas: 166 relaciones distintas sobre (a, b, c); (a ∨ b ∨ c) entre ellas: False; todas cerradas bajo la mayoría: True
+relaciones sobre 3 variables cerradas bajo la mayoría: 166 de 256; (a ∨ b ∨ c) cerrada: False
+300 2-FNC al azar con 3 a 7 variables: modelos no cerrados bajo la mayoría en 0
