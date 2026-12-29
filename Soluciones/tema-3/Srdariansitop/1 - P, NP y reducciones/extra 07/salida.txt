@@ -1,0 +1,10 @@
+ejemplo: componentes [('x1', 1), ('¬x1', 0), ('x2', 0), ('¬x2', 1), ('x3', 1), ('¬x3', 0)]; asignación [True, False, True], satisface True
+agregando (¬x3): x3 y ¬x3 en componentes 0 y 0; dos_sat = None; fuerza bruta: False
+fórmulas al azar, n de 1 a 12: 3000 fórmulas (1867 satisfacibles); decisión distinta de la fuerza bruta en 0; asignaciones devueltas que no satisfacen: 0
+fracción satisfacible con n = 12 y sin cláusulas unitarias: m/n = 0.6: 1.00, m/n = 1.0: 0.94, m/n = 1.6: 0.70, m/n = 3.0: 0.10
+n = m = 1000: 12000 operaciones = 6.000 por unidad de n + m; 1.9 ms, 958 ns por unidad de n + m
+n = m = 3000: 36000 operaciones = 6.000 por unidad de n + m; 5.9 ms, 982 ns por unidad de n + m
+n = m = 10000: 120000 operaciones = 6.000 por unidad de n + m; 21.6 ms, 1078 ns por unidad de n + m
+n = m = 30000: 360000 operaciones = 6.000 por unidad de n + m; 99.4 ms, 1657 ns por unidad de n + m
+n = m = 100000: 1200000 operaciones = 6.000 por unidad de n + m; 492.3 ms, 2461 ns por unidad de n + m
+n = m = 300000: 3600000 operaciones = 6.000 por unidad de n + m; 1711.5 ms, 2852 ns por unidad de n + m
