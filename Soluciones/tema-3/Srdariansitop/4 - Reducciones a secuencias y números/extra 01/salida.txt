@@ -1,0 +1,12 @@
+φ = (x1 ∨ x2 ∨ ¬x3) ∧ (¬x1 ∨ ¬x2 ∨ x3); n = 3, k = 2, filas de b = 3k + 3 = 9 vértices
+vértices: 31  n(3k+3)+k+2 = 31
+arcos:    73  6nk+8n+6k+1 = 73
+c1 (x1 ∨ x2 ∨ ¬x3): entran desde ['v1,3', 'v2,3', 'v3,4']; salen hacia ['v1,4', 'v2,4', 'v3,3']
+c2 (¬x1 ∨ ¬x2 ∨ x3): entran desde ['v1,7', 'v2,7', 'v3,6']; salen hacia ['v1,6', 'v2,6', 'v3,7']
+ciclos hamiltonianos en total: 12; predichos por la §4: 12
+por asignación (x1 x2 x3: encontrados / predichos): 000: 2/2, 001: 0/0, 010: 2/2, 011: 2/2, 100: 2/2, 101: 2/2, 110: 0/0, 111: 2/2
+x1 = 1, x2 = 0, x3 = 0: literales verdaderos por cláusula [['x1', '¬x3'], ['¬x2']]; ciclos 2
+    fila 1 →; fila 2 ← (desvío por c2); fila 3 ← (desvío por c1)
+      s → v1,1 → v1,2 → v1,3 → v1,4 → v1,5 → v1,6 → v1,7 → v1,8 → v1,9 → v2,9 → v2,8 → v2,7 → c2 → v2,6 → v2,5 → v2,4 → v2,3 → v2,2 → v2,1 → v3,9 → v3,8 → v3,7 → v3,6 → v3,5 → v3,4 → c1 → v3,3 → v3,2 → v3,1 → t → s
+    fila 1 → (desvío por c1); fila 2 ← (desvío por c2); fila 3 ←
+      s → v1,1 → v1,2 → v1,3 → c1 → v1,4 → v1,5 → v1,6 → v1,7 → v1,8 → v1,9 → v2,9 → v2,8 → v2,7 → c2 → v2,6 → v2,5 → v2,4 → v2,3 → v2,2 → v2,1 → v3,9 → v3,8 → v3,7 → v3,6 → v3,5 → v3,4 → v3,3 → v3,2 → v3,1 → t → s
