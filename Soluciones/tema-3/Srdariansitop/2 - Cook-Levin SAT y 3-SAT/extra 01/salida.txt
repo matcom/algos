@@ -1,0 +1,12 @@
+ventanas legales con 4, 5, 6 y 7 celdas de cinta: [182, 182, 182, 182] de 46656 posibles
+K = 446 cláusulas por ventana, con 1750 literales; por largo: [(3, 101), (4, 302), (5, 19), (6, 24)]
+tuplas de arriba sin ventana legal: 101 de 216; con alguna: 115
+cláusulas por columna: 345; cláusulas de combinaciones ilegales de abajo: 0
+t = 4: variables 240; cláusulas {'celda': 640, 'inicio': 8, 'acepta': 1, 'mov': 10704} = 11353; literales {'celda': 1440, 'inicio': 8, 'acepta': 40, 'mov': 42000} = 43488
+t = 8: variables 648; cláusulas {'celda': 1728, 'inicio': 12, 'acepta': 1, 'mov': 35680} = 37421; literales {'celda': 3888, 'inicio': 12, 'acepta': 108, 'mov': 140000} = 144008
+las fórmulas cerradas coinciden con la fórmula construida para t = 1..8
+con t = 4, mov tiene el 94 % de las cláusulas
+t = 64: cláusulas 1954693, literales 7555608
+t = 128: cláusulas 7694021, literales 29750168
+cláusulas con t = 128 / con t = 64: 3.94
+DPLL sobre phi_w contra la máquina en las 30 cadenas de largo 1 a 4 (t = |w|): 0 diferencias
