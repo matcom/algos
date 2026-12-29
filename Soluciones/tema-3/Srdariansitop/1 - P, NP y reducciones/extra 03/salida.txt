@@ -1,0 +1,4 @@
+g(f(G, k)) contra el Teorema 6 en todos los grafos con n <= 5 y k de -1 a n+2: 9805 de 9805 iguales; respuesta cambiada en 0
+con la matriz de adyacencia: |f(x)| / pasos de f, máximo 0.531; pasos de g / |f(x)|, máximo 2.000; pasos de g∘f / |x|, máximo 4.000
+    n = 256: |x| = 65543 bits, pasos de f 131072, |f(x)| = 65543 bits, pasos de g 131072
+duplicar: |d^(j)(x)| = |x|·2^j; con |x| = 8: j = 3 da 64, j = |x| = 8 da 2048, j = 20 da 8388608
