@@ -65,4 +65,6 @@ La lista medida puede desplazar $O(k^2)$ referencias en total. La variante `orde
 
 ### Hipótesis y caso límite
 
+**¿Contradice esto el teorema de ordenamiento?** No. El peor caso de ese teorema usa $n$ claves distintas, con $n!$ órdenes posibles. Aquí la entrada solo admite $n!/(m!)^k$ patrones, así que hay menos casos que distinguir. Con $k=n$ se recupera la cota $\Omega(n\log n)$, y con $k$ constante basta $O(n)$. El ordenamiento por conteo cambia otra cosa: el modelo, porque usa los valores como índices.
+
 Si se promete $k=1$, basta devolver la entrada sin comparar. Si se desconoce $k$, la lista hace $2(n-1)$ preguntas en ese caso. El teorema general permite $k=n$, que recupera $n!$ patrones. El conteo, en cambio, usa el valor como índice en un rango entero conocido, operación ajena a este modelo.
