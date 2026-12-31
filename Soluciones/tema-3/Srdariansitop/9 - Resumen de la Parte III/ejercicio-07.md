@@ -10,7 +10,7 @@
 
 | problema | en unario | por qué |
 |---|---|---|
-| suma de subconjuntos | **en P** | la tabla de sumas alcanzables cuesta $O(nT)$ (capítulo 16, §3), y $n \le |I|_u$, $T \le |I|_u$, así que es $O(|I|_u^2)$ |
+| suma de subconjuntos | **en P** | la tabla de sumas alcanzables cuesta $O(nT)$ (capítulo 16, ejercicio 10; capítulo 23, §8), y $n \le |I|_u$, $T \le |I|_u$, así que es $O(|I|_u^2)$ |
 | partición | **en P** | es suma de subconjuntos con $T = \tfrac12\sum a_i$ (capítulo 23, §8); misma tabla |
 | mochila | **en P** | la tabla por capacidad $O(nW)$ (capítulo 20) o la tabla por valores $O(n\sum v_i)$ (capítulo 23, §2); las dos son $O(|I|_u^2)$ |
 | 3-PARTICIÓN | **NP-completo**, no en P si P ≠ NP | es fuertemente NP-completo (Garey y Johnson, capítulo 23, §8): sigue siendo NP-completo en unario |

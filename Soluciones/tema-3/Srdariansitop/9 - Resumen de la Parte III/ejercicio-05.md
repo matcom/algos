@@ -35,7 +35,7 @@ Una aclaración de fecha: el capítulo 20, §12, cuenta que en octubre de 2026 a
 
 **(f) Una $1.9$-aproximación de k-center métrico: refuta P ≠ NP.** El teorema 7 del capítulo 21 dice que, si P ≠ NP, no hay $(2 - \varepsilon)$-aproximación polinomial para ningún $\varepsilon > 0$, y $1.9 = 2 - 0.1$. Un algoritmo así distinguiría radio 1 de radio 2 y decidiría el conjunto dominante.
 
-**(g) Suma de subconjuntos polinomial cuando $T \le n^5$: ninguna.** Ya se tiene. La tabla pseudopolinomial de $O(nT)$ (capítulo 16, §3, y capítulo 23, §8, para PARTICIÓN) hace a lo sumo $n \cdot n^5 = n^6$ pasos. El script lo cuenta: con $n = 10$ y $T = 10^5$, son 951 541 pasos, frente a $n^6 = 10^6$. Suma de subconjuntos no es fuertemente NP-dura, y su dificultad necesita $T$ exponencial, como la meta $\sim 10^{n+k}$ de la reducción del capítulo 19, §9.
+**(g) Suma de subconjuntos polinomial cuando $T \le n^5$: ninguna.** Ya se tiene. La tabla pseudopolinomial de $O(nT)$ (capítulo 16, ejercicio 10, y capítulo 23, §8, para PARTICIÓN) hace a lo sumo $n \cdot n^5 = n^6$ pasos. El script lo cuenta: con $n = 10$ y $T = 10^5$, son 951 541 pasos, frente a $n^6 = 10^6$. Suma de subconjuntos no es fuertemente NP-dura, y su dificultad necesita $T$ exponencial, como la meta $\sim 10^{n+k}$ de la reducción del capítulo 19, §9.
 
 **(h) Una aproximación de razón $n$ para el TSP general: refuta P ≠ NP.** El capítulo 23, §12, explica que la demostración del teorema 1 del capítulo 22 funciona con una razón $\alpha(n)$ calculable en tiempo polinomial. Se usa el costo $c = \lceil(\alpha(n) - 1)n\rceil + 2$, que se escribe con pocos bits. Con $\alpha(n) = n$, un algoritmo así decidiría ciclo hamiltoniano, que es NP-completo (capítulo 19).
 
