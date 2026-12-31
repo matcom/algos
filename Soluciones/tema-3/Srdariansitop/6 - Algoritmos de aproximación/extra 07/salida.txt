@@ -1,0 +1,15 @@
+Esperanza condicional contra el promedio sobre todas las completaciones (v = 10, k = 40, 100 casos): diferencias 0
+v   k   7k/8   condicionales  Las Vegas  óptimo  (medias de 8 fórmulas) | tiempo ms: cond.  LV  | intentos LV
+10  40   35.0      39.38        37.00    40.00                         |    1.57  0.034 | 2.00 (máx 4)
+11  44   38.5      43.50        40.38    44.00                         |    1.88  0.046 | 2.50 (máx 7)
+12  48   42.0      46.25        43.62    48.00                         |    2.50  0.031 | 1.50 (máx 4)
+13  52   45.5      50.88        48.12    52.00                         |    3.00  0.036 | 1.38 (máx 3)
+14  56   49.0      54.25        50.62    56.00                         |    3.00  0.041 | 1.75 (máx 4)
+15  60   52.5      58.12        54.88    59.88                         |    3.52  0.055 | 2.25 (máx 5)
+16  64   56.0      63.00        57.38    63.75                         |    3.94  0.064 | 2.50 (máx 5)
+17  68   59.5      66.12        60.88    67.50                         |    4.67  0.070 | 2.50 (máx 5)
+18  72   63.0      70.75        65.00    71.75                         |    7.42  0.068 | 1.88 (máx 4)
+19  76   66.5      74.25        68.38    76.00                         |    6.85  0.058 | 1.75 (máx 3)
+20  80   70.0      78.50        72.50    79.50                         |    8.01  0.067 | 1.50 (máx 3)
+peor cociente condicionales/óptimo: 0.938; satisfechas medias por encima de LV en 11 de 11 valores de v
+Figura 1: v = 16, k = 64: E_0 = 56, E_v = 64, óptimo 64
