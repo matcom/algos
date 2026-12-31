@@ -1,0 +1,7 @@
+300 grafos de 3 a 9 vértices: 1 <= omega <= chi <= n siempre (violaciones 0); chi por grafo: {1: 11, 2: 98, 3: 115, 4: 53, 5: 21, 6: 2}
+rho = 13/10: el peor algoritmo permitido devuelve piso(rho chi); 'A(G) <= 3' coincide con 'chi <= 3' en 300 de 300 grafos
+rho = 133/100: el peor algoritmo permitido devuelve piso(rho chi); 'A(G) <= 3' coincide con 'chi <= 3' en 300 de 300 grafos
+rho = 4/3: el peor algoritmo permitido devuelve piso(rho chi); 'A(G) <= 3' coincide con 'chi <= 3' en 176 de 300 grafos
+con chi = 3: piso(rho 3) para rho = 13/10, 133/100, 4/3: [3, 3, 4]
+first-fit en orden aleatorio sobre 300 grafos 3-colorables plantados: usó 4 o más colores en 75; peor razón 1.667
+rueda par W4: chi = 3; rueda impar W5: chi = 4 (clique máximo 3)
