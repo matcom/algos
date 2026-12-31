@@ -1,0 +1,6 @@
+3000 paseos cerrados al azar sobre puntos del plano: costo(R) > costo(W) en 0; algún tramo más caro que su atajo en 0; los tramos parten W en todos
+  usos de la desigualdad triangular en total: 18101 (uno por ciudad saltada, m - n por paseo)
+3000 paseos sobre matrices simétricas al azar (pesos 1..20, sin exigir la desigualdad triangular): los atajos alargan en 54
+Ejemplo: d(a, ·) = 1, d entre b, c, d = 10. W = abacada cuesta 6; R = abcd cuesta 22
+  ternas (x, y, z) con d(x,z) > d(x,y) + d(y,z): [('b', 'a', 'c'), ('b', 'a', 'd'), ('c', 'a', 'b'), ('c', 'a', 'd')] ... 6 en total
+  todo recorrido de las 4 ciudades cuesta 22 (usa dos tramos entre hojas): [22]
