@@ -1,0 +1,17 @@
+DP cúbica: evaluaciones = n(n+1)(n+2)/6 para n = 1..60 (frecuencias al azar)
+3000 instancias al azar: min(evaluaciones - (n-1)(n+2)/2) = 0   max(evaluaciones - cota superior) = 0
+frecuencias todas iguales a 0: evaluaciones = n(n-1) para n = 1..200: True
+frecuencias todas iguales a 1: evaluaciones = n(n-1) para n = 1..200: True
+frecuencias todas iguales a 7: evaluaciones = n(n-1) para n = 1..200: True
+  n= 10: iguales     90  cota    126  razón 0.714  n(n-1)/2    45  cúbica     220
+  n= 20: iguales    380  cota    551  razón 0.690  n(n-1)/2   190  cúbica    1540
+  n= 40: iguales   1560  cota   2301  razón 0.678  n(n-1)/2   780  cúbica   11480
+  n= 80: iguales   6320  cota   9401  razón 0.672  n(n-1)/2  3160  cúbica   88560
+  n=160: iguales  25440  cota  38001  razón 0.669  n(n-1)/2 12720  cúbica  695520
+n=2: mínimo 2 con f=(0, 0)   (n-1)(n+2)/2 = 2   n(n-1)/2 = 1
+n=3: mínimo 5 con f=(0, 1, 0)   (n-1)(n+2)/2 = 5   n(n-1)/2 = 3
+n=4: mínimo 10 con f=(0, 0, 1, 0)   (n-1)(n+2)/2 = 9   n(n-1)/2 = 6
+n=5: mínimo 16 con f=(0, 0, 2, 1, 0)   (n-1)(n+2)/2 = 14   n(n-1)/2 = 10
+n=6: mínimo 24 con f=(0, 0, 0, 2, 1, 0)   (n-1)(n+2)/2 = 20   n(n-1)/2 = 15
+n=7: mínimo 34 con f=(0, 0, 0, 0, 2, 1, 0)   (n-1)(n+2)/2 = 27   n(n-1)/2 = 21
+n=8: mínimo 45 con f=(0, 0, 0, 0, 2, 0, 1, 0)   (n-1)(n+2)/2 = 35   n(n-1)/2 = 28

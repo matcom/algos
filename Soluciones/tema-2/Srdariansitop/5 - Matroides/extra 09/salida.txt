@@ -1,0 +1,5 @@
+ejemplo: M_X = [('l1', 'r1'), ('l2', 'r2'), ('l4', 'r4'), ('l5', 'r5')]  M_Y = [('l1', 'r2'), ('l2', 'r3'), ('l3', 'r1'), ('l4', 'r5'), ('l5', 'r4')]
+  componente usada: [('l1', 'r1'), ('l1', 'r2'), ('l2', 'r2'), ('l2', 'r3'), ('l3', 'r1')]  de M_Y: 3  de M_X: 2
+  vértice ganado: l3  nuevo emparejamiento: [('l1', 'r2'), ('l2', 'r3'), ('l3', 'r1'), ('l4', 'r4'), ('l5', 'r5')]
+bipartitos al azar: 400 ; todos dan matroide; pares X, Y comprobados: 15550
+goloso con pesos en L = óptimo en 300 instancias

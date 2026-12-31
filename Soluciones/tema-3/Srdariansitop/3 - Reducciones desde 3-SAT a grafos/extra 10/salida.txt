@@ -1,0 +1,7 @@
+200 fórmulas 3-SAT con 3 o 4 variables (185 satisfacibles, 15 no) pasadas a la forma de la pista:
+    grado máximo del grafo: 3; satisfacible <=> vertex cover de tamaño <= |V| - m: 0 fallos
+    vértices: de 3 a 72
+    (cláusula de c literales, apariciones del literal opuesto, grado): (2, 1, 2): 2610, (2, 2, 3): 2610, (3, 0, 2): 90, (3, 1, 3): 2610
+solo 'cada variable a lo sumo tres veces', cláusulas de 3: 197 fórmulas, con algún vértice de grado 4: 186; grado máximo visto: 4
+ejemplo (x1 ∨ x2 ∨ x3)(¬x1 ∨ x4 ∨ x5)(¬x1 ∨ x6 ∨ x7): grado de la aparición de x1: 4
+    en la forma de la pista: 6 cláusulas, 15 vértices, grado máximo 3

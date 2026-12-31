@@ -1,0 +1,6 @@
+matroides sobre 4 elementos: 68 ; en todos: I* es matroide, bases* = complementos, r* = 4 - r, (I*)* = I
+  de ellos, iguales a su dual: 4
+sistemas que no son matroides: 99 ; su I* no es matroide en 99
+matroides gráficos de grafos conexos al azar comprobados (con paralelas): 300
+diamante: árboles generadores 8 ; complementos de 2 aristas: [[('a', 'b'), ('a', 'c')], [('a', 'b'), ('c', 'd')], [('a', 'b'), ('d', 'a')], [('a', 'c'), ('b', 'c')], [('a', 'c'), ('c', 'd')], [('a', 'c'), ('d', 'a')], [('b', 'c'), ('c', 'd')], [('b', 'c'), ('d', 'a')]]
+  complementos de árboles = árboles del dual plano: True

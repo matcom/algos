@@ -1,0 +1,27 @@
+Reglas (a) y (b) contra la fuerza bruta, 1500 grafos con n <= 9:
+  grado 0: 1472 vértices revisados, 0 sin un máximo de la forma pedida
+  grado 1: 2114 vértices revisados, 0 sin un máximo de la forma pedida
+  grado 2 adyacentes: 637 vértices revisados, 0 sin un máximo de la forma pedida
+  grado 2 no adyacentes: 1144 vértices revisados, 0 sin un máximo de la forma pedida
+  grado 2 no adyacentes donde ningún máximo contiene a v (hace falta la segunda rama): 286
+  ejemplo: el camino u - v - w tiene como máximos [[0, 2]] (u = 0, v = 1, w = 2): ninguno contiene a v
+vector (1, 4): beta = 1.380278
+vector (3, 4): beta = 1.220744
+vector (1, 5): beta = 1.324718
+vector (4, 4): beta = 1.189207
+vector (4, 4, 5): beta = 1.290649
+C(200)/C(199) = 1.380278 (teorema 7);  D(200)/D(199) = 1.324718 (análisis fino)
+600 grafos con n <= 13: respuestas distintas de la fuerza bruta: 0
+familia | n | llamadas capítulo (peor de 5) | llamadas con reglas (peor de 5) | C(n) | D(n)
+3-regular | 10 | 13 | 9 | 27 | 29
+3-regular | 18 | 69 | 25 | 361 | 275
+3-regular | 26 | 231 | 64 | 4769 | 2611
+3-regular | 34 | 1179 | 131 | 62843 | 24789
+3-regular | 42 | 5253 | 306 | 827931 | 235095
+3-regular | 50 | 20217 | 618 | 10907521 | 2229621
+azar grado medio 4 | 10 | 9 | 7 | 27 | 29
+azar grado medio 4 | 18 | 33 | 15 | 361 | 275
+azar grado medio 4 | 26 | 107 | 27 | 4769 | 2611
+azar grado medio 4 | 34 | 365 | 45 | 62843 | 24789
+azar grado medio 4 | 42 | 869 | 53 | 827931 | 235095
+azar grado medio 4 | 50 | 3715 | 124 | 10907521 | 2229621

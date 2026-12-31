@@ -1,0 +1,4 @@
+árboles de hasta 7 vértices (vectores de padres): toda elección da el máximo en 874
+bosques al azar de hasta 12 vértices: toda elección da el máximo en 500
+pares (óptimo, hoja) donde el intercambio da un óptimo con la hoja: 4397
+ejecución del ejemplo: [3, 4, 6, 7, 0]  α = 5

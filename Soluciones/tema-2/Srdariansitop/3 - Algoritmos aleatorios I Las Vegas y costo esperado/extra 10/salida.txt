@@ -1,0 +1,17 @@
+monedas random.Random(2026), n = 10: índices que devolverá choice con largos 10..2: [1, 5, 1, 1, 4, 4, 3, 2, 1]
+  entrada del adversario: [9, 0, 2, 3, 8, 7, 1, 6, 4, 5]
+  pivotes elegidos: [0, 1, 2, 3, 4, 5, 6, 7, 8] (cada uno el mínimo de su subarreglo)
+  comparaciones: 45 = n(n-1)/2 = 45
+50 semillas, n = 0..59, 100, 500, 1000: siempre n(n-1)/2 comparaciones
+
+la misma entrada del adversario con otras monedas (media de 200 semillas):
+  n =   10: con las monedas que vio     45; con otras      24.1; 2(n+1)H_n - 4n =      24.4
+  n =  100: con las monedas que vio   4950; con otras     646.9; 2(n+1)H_n - 4n =     647.9
+  n = 1000: con las monedas que vio 499500; con otras   11038.2; 2(n+1)H_n - 4n =   10985.9
+
+quicksort que baraja con random.seed(0) y usa el primer pivote:
+  n =   10: ordenada     22, invertida     22, al azar (media 20)      24.9, entrada del adversario     45 = n(n-1)/2
+  n =  100: ordenada    621, invertida    621, al azar (media 20)     661.2, entrada del adversario   4950 = n(n-1)/2
+  n = 1000: ordenada  10730, invertida  10730, al azar (media 20)   10950.1, entrada del adversario 499500 = n(n-1)/2
+  la entrada del adversario con n = 10: [7, 2, 6, 4, 5, 3, 9, 0, 1, 8]
+  n = 0..300: la entrada del adversario siempre cuesta n(n-1)/2

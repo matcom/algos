@@ -1,0 +1,10 @@
+(a) 0 vértices internos: 512 gadgets (todos)
+(a) 1 vértices internos: 16384 gadgets (todos)
+(a) 2 vértices internos: 1048576 gadgets (todos)
+(a) 3 vértices internos: 30000 gadgets (al azar)
+(a) en total 1095472 gadgets; tamaños del conjunto de casos coloreables: {0: 1055888, 1: 30273, 2: 7887, 4: 1306, 8: 118}
+(a) conjuntos que no son afines: 0; gadgets que se colorean exactamente cuando a ∨ b ∨ c: 0
+(a) 20000 gadgets al azar con 4 a 7 internos: no afines 0; iguales al o: 0
+(b) 300 bipartitos al azar con 2 a 12 vértices: α(G) ≠ n − ν(G) en 0
+(b) en el triángulo, α = 1, pero n − ν = 3 − 1 = 2
+(b) grafos de la §2 de 100 fórmulas al azar: con un ciclo impar (no bipartitos) 100 de 100

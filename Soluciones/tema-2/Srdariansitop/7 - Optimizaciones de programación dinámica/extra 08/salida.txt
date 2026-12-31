@@ -1,0 +1,20 @@
+ejemplo a = [1, 2, 4, 5]  b = [5, 3, 2, 0]
+  i=1: consulta x=1, gana L0, D(1) = 5, cola ['L0']
+  i=2: consulta x=2, gana L0, D(2) = 10, cola ['L0', 'L1']
+  i=3: sale por delante L0 = 5x + 0
+  i=3: consulta x=4, gana L1, D(3) = 17, cola ['L1', 'L2']
+  i=4: sale por atrás L2 = 2x + 10
+  i=4: sale por delante L1 = 3x + 5
+  i=4: consulta x=5, gana L3, D(4) = 17, cola ['L3']
+  DP cuadrática: [0, 5, 10, 17, 17]  envolvente: [0, 5, 10, 17, 17]
+  D(1) candidatos: [5]
+  D(2) candidatos: [10, 11]
+  D(3) candidatos: [20, 17, 18]
+  D(4) candidatos: [25, 20, 20, 17]
+envolvente = DP cuadrática en 4000 de 4000 instancias (la mitad con pendientes iguales permitidas, valores negativos incluidos)
+comprobaciones (recta que salió, consulta posterior): 406660; en 0 la recta que salió habría sido estrictamente menor que todas las guardadas
+n=    10: entradas 10, salidas atrás 2, delante 7, consultas 10; total 29 (<= 3n = 30);  cuadrática 55
+n=   100: entradas 100, salidas atrás 3, delante 96, consultas 100; total 299 (<= 3n = 300);  cuadrática 5050
+n=  1000: entradas 1000, salidas atrás 4, delante 995, consultas 1000; total 2999 (<= 3n = 3000);  cuadrática 500500
+n= 10000: entradas 10000, salidas atrás 9, delante 9990, consultas 10000; total 29999 (<= 3n = 30000);  cuadrática 50005000
+n=100000: entradas 100000, salidas atrás 267, delante 99732, consultas 100000; total 299999 (<= 3n = 300000);  cuadrática 5000050000

@@ -1,0 +1,17 @@
+6000 redes al azar (V = 3..8): en cada estado, cada activo cumple el caso 1 (llega a t, h <= d_t <= V - 2; 15880 veces) o el caso 2 (h <= V + d' <= 2V - 2; 44982 veces). Ninguna altura pasó de 2V - 2.
+  V = 3: mayor altura vista  4, 2V - 2 = 4, 2V - 1 = 5
+  V = 4: mayor altura vista  6, 2V - 2 = 6, 2V - 1 = 7
+  V = 5: mayor altura vista  8, 2V - 2 = 8, 2V - 1 = 9
+  V = 6: mayor altura vista  9, 2V - 2 = 10, 2V - 1 = 11
+  V = 7: mayor altura vista 10, 2V - 2 = 12, 2V - 1 = 13
+  V = 8: mayor altura vista 12, 2V - 2 = 14, 2V - 1 = 15
+cadena decreciente V =  3: mayor altura  4 = 2V - 2: True, 2 operaciones
+cadena decreciente V =  4: mayor altura  6 = 2V - 2: True, 7 operaciones
+cadena decreciente V =  5: mayor altura  8 = 2V - 2: True, 13 operaciones
+cadena decreciente V =  6: mayor altura 10 = 2V - 2: True, 20 operaciones
+cadena decreciente V =  7: mayor altura 12 = 2V - 2: True, 28 operaciones
+cadena decreciente V =  8: mayor altura 14 = 2V - 2: True, 37 operaciones
+cadena decreciente V =  9: mayor altura 16 = 2V - 2: True, 47 operaciones
+cadena decreciente V = 10: mayor altura 18 = 2V - 2: True, 58 operaciones
+cadena decreciente V = 11: mayor altura 20 = 2V - 2: True, 70 operaciones
+cadena decreciente V = 12: mayor altura 22 = 2V - 2: True, 83 operaciones

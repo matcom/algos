@@ -1,0 +1,11 @@
+matroides sobre 4 elementos: 68 ; pares: 4624 ; instancias con pesos: 13872
+  goloso >= óptimo/2 en todas; lema w((O∩G) ∪ O_t) <= w(G) en todas
+  instancias con óptimo > 0: 12525
+  razón mínima: 0.5  instancias con razón exactamente 1/2: 7  con goloso < óptimo: 124
+  máximo de w(O'_t)/w(G): 1.0
+camino de 3 aristas, w(bc) = 1 + 0.5: goloso 1.5, óptimo 2, razón 0.750
+camino de 3 aristas, w(bc) = 1 + 0.1: goloso 1.1, óptimo 2, razón 0.550
+camino de 3 aristas, w(bc) = 1 + 0.01: goloso 1.01, óptimo 2, razón 0.505
+camino de 3 aristas (izquierdo {a, c}, derecho {b, d}), pesos 1, 1.5, 1:
+  ¿cada partición es matroide? True True  ¿la intersección? False
+  goloso [('b', 'c')]  óptimo [('a', 'b'), ('c', 'd')]  O_1 (por el lado izquierdo) [('c', 'd')]  O_2 (por el derecho) [('a', 'b')]

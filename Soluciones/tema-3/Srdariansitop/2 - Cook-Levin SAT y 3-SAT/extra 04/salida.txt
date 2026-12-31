@@ -1,0 +1,12 @@
+400 circuitos al azar (hasta 5 entradas y 8 compuertas): satisfacibilidad distinta en 0; modelos que no son exactamente una extensión por entrada buena: 0
+n =  2: 3 compuertas (2 Y, 1 O) y 4 entradas; Tseitin 10 cláusulas, 7 variables, 22 literales; distributividad 4 cláusulas, 8 literales
+n =  4: 7 compuertas (4 Y, 3 O) y 8 entradas; Tseitin 22 cláusulas, 15 variables, 50 literales; distributividad 16 cláusulas, 64 literales
+n =  6: 11 compuertas (6 Y, 5 O) y 12 entradas; Tseitin 34 cláusulas, 23 variables, 78 literales; distributividad 64 cláusulas, 384 literales
+n =  8: 15 compuertas (8 Y, 7 O) y 16 entradas; Tseitin 46 cláusulas, 31 variables, 106 literales; distributividad 256 cláusulas, 2048 literales
+n = 10: 19 compuertas (10 Y, 9 O) y 20 entradas; Tseitin 58 cláusulas, 39 variables, 134 literales; distributividad 1024 cláusulas, 10240 literales
+n = 12: 23 compuertas (12 Y, 11 O) y 24 entradas; Tseitin 70 cláusulas, 47 variables, 162 literales; distributividad 4096 cláusulas, 49152 literales
+n = 14: 27 compuertas (14 Y, 13 O) y 28 entradas; Tseitin 82 cláusulas, 55 variables, 190 literales; distributividad 16384 cláusulas, 229376 literales
+n = 16: 31 compuertas (16 Y, 15 O) y 32 entradas; Tseitin 94 cláusulas, 63 variables, 218 literales; distributividad 65536 cláusulas, 1048576 literales
+n = 2: la fórmula de Tseitin tiene 7 modelos y el circuito 7 entradas buenas
+n = 3: la fórmula de Tseitin tiene 37 modelos y el circuito 37 entradas buenas
+n = 4: la fórmula de Tseitin tiene 175 modelos y el circuito 175 entradas buenas

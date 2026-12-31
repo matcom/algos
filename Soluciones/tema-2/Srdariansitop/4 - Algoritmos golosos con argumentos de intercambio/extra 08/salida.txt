@@ -1,0 +1,22 @@
+monto  goloso  óptimo  óptimos sin la moneda del goloso donde el paso se rompe
+    1       1       1   -
+    2       2       2   -
+    3       1       1   -
+    4       1       1   -
+    5       2       2   -
+    6       3       2   [(3, 3)]   (ningún óptimo usa la moneda del goloso)
+    7       2       2   -
+    8       2       2   -
+    9       3       3   [(3, 3, 3)]
+   10       4       3   -
+   11       3       3   -
+   12       3       3   -
+   13       4       4   -
+   14       5       4   -
+   15       4       4   -
+montos hasta 40 donde el goloso falla: [6, 10, 14, 18, 22, 26, 30, 34, 38]
+menor monto donde falla: 6  goloso [4, 1, 1]  óptimos [(3, 3)]
+montos hasta 40 donde el paso se rompe para algún óptimo: [6, 9]
+de ellos, donde el goloso acierta igual: [9]
+montos <= 40 donde ningún óptimo usa la moneda del goloso: [6]
+{1,5,10,25}: montos <= 200 donde el goloso falla: [] ; montos <= 100 donde el paso se rompe: []

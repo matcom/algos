@@ -1,0 +1,33 @@
+Belady:
+  pedido  x  fallo  desaloja  caché después   (detalle)
+       1  1  sí     -         [1]             
+       2  2  sí     -         [1, 2]          
+       3  3  sí     -         [1, 2, 3]       
+       4  4  sí     3         [1, 2, 4]       próximo pedido: 1→5, 2→6, 3→10
+       5  1  no     -         [1, 2, 4]       
+       6  2  no     -         [1, 2, 4]       
+       7  5  sí     4         [1, 2, 5]       próximo pedido: 1→8, 2→9, 4→11
+       8  1  no     -         [1, 2, 5]       
+       9  2  no     -         [1, 2, 5]       
+      10  3  sí     1         [2, 3, 5]       próximo pedido: 1→nunca, 2→nunca, 5→12
+      11  4  sí     2         [3, 4, 5]       próximo pedido: 2→nunca, 3→nunca, 5→12
+      12  5  no     -         [3, 4, 5]       
+  total de fallos: 7
+LRU:
+  pedido  x  fallo  desaloja  caché después   (detalle)
+       1  1  sí     -         [1]             
+       2  2  sí     -         [1, 2]          
+       3  3  sí     -         [1, 2, 3]       
+       4  4  sí     1         [2, 3, 4]       último uso: 1→1, 2→2, 3→3
+       5  1  sí     2         [1, 3, 4]       último uso: 2→2, 3→3, 4→4
+       6  2  sí     3         [1, 2, 4]       último uso: 1→5, 3→3, 4→4
+       7  5  sí     4         [1, 2, 5]       último uso: 1→5, 2→6, 4→4
+       8  1  no     -         [1, 2, 5]       
+       9  2  no     -         [1, 2, 5]       
+      10  3  sí     5         [1, 2, 3]       último uso: 1→8, 2→9, 5→7
+      11  4  sí     1         [2, 3, 4]       último uso: 1→8, 2→9, 3→10
+      12  5  sí     2         [3, 4, 5]       último uso: 2→9, 3→10, 4→11
+  total de fallos: 10
+óptimo (oráculo de la §6): 7
+primer pedido con desalojos distintos: 4 (pide 4): Belady desaloja 3, LRU desaloja 1
+Belady con el desempate contrario: 7 fallos

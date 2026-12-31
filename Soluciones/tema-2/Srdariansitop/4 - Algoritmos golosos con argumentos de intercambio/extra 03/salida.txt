@@ -1,0 +1,7 @@
+instancia: t = [3, 2, 4, 1, 2]  d = [6, 4, 12, 9, 10]
+horario con huecos s = [5, 0, 12, 3, 8]  f = [8, 2, 16, 4, 10]  L = 4
+compactado         s = [3, 0, 8, 2, 6]  f = [6, 2, 12, 3, 8]  L = 0
+horarios al azar: 5000; ningún f_i creció ni L subió; L bajó estrictamente en 2950
+con liberaciones t = [5, 1]  d = [100, 2]  r = [0, 1]
+  óptimo (con huecos permitidos): L = 0  inicios [2, 1]
+  mejor sin huecos:               L = 4  inicios [0, 5]

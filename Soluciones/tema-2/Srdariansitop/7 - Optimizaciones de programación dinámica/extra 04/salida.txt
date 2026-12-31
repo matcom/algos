@@ -1,0 +1,22 @@
+ejemplo [3, 1, 4, 2]
+  c(0,2) = w 4 + min[k=1: 0+0=0] = 4   K = 1
+  c(1,3) = w 5 + min[k=2: 0+0=0] = 5   K = 2
+  c(2,4) = w 6 + min[k=3: 0+0=0] = 6   K = 3
+  c(0,3) = w 8 + min[k=1: 0+5=5, k=2: 4+0=4] = 12   K = 2
+  c(1,4) = w 7 + min[k=2: 0+6=6, k=3: 5+0=5] = 12   K = 3
+  c(0,4) = w 10 + min[k=1: 0+12=12, k=2: 4+6=10, k=3: 12+0=12] = 20   K = 2
+  costo 20  fuerza bruta 20  Knuth 20
+cúbica = fuerza bruta en 320 de 320 instancias (n = 1..8)
+3000 instancias al azar (montones 0..4, n = 3..12): Knuth = cúbica en 3000, K monótona en 3000, cuadrilátero con b < c en 3000, cuadrilátero con b = c en 3000
+n= 10  cúbica    165  Knuth    60  cota   100  Knuth/n² 0.60
+n= 14  cúbica    455  Knuth   155  cota   222  Knuth/n² 0.79
+n= 20  cúbica   1330  Knuth   320  cota   495  Knuth/n² 0.80
+n= 28  cúbica   3654  Knuth   654  cota  1027  Knuth/n² 0.83
+n= 40  cúbica  10660  Knuth  1480  cota  2185  Knuth/n² 0.93
+n= 56  cúbica  29260  Knuth  2969  cota  4401  Knuth/n² 0.95
+n= 80  cúbica  85320  Knuth  6270  cota  9165  Knuth/n² 0.98
+n=113  cúbica 240464  Knuth 12484  cota 18537  Knuth/n² 0.98
+n=160  cúbica 682640  Knuth 25015  cota 37525  Knuth/n² 0.98
+pendientes entre n=10 y n=160: cúbica 3.00, Knuth 2.18
+figura 1: montones (3,1,4,1,5,9,2,6), costo 88
+figura 3: montones [8, 12, 13, 5, 7, 2, 3, 5, 8, 17]

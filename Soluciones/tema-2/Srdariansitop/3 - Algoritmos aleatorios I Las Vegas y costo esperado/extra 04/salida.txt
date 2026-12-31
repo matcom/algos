@@ -1,0 +1,14 @@
+p = 3, m = 2, x = 0, y = 1: chocan 5 de 9 funciones, Pr = 5/9 = 0.5556 > 1/m = 0.5
+  (a=0,b=0): h(0)=0 h(1)=0 choca; (a=0,b=1): h(0)=1 h(1)=1 choca; (a=0,b=2): h(0)=0 h(1)=0 choca
+  (a=1,b=0): h(0)=0 h(1)=1; (a=1,b=1): h(0)=1 h(1)=0; (a=1,b=2): h(0)=0 h(1)=0 choca
+  (a=2,b=0): h(0)=0 h(1)=0 choca; (a=2,b=1): h(0)=1 h(1)=0; (a=2,b=2): h(0)=0 h(1)=1
+  cota 1/m + 1/p = 5/6
+
+p = 37, m = 8: con a = 0, Pr = 173/1369 = 0.12637; sin a = 0 (capítulo), Pr = 34/333 = 0.10210; 1/m = 0.125; 1/m + 1/p = 0.15203
+  sum_c n_c^2 = 173
+
+primos p < 30, m = 1..p+5, todos los pares de 0..p-1:
+  la probabilidad es la misma para todos los pares y vale sum_c n_c^2 / p^2: sí
+  es <= 1/m + 1/p - 1/(pm): sí
+  es <= 1/m (universal) exactamente cuando m = 1 o m = p: sí
+  mayor Pr / (1/m) con 2 <= m <= p-1: 1.1249 con (p, m) = (29, 22)

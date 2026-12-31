@@ -1,0 +1,14 @@
+(a) instancia "sí", cada ronda dice "no" con probabilidad 1/3: error de "no si alguna dice no" = 1 - (2/3)^k
+    k = 1: 0.3333, k = 3: 0.7037, k = 5: 0.8683, k = 10: 0.9827, k = 20: 0.9997, k = 50: 1.0000
+    simulación k = 5, 20000 repeticiones: "alguna dice no" se equivoca 0.8711 (exacto 0.8683); mayoría 0.2103 (exacto 0.2099)
+    simulación k = 21, 20000 repeticiones: "alguna dice no" se equivoca 0.9998 (exacto 0.9998); mayoría 0.0558 (exacto 0.0557)
+(b) cola exacta <= (1/2)(sqrt 8/3)^k para todo k impar 1..401 (comparando cuadrados exactos): True; c = sqrt(8)/3 = 0.9428
+    k = 1: cola 3.333e-01, cota 4.714e-01, k = 11: cola 1.221e-01, cota 2.616e-01, k = 51: cola 6.888e-03, cota 2.481e-02, k = 101: cola 2.724e-04, cota 1.305e-03
+(c) menor k impar con cota < 1e-9: k = 341; cota(k) = 9.494e-10, cota(k - 2) = 1.068e-09 (decidido con (1/4)(8/9)^k contra 10^-18, exacto)
+    menor k impar con la cola exacta < 1e-9: k = 305; cola(k) = 9.951e-10, cola(k - 2) = 1.123e-09
+    comparación: con error de un solo lado 1/3 y la regla de §5 bastan 19 rondas ((1/3)^19 = 8.60e-10); la cota de la mayoría pide 1.118 veces lo que pide la cola
+(d) eps = 1/6: error por ronda 1/3; rondas por la cota 341 (exacto), por la cola 305 (punto flotante; cola(k) = 9.951e-10, cola(k-2) = 1.123e-09); ln(1/(2e-9))/(2 eps^2) = 361
+(d) eps = 1/10: error por ronda 2/5; rondas por la cota 983 (exacto), por la cola 881 (punto flotante; cola(k) = 9.944e-10, cola(k-2) = 1.037e-09); ln(1/(2e-9))/(2 eps^2) = 1002
+(d) eps = 1/20: error por ronda 9/20; rondas por la cota 3987 (exacto), por la cola 3579 (punto flotante; cola(k) = 9.992e-10, cola(k-2) = 1.010e-09); ln(1/(2e-9))/(2 eps^2) = 4006
+(d) eps = 1/50: error por ronda 12/25; rondas por la cota 25019 (exacto), por la cola 22467 (punto flotante; cola(k) = 9.984e-10, cola(k-2) = 1.000e-09); ln(1/(2e-9))/(2 eps^2) = 25038
+(d) eps = 1/100: error por ronda 49/100; rondas por la cota 100131 (exacto), por la cola 89917 (punto flotante; cola(k) = 9.997e-10, cola(k-2) = 1.000e-09); ln(1/(2e-9))/(2 eps^2) = 100151

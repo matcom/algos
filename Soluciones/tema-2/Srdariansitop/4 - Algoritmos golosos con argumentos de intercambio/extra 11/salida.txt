@@ -1,0 +1,16 @@
+sucesión de la §7 (abcadabcdabe, k = 3): rápido 7 fallos; capítulo 7
+siguientes: [4, 7, 8, 6, 9, 10, 11, '∞', '∞', '∞', '∞', '∞']
+instancias al azar comprobadas (misma caché que el capítulo tras cada pedido, fallos = óptimo, montículo válido, claves = próximo pedido): 2000
+carga       k        m   fallos  capítulo(s)  rápido(s)  perezoso(s)  aceleración
+uniforme    8     1000      245      0.0023     0.0015       0.0006  1.6x
+uniforme    8    10000     2503      0.0266     0.0157       0.0072  1.7x
+uniforme    8   100000    25003      0.3133     0.1586       0.1097  2.0x
+zipf       32     1000      486      0.0739     0.0026       0.0007  29x
+zipf       32    10000     4542      1.0348     0.0288       0.0082  36x
+zipf       32   100000    44850     13.7122     0.2585       0.1105  53x
+distintos   4     1000     1000      0.0781     0.0017       0.0006  45x
+distintos   4    10000    10000      8.6953     0.0184       0.0058  472x
+distintos   4   100000   100000      —          0.2237       0.0638  —
+solo el rápido, carga zipf:
+  m =   300000: 0.868 s, 135295 fallos
+  m =  1000000: 3.022 s, 449201 fallos

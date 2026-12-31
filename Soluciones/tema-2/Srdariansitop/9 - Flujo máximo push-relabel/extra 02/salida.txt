@@ -1,0 +1,37 @@
+Paso 12 (saturante): alturas {'s': 5, 'a': 3, 'b': 4, 'c': 0, 't': 0}, excesos {'s': 0, 'a': 1, 'b': 0, 'c': 4, 't': 1}
+  flujos: {'sa': 4, 'sb': 2, 'ac': 3, 'ab': 0, 'bc': 1, 'bt': 1, 'ct': 0}
+  aristas residuales: ['a->s:4 (inv)', 'b->s:2 (inv)', 'c->a:3 (inv)', 'a->b:1', 'c->b:1 (inv)', 't->b:1 (inv)', 'c->t:2']
+  relabel global: distancias (t: base 0, s: base V) = {'s': 5, 'a': 6, 'b': 6, 'c': 1, 't': 0} -> alturas {'s': 5, 'a': 6, 'b': 6, 'c': 1, 't': 0}
+  alturas vacías por debajo de V con alguien entre ellas y V: [1, 2]
+  gap con el hueco 1 (cualquiera de [1, 2] da lo mismo): alturas {'s': 5, 'a': 6, 'b': 6, 'c': 0, 't': 0}
+
+sin heurística: flujo final 3, operaciones después del paso 12: {'reetiquetar': 5, 'saturante': 2, 'no saturante': 3} (empujes 5, reetiquetados 5)
+    reetiquetar a a 5                      h = [5, 5, 4, 0, 0]  e = [1, 0, 4]
+    empujar 1 por a->b, saturante          h = [5, 5, 4, 0, 0]  e = [0, 1, 4]
+    reetiquetar b a 6                      h = [5, 5, 6, 0, 0]  e = [0, 1, 4]
+    empujar 1 por b->s (inv), no saturante h = [5, 5, 6, 0, 0]  e = [0, 0, 4]
+    reetiquetar c a 1                      h = [5, 5, 6, 1, 0]  e = [0, 0, 4]
+    empujar 2 por c->t, saturante          h = [5, 5, 6, 1, 0]  e = [0, 0, 2]
+    reetiquetar c a 6                      h = [5, 5, 6, 6, 0]  e = [0, 0, 2]
+    empujar 2 por c->a (inv), no saturante h = [5, 5, 6, 6, 0]  e = [2, 0, 0]
+    reetiquetar a a 6                      h = [5, 6, 6, 6, 0]  e = [2, 0, 0]
+    empujar 2 por a->s (inv), no saturante h = [5, 6, 6, 6, 0]  e = [0, 0, 0]
+
+relabel global: flujo final 3, operaciones después del paso 12: {'reetiquetar': 1, 'saturante': 1, 'no saturante': 3} (empujes 4, reetiquetados 1)
+    empujar 1 por a->s (inv), no saturante h = [5, 6, 6, 1, 0]  e = [0, 0, 4]
+    empujar 2 por c->t, saturante          h = [5, 6, 6, 1, 0]  e = [0, 0, 2]
+    reetiquetar c a 7                      h = [5, 6, 6, 7, 0]  e = [0, 0, 2]
+    empujar 2 por c->a (inv), no saturante h = [5, 6, 6, 7, 0]  e = [2, 0, 0]
+    empujar 2 por a->s (inv), no saturante h = [5, 6, 6, 7, 0]  e = [0, 0, 0]
+
+gap: flujo final 3, operaciones después del paso 12: {'reetiquetar': 2, 'saturante': 1, 'no saturante': 3} (empujes 4, reetiquetados 2)
+    empujar 1 por a->s (inv), no saturante h = [5, 6, 6, 0, 0]  e = [0, 0, 4]
+    reetiquetar c a 1                      h = [5, 6, 6, 1, 0]  e = [0, 0, 4]
+    empujar 2 por c->t, saturante          h = [5, 6, 6, 1, 0]  e = [0, 0, 2]
+    reetiquetar c a 7                      h = [5, 6, 6, 7, 0]  e = [0, 0, 2]
+    empujar 2 por c->a (inv), no saturante h = [5, 6, 6, 7, 0]  e = [2, 0, 0]
+    empujar 2 por a->s (inv), no saturante h = [5, 6, 6, 7, 0]  e = [0, 0, 0]
+ahorro con relabel global: 1 empujes y 4 reetiquetados
+ahorro con gap: 1 empujes y 3 reetiquetados
+
+en el paso 11 (reetiquetar) b sube de 2 a 4 y deja vacía la altura 2: huecos en ese momento [1, 2]

@@ -1,0 +1,11 @@
+ejemplo: aristas [(0, 1), (1, 2), (2, 3), (3, 4), (1, 3), (4, 5)]; tau = 3; llamadas de la búsqueda binaria 3, del recorrido 5; C = [1, 2, 4], cubre: True
+    v = 0, k = 3: oráculo(G - 0, 2) = False
+    v = 1, k = 3: oráculo(G - 1, 2) = True
+    v = 2, k = 2: oráculo(G - 2, 1) = True
+    v = 3, k = 1: oráculo(G - 3, 0) = False
+    v = 4, k = 1: oráculo(G - 4, 0) = True
+todos los grafos con n <= 5: 1100 grafos, 0 salidas que no son coberturas mínimas, 0 que pasan de n + ceil(log2(n+1)) llamadas
+al azar, n de 6 a 14: 360 grafos, 0 salidas malas, 0 con exceso de llamadas
+    n = 5: llamadas máx 8, promedio 6.16, cota 8
+    n = 10: llamadas máx 14, promedio 12.12, cota 14
+    n = 14: llamadas máx 18, promedio 16.98, cota 18

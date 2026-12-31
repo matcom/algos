@@ -1,0 +1,14 @@
+Ejemplo: P = 20, corte mínimo = 13, ganancia = 7, conjunto = ['A', 'B', 'C', 'D']
+  enumeración: ganancia 7, conjunto ['A', 'B', 'C', 'D']
+  24 conjuntos cerrados de 64; algunos (conjunto: ganancia, capacidad del corte):
+    {A, B, C, D}: 7, 13
+    {A, B, C, D, E, F}: 5, 15
+    {A, B, C, D, F}: 2, 18
+    {B, D}: 1, 19
+    {}: 0, 20
+    {A, C, D}: 0, 20
+200 instancias, 11882 cortes revisados: finito <=> cerrado, y capacidad = P - ganancia
+480 instancias al azar (40 por cada n = 1..12, con ciclos de prerrequisitos posibles): dinic = enumeración en todas, y el lado de s es cerrado con esa ganancia
+  n =  4: enumeración    0.013 ms, corte  0.017 ms
+  n =  8: enumeración    0.112 ms, corte  0.048 ms
+  n = 12: enumeración    1.774 ms, corte  0.091 ms

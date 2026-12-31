@@ -1,0 +1,7 @@
+3-COL -> 4-COL: 400 grafos (257 sí, 143 no); respuesta distinta en 0
+4-COL -> 5-COL: 400 grafos (335 sí, 65 no); respuesta distinta en 0
+5-COL -> 6-COL: 400 grafos (368 sí, 32 no); respuesta distinta en 0
+χ(G + u) = χ(G) + 1 falla en 0 de 300 grafos al azar
+3-COL -> k-COL con k - 3 universales (k = 4..7): respuesta distinta en 0 de 600
+C5: χ = 3; C5 + u (rueda de 6 vértices): χ = 4
+ejemplo de la figura: 6 vértices, 8 aristas; G + u: 7 vértices, 14 aristas; 3-coloreo de G [0, 1, 2, 0, 1, 2]; G + u es 4-coloreable: True, 3-coloreable: False

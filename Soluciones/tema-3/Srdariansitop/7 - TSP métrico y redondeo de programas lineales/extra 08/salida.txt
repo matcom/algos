@@ -1,0 +1,9 @@
+1500 sistemas al azar: el redondeo cubre, LP <= OPT y costo <= f LP en todos
+  f = 1: peor costo / OPT = 1 (1.000)
+  f = 2: peor costo / OPT = 35/18 (1.944)
+  f = 3: peor costo / OPT = 64/27 (2.370)
+  f = 4: peor costo / OPT = 52/25 (2.080)
+f = 2 desde vertex cover con pesos (193 grafos): la relajación de set cover vale lo mismo que la de vertex cover del capítulo, y el redondeo en 1/2 cubre con costo <= 2 OPT, en 193
+Cámaras (edificio de la semilla 50): 17 pasillos, 17 cámaras, cada pasillo visto por a lo sumo f = 3
+  LP = 143/2 (71.50); valores de x: ['0', '1', '1/2']
+  redondeo (x >= 1/3): 13 cámaras, costo 106; óptimo 9 cámaras, costo 73; razón 1.452; cota 3 LP = 214.50

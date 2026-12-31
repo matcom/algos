@@ -1,0 +1,22 @@
+S(m) = sum_r max(r, m-1-r) = floor(m(3m-2)/4) para m = 1..5000: sí
+  S(2) = 2  S(3) = 5  S(4) = 10  S(5) = 16  S(10) = 70
+tabla exacta = esperanza por la definición, m <= 8: sí
+  f(1, k) = 0
+  f(2, k) = 1, 1
+  f(3, k) = 7/3, 8/3, 7/3
+  f(4, k) = 23/6, 9/2, 9/2, 23/6
+  f(5, k) = 163/30, 32/5, 101/15, 32/5, 163/30
+T(m) <= m-1 + (1/m) sum_r max(T(r), T(m-1-r)) y T(m) <= 4m-3, m <= 40: sí
+  T(1..8) = 0, 1, 8/3, 9/2, 101/15, 269/30, 402/35, 5861/420
+T(m) <= 4m - 3 para m = 1..1000: sí
+U(m) <= 4m - 3 para m = 1..1000: sí
+  m =   10: T(m)/m = 1.9271 (en k = 4), f(m, 0)/m = 1.4142, U(m)/m = 2.1803
+  m =  100: T(m)/m = 3.0694 (en k = 49), f(m, 0)/m = 1.8963, U(m)/m = 3.6062
+  m = 1000: T(m)/m = 3.3363 (en k = 499), f(m, 0)/m = 1.9850, U(m)/m = 3.9383
+  2 + 2 ln 2 = 3.3863
+simulación, n = 1000, 2000 corridas por k (comparaciones / n):
+  k =   0: medido 2.0080 ± 0.0165, exacto 1.9850
+  k = 250: medido 3.0864 ± 0.0209, exacto 3.0772
+  k = 499: medido 3.3092 ± 0.0220, exacto 3.3363
+  k = 750: medido 3.0806 ± 0.0209, exacto 3.0750
+  k = 999: medido 1.9847 ± 0.0154, exacto 1.9850

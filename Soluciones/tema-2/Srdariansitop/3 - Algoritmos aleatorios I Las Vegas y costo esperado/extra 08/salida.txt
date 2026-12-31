@@ -1,0 +1,17 @@
+E[X] exacta para n pequeños (por fases y por inclusión-exclusión):
+  n =  1: n H_n = 1 = 1.0000
+  n =  2: n H_n = 3 = 3.0000
+  n =  3: n H_n = 11/2 = 5.5000
+  n =  4: n H_n = 25/3 = 8.3333
+  n =  5: n H_n = 137/12 = 11.4167
+  n = 10: n H_n = 7381/252 = 29.2897
+  las dos fórmulas coinciden para n = 1..60: sí
+
+n = 50: H_n = 4.499205, E[X] = n H_n = 224.9603, n ln n = 195.60, n ln n + 0,5772 n + 1/2 = 224.9619
+  Var[X] = 3837.87, desviación estándar 61.95 (cota n·pi/sqrt(6) = 64.13)
+  esperanza de las fases: X_0 = 1, X_25 = 2, X_49 = 50; las últimas 10 suman 146.45
+
+simulación, 100000 corridas con n = 50: media 224.847 ± 0.196 (error estándar), desviación 61.87, mínimo 90, máximo 743
+  diferencia con n H_n: -0.113 = -0.58 errores estándar
+  fracción de corridas con más de 2 n H_n peticiones: 0.0057
+  media medida de X_0, X_25, X_49: 1.000, 1.994, 50.033 (exactas 1, 2, 50)

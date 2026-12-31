@@ -1,0 +1,13 @@
+alfa = 1.380278
+m = 2n, n = 3, m =  6: grafo de N = 3m = 18 vértices y 42 aristas de media; llamadas a rec: media 41, máx. 55; 2^n = 8; cota 2 alfa^(3m) = 661; satisfacibles 8/8
+m = 2n, n = 4, m =  8: grafo de N = 3m = 24 vértices y 56 aristas de media; llamadas a rec: media 88, máx. 141; 2^n = 16; cota 2 alfa^(3m) = 4.57e+03; satisfacibles 8/8
+m = 2n, n = 5, m = 10: grafo de N = 3m = 30 vértices y 68 aristas de media; llamadas a rec: media 185, máx. 275; 2^n = 32; cota 2 alfa^(3m) = 3.16e+04; satisfacibles 8/8
+m = 2n, n = 6, m = 12: grafo de N = 3m = 36 vértices y 86 aristas de media; llamadas a rec: media 608, máx. 875; 2^n = 64; cota 2 alfa^(3m) = 2.19e+05; satisfacibles 8/8
+m = 4n, n = 3, m = 12: grafo de N = 3m = 36 vértices y 137 aristas de media; llamadas a rec: media 310, máx. 431; 2^n = 8; cota 2 alfa^(3m) = 2.19e+05; satisfacibles 7/8
+m = 4n, n = 4, m = 16: grafo de N = 3m = 48 vértices y 183 aristas de media; llamadas a rec: media 1526, máx. 2477; 2^n = 16; cota 2 alfa^(3m) = 1.05e+07; satisfacibles 8/8
+m = 4n, n = 5, m = 20: grafo de N = 3m = 60 vértices y 236 aristas de media; llamadas a rec: media 9004, máx. 13095; 2^n = 32; cota 2 alfa^(3m) = 5e+08; satisfacibles 7/8
+m = 4n, n = 6, m = 24: grafo de N = 3m = 72 vértices y 274 aristas de media; llamadas a rec: media 30485, máx. 48387; 2^n = 64; cota 2 alfa^(3m) = 2.39e+10; satisfacibles 8/8
+respuestas distintas de la fuerza bruta: 0
+m = 2n: llamadas medias / 2^n entre 5.1 y 9.5; base de la cota en n: alfa^(3c) = 6.92
+m = 4n: llamadas medias / 2^n entre 38.8 y 476.3; base de la cota en n: alfa^(3c) = 47.82
+alfa^3 = 2.6297

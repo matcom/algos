@@ -1,0 +1,15 @@
+ejemplo X = PERRO  Y = PERA  borrar: vocal 2 / consonante 3; insertar 1; sustituir 0 igual, 1 vocal-vocal, 4 si no
+  E(X, Y) = 4   h = 2
+  F = [5, 2, 0, 1, 2]   (fila 2 de la tabla: [5, 2, 0, 1, 2] )
+  B = [6, 5, 4, 7, 8]
+  F + B = [11, 7, 4, 8, 10]   k = 2
+  Hirschberg: [('S', 'P', 'P'), ('S', 'E', 'E'), ('B', 'R'), ('S', 'R', 'R'), ('S', 'O', 'A')]  costo 4
+costos al azar entre -3 y 6 (delta, iota, sigma independientes, sigma no simétrica): Lema 3' en 3000 de 3000; Hirschberg devuelve una alineación óptima en 3000 de 3000
+huecos l^2: DP exacta = fuerza bruta sobre caminos en 300 de 300
+huecos l^2, todas las cadenas sobre {A,B} con |X| = 2..5, |Y| = 0..4: 1860 pares; min_k(F_k+B_k) < E en 204; nunca mayor
+  los más cortos: [(2, 'AA', '', 4, 2), (2, 'AB', '', 4, 2), (2, 'BA', '', 4, 2), (2, 'BB', '', 4, 2)]
+  contraejemplo con Y no vacío: X = AAA, Y = B: E = 5 (camino óptimo BDB), h = 1, F = [1, 2], B = [3, 4], min F+B = 4 en k = 0
+  Hirschberg tal cual devuelve el camino BBBI de costo real 10
+  entre los contraejemplos con |X| <= 4, |Y| <= 3 (52), Hirschberg tal cual devuelve una alineación no óptima en 16
+  X = AB, Y = vacío: E = 4  F_0 + B_0 = 2
+  mitades óptimas en k = 0: arriba 'B' (costo 1), abajo 'BIB' (costo 3); pegadas 'BBIB' cuestan 6

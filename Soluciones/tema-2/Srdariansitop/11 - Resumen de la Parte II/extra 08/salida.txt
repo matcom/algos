@@ -1,0 +1,39 @@
+== escaleras
+V=   22 E=    36 flujo=    10 | Dinic: fases   4 (2√V+1=  10.4, V=22), examinadas      493 = 2.920·E√V = 2.83e-02·V²E,      0.2 ms
+                               | PR FIFO: empujes      70 (sat 70, no sat 0), subidas     20, globales   1; (empujes+subidas) = 8.45e-03·V³ = 0.533·E√V; aristas examinadas 266,      0.2 ms
+V=   74 E=   136 flujo=    36 | Dinic: fases   8 (2√V+1=  18.2, V=74), examinadas     3485 = 2.979·E√V = 4.68e-03·V²E,      0.8 ms
+                               | PR FIFO: empujes     274 (sat 274, no sat 0), subidas     74, globales   2; (empujes+subidas) = 8.59e-04·V³ = 0.297·E√V; aristas examinadas 1318,      0.5 ms
+V=  274 E=   528 flujo=   136 | Dinic: fases  16 (2√V+1=  34.1, V=274), examinadas    25453 = 2.912·E√V = 6.42e-04·V²E,      5.4 ms
+                               | PR FIFO: empujes    1086 (sat 1086, no sat 0), subidas    274, globales   2; (empujes+subidas) = 6.61e-05·V³ = 0.156·E√V; aristas examinadas 5186,      2.1 ms
+V= 1058 E=  2080 flujo=   528 | Dinic: fases  32 (2√V+1=  66.1, V=1058), examinadas   192461 = 2.845·E√V = 8.27e-05·V²E,     41.4 ms
+                               | PR FIFO: empujes    4400 (sat 4400, no sat 0), subidas   1058, globales   2; (empujes+subidas) = 4.61e-06·V³ = 0.081·E√V; aristas examinadas 20931,      8.9 ms
+V= 4162 E=  8256 flujo=  2080 | Dinic: fases  64 (2√V+1= 130.0, V=4162), examinadas  1491853 = 2.801·E√V = 1.04e-05·V²E,    320.7 ms
+                               | PR FIFO: empujes   17720 (sat 17720, no sat 0), subidas   4162, globales   2; (empujes+subidas) = 3.04e-07·V³ = 0.041·E√V; aristas examinadas 84042,     38.1 ms
+== embudo
+V=   50 E=   217 flujo=   275 | Dinic: fases   3 (2√V+1=  15.1, V=50), examinadas     3015 = 1.965·E√V = 5.56e-03·V²E,      0.7 ms
+                               | PR FIFO: empujes     202 (sat 119, no sat 83), subidas     61, globales   2; (empujes+subidas) = 2.10e-03·V³ = 0.171·E√V; aristas examinadas 2455,      0.6 ms
+V=  100 E=   430 flujo=   395 | Dinic: fases   3 (2√V+1=  21.0, V=100), examinadas     5956 = 1.385·E√V = 1.39e-03·V²E,      1.3 ms
+                               | PR FIFO: empujes     439 (sat 225, no sat 214), subidas    142, globales   2; (empujes+subidas) = 5.81e-04·V³ = 0.135·E√V; aristas examinadas 5359,      1.4 ms
+V=  200 E=   855 flujo=   416 | Dinic: fases   4 (2√V+1=  29.3, V=200), examinadas    15239 = 1.260·E√V = 4.46e-04·V²E,      3.4 ms
+                               | PR FIFO: empujes     933 (sat 475, no sat 458), subidas    323, globales   2; (empujes+subidas) = 1.57e-04·V³ = 0.104·E√V; aristas examinadas 11281,      3.0 ms
+V=  400 E=  1705 flujo=   214 | Dinic: fases   2 (2√V+1=  41.0, V=400), examinadas    16873 = 0.495·E√V = 6.19e-05·V²E,      3.8 ms
+                               | PR FIFO: empujes    1985 (sat 973, no sat 1012), subidas    726, globales   2; (empujes+subidas) = 4.24e-05·V³ = 0.080·E√V; aristas examinadas 24097,      7.2 ms
+V=  800 E=  3405 flujo=   485 | Dinic: fases   5 (2√V+1=  57.6, V=800), examinadas    74498 = 0.774·E√V = 3.42e-05·V²E,     20.1 ms
+                               | PR FIFO: empujes    4995 (sat 2411, no sat 2584), subidas   2014, globales   3; (empujes+subidas) = 1.37e-05·V³ = 0.073·E√V; aristas examinadas 67601,     21.4 ms
+== capas al azar
+V=   14 E=    20 flujo=    33 | Dinic: fases   1 (2√V+1=   8.5, V=14), examinadas       86 = 1.149·E√V = 2.19e-02·V²E,      0.0 ms
+                               | PR FIFO: empujes      20 (sat 10, no sat 10), subidas      5, globales   1; (empujes+subidas) = 9.11e-03·V³ = 0.334·E√V; aristas examinadas 94,      0.0 ms
+V=   34 E=   102 flujo=   335 | Dinic: fases   1 (2√V+1=  12.7, V=34), examinadas      436 = 0.733·E√V = 3.70e-03·V²E,      0.1 ms
+                               | PR FIFO: empujes      78 (sat 35, no sat 43), subidas      7, globales   1; (empujes+subidas) = 2.16e-03·V³ = 0.143·E√V; aristas examinadas 430,      0.2 ms
+V=   74 E=   385 flujo=   531 | Dinic: fases   1 (2√V+1=  18.2, V=74), examinadas     2566 = 0.775·E√V = 1.22e-03·V²E,      0.7 ms
+                               | PR FIFO: empujes     210 (sat 97, no sat 113), subidas     34, globales   1; (empujes+subidas) = 6.02e-04·V³ = 0.074·E√V; aristas examinadas 1899,      0.5 ms
+V=  162 E=  1458 flujo=   938 | Dinic: fases   1 (2√V+1=  26.5, V=162), examinadas     9584 = 0.516·E√V = 2.50e-04·V²E,      2.5 ms
+                               | PR FIFO: empujes     620 (sat 289, no sat 331), subidas    162, globales   2; (empujes+subidas) = 1.84e-04·V³ = 0.042·E√V; aristas examinadas 13744,      2.8 ms
+V=  322 E=  4660 flujo=  1295 | Dinic: fases   1 (2√V+1=  36.9, V=322), examinadas    14244 = 0.170·E√V = 2.95e-05·V²E,      3.3 ms
+                               | PR FIFO: empujes     477 (sat 291, no sat 186), subidas     23, globales   1; (empujes+subidas) = 1.50e-05·V³ = 0.006·E√V; aristas examinadas 12572,      2.2 ms
+capas V=14: flujo 33, capacidad que sale de s 103, que entra a t 222
+capas V=34: flujo 335, capacidad que sale de s 335, que entra a t 458
+capas V=74: flujo 531, capacidad que sale de s 555, que entra a t 531
+capas V=162: flujo 938, capacidad que sale de s 1085, que entra a t 938
+capas V=322: flujo 1295, capacidad que sale de s 1295, que entra a t 1575
+embudo V=200, 10 corridas de PR: de 2.9 a 4.2 ms (variación 46 %); conteos distintos entre corridas: 1

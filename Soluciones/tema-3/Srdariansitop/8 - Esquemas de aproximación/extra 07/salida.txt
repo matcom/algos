@@ -1,0 +1,16 @@
+n = 10, eps = 1/2: celdas capítulo    620, rápida   40 (cota n (n/eps + 1) = 210)
+n = 20, eps = 1/2: celdas capítulo   7880, rápida  260 (cota n (n/eps + 1) = 820)
+n = 40, eps = 1/2: celdas capítulo  70920, rápida 1080 (cota n (n/eps + 1) = 3240)
+n = 80, eps = 1/2: celdas capítulo 465520, rápida 3200 (cota n (n/eps + 1) = 12880)
+contraejemplo k = 5: pesos [5, 1, 1, 1, 1, 1], valores [100, 49, 49, 49, 49, 49], W = 5 (todos caben: True)
+  mu = eps vmax = 50, redondeados [2, 0, 0, 0, 0, 0]; devuelve [1] con valor 100; óptimo 245; razón 20/49 = 0.408 < 1/2
+  fptas_mochila del capítulo en la misma entrada: 245
+  cadena: v(S) = 100 >= mu v'(S) = 100 >= mu v'(S*) = 0 > v(S*) - |S*| mu = -5 >= OPT - n mu = -55; eps OPT = 245/2 pero n mu = 300
+  menor k con razón < 1/2: k = 5 (devuelve 100, óptimo 245)
+  n =  3: rápida 100, óptimo 100, razón 1.0000, predicha 100/max(100, 49(n-1)) = 1.0000; capítulo 100 (razón 1.0000)
+  n =  5: rápida 100, óptimo 196, razón 0.5102, predicha 100/max(100, 49(n-1)) = 0.5102; capítulo 196 (razón 1.0000)
+  n =  9: rápida 100, óptimo 392, razón 0.2551, predicha 100/max(100, 49(n-1)) = 0.2551; capítulo 392 (razón 1.0000)
+  n = 17: rápida 100, óptimo 784, razón 0.1276, predicha 100/max(100, 49(n-1)) = 0.1276; capítulo 784 (razón 1.0000)
+  n = 33: rápida 100, óptimo 1568, razón 0.0638, predicha 100/max(100, 49(n-1)) = 0.0638; capítulo 1568 (razón 1.0000)
+  n = 65: rápida 100, óptimo 3136, razón 0.0319, predicha 100/max(100, 49(n-1)) = 0.0319; capítulo 3136 (razón 1.0000)
+batería: 1000 instancias con todo cabiendo, n de 2 a 10: razón < 1/2 en 5, peor razón 0.440

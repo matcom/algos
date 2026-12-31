@@ -1,0 +1,12 @@
+t = [3, 1, 2, 4, 3]  w = [2, 3, 2, 5, 3]  razones = ['2/3', '3', '1', '5/4', '1']
+orden de Smith [2, 4, 3, 5, 1]  costo 98   2:f=1,w·f=3; 4:f=5,w·f=25; 3:f=7,w·f=14; 5:f=10,w·f=30; 1:f=13,w·f=26
+orden de Smith [2, 4, 5, 3, 1]  costo 98   2:f=1,w·f=3; 4:f=5,w·f=25; 5:f=8,w·f=24; 3:f=10,w·f=20; 1:f=13,w·f=26
+óptimo por fuerza bruta: 98
+más corta primero [2, 3, 1, 5, 4]  costo 113
+   [2, 3, 1, 5, 4]  costo 113 
+   [2, 3, 5, 1, 4]  costo 110 (cambia 1 y 5)
+   [2, 3, 5, 4, 1]  costo 103 (cambia 1 y 4)
+   [2, 3, 4, 5, 1]  costo 100 (cambia 5 y 4)
+   [2, 4, 3, 5, 1]  costo 98 (cambia 3 y 4)
+instancias al azar: 3000; Smith = óptimo; todos los desempates dan el mismo costo; los óptimos son exactamente los órdenes de Smith; intercambios comprobados: 11510; instancias con más de un orden de Smith: 1064
+figura 4: t = [5, 3, 6, 3, 6, 6, 6]  w = [5, 1, 4, 2, 6, 1, 2]  Smith = 315  mínimo de los 5040 = 315

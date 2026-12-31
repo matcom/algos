@@ -1,0 +1,25 @@
+(a) n = 7..20000: t < n siempre: True; supervivencia mínima 49903628/99795105 = 0.5001 en n = 19980; nunca < 1/2: True
+    n, t, supervivencia: (7, 6, 0.714), (8, 7, 0.750), (10, 9, 0.800), (20, 16, 0.632), (50, 37, 0.544), (100, 72, 0.516), (1000, 709, 0.502)
+D(n): mayor D(n) - 2 log2 n con n = 7..10^6 (paso 7): -0.543 en n = 632800; D(100) = 12, D(1000) = 19, D(10^6) = 39
+    cadena de tamaños desde 100: 100 -> 72 -> 52 -> 38 -> 28 -> 21 -> 16 -> 13 -> 11 -> 9 -> 8 -> 7 -> 6
+(c) n = 10: D = 4, P exacta en el ciclo = 0.9266, cota 2/(D+2) = 0.3333, 1/log2 n = 0.3010, una corrida básica 2/(n(n-1)) = 2.22e-02
+(c) n = 100: D = 12, P exacta en el ciclo = 0.4152, cota 2/(D+2) = 0.1429, 1/log2 n = 0.1505, una corrida básica 2/(n(n-1)) = 2.02e-04
+(c) n = 1000: D = 19, P exacta en el ciclo = 0.2544, cota 2/(D+2) = 0.0952, 1/log2 n = 0.1003, una corrida básica 2/(n(n-1)) = 2.00e-06
+(c) n = 10000: D = 26, P exacta en el ciclo = 0.1770, cota 2/(D+2) = 0.0714, 1/log2 n = 0.0753, una corrida básica 2/(n(n-1)) = 2.00e-08
+(c) n = 100000: D = 32, P exacta en el ciclo = 0.1358, cota 2/(D+2) = 0.0588, 1/log2 n = 0.0602, una corrida básica 2/(n(n-1)) = 2.00e-10
+    P_ciclo(n) >= 2/(D(n)+2) para n = 3..2999: True
+    x_0 = 1, x_(k+1) = x_k - x_k^2/4: x_k >= 2/(k+2) para k = 0..12, con fracciones exactas: True
+(d) n = 100: N = ceil((D+2)/2 ln n) = 33 repeticiones para error <= 1/n; la básica (§11) pide ceil(C(n,2) ln n) = 22796
+(d) n = 1000: N = ceil((D+2)/2 ln n) = 73 repeticiones para error <= 1/n; la básica (§11) pide ceil(C(n,2) ln n) = 3450424
+(d) n = 10000: N = ceil((D+2)/2 ln n) = 129 repeticiones para error <= 1/n; la básica (§11) pide ceil(C(n,2) ln n) = 460470967
+ciclo C_12, 20000 corridas de Karger-Stein: el corte fijado llegó a alguna hoja 17260 veces = 0.863 (exacta 0.864; una corrida básica 0.0152)
+ciclo C_24, 4000 corridas de Karger-Stein: el corte fijado llegó a alguna hoja 2482 veces = 0.621 (exacta 0.624; una corrida básica 0.0036)
+ciclo C_48, 600 corridas de Karger-Stein: el corte fijado llegó a alguna hoja 327 veces = 0.545 (exacta 0.538; una corrida básica 0.0009)
+ciclo C_96, 150 corridas de Karger-Stein: el corte fijado llegó a alguna hoja 65 veces = 0.433 (exacta 0.433; una corrida básica 0.0002)
+dos K_10 unidas por una arista: Karger-Stein devuelve el valor mínimo 1 en 300/300; una corrida básica, en 2030/3000
+ciclo C_40 (todos sus cortes de 2 aristas son mínimos): Karger-Stein devuelve el valor mínimo 2 en 300/300; una corrida básica, en 3000/3000
+costo de una corrida en K_8: 5064 operaciones; / (n^2 log2 n) = 26.4
+costo de una corrida en K_16: 85982 operaciones; / (n^2 log2 n) = 84.0
+costo de una corrida en K_32: 353348 operaciones; / (n^2 log2 n) = 69.0
+costo de una corrida en K_64: 2834124 operaciones; / (n^2 log2 n) = 115.3
+costo de una corrida en K_128: 11483548 operaciones; / (n^2 log2 n) = 100.1

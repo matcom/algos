@@ -1,0 +1,16 @@
+n = 1: árboles con pesos 1..4 donde toda elección falla: 0; donde falla alguna pero no todas: 0
+n = 2: árboles con pesos 1..4 donde toda elección falla: 0; donde falla alguna pero no todas: 12
+n = 3: árboles con pesos 1..4 donde toda elección falla: 8; donde falla alguna pero no todas: 0
+n = 4: árboles con pesos 1..4 donde toda elección falla: 2; donde falla alguna pero no todas: 960
+n = 5: árboles con pesos 1..4 donde toda elección falla: 1906; donde falla alguna pero no todas: 10374
+menor n donde toda elección falla: 3  primer ejemplo: ([-1, 0, 0], [3, 1, 1], [2], 3)
+camino 1, 3, 1: mejor resultado de la regla 2  óptimo 3
+camino de 3: falla siempre <=> w(b) > w(a) + w(c), comprobado en 512 pesos
+  azar n = 1: toda elección falla 0.0 %, alguna falla 0.0 %
+  azar n = 2: toda elección falla 0.0 %, alguna falla 89.0 %
+  azar n = 3: toda elección falla 10.2 %, alguna falla 10.2 %
+  azar n = 4: toda elección falla 0.5 %, alguna falla 65.2 %
+  azar n = 5: toda elección falla 13.5 %, alguna falla 59.5 %
+  azar n = 6: toda elección falla 4.2 %, alguna falla 69.2 %
+  azar n = 7: toda elección falla 12.0 %, alguna falla 75.2 %
+  azar n = 8: toda elección falla 8.0 %, alguna falla 74.8 %

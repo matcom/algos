@@ -1,0 +1,30 @@
+árbol: ad, dc, cb, df, fe ; peso 15.8313
+grados: a:1, b:1, c:2, d:3, e:1, f:2 ; impares: abde
+  emparejamiento ab + de: √29 + √18 = 9.6278
+  emparejamiento ad + be: √20 + √61 = 12.2824
+  emparejamiento ae + bd: √50 + √13 = 10.6766
+mínimo: de, ab 9.6278
+Hierholzer desde a (vecino alfabético):
+  avanza ab
+  avanza bc
+  avanza cd
+  avanza da
+  a sin aristas: al circuito
+  avanza de
+  avanza ef
+  avanza fd
+  d sin aristas: al circuito
+  f sin aristas: al circuito
+  e sin aristas: al circuito
+  d sin aristas: al circuito
+  c sin aristas: al circuito
+  b sin aristas: al circuito
+  a sin aristas: al circuito
+circuito euleriano abcdefda (costo 25.4591 = w(T) + w(M)); atajos -> abcdef, costo 24.9261
+doble árbol (ejercicio 1): adcbfe 25.9904 ; óptimo 23.8154 ; razón Christofides 1.0466 ; cota 3/2 OPT = 35.7231
+4 circuitos eulerianos desde a; recorridos distintos después de atajos: 4
+  abcdfe costo 23.8154 (de 1 circuitos, p. ej. abcdfeda)
+  adefcb costo 23.9929 (de 1 circuitos, p. ej. adefdcba)
+  adfecb costo 24.9247 (de 1 circuitos, p. ej. adfedcba)
+  abcdef costo 24.9261 (de 1 circuitos, p. ej. abcdefda)
+código del capítulo (christofides_pasos): abcdef, costo 24.9261

@@ -1,0 +1,19 @@
+n =  0: recorrer subconjuntos       0 sumas (3^n − 2^n = 0), un elemento a la vez      0 (n 2^(n-1) = 0)
+n =  1: recorrer subconjuntos       1 sumas (3^n − 2^n = 1), un elemento a la vez      1 (n 2^(n-1) = 1)
+n =  2: recorrer subconjuntos       5 sumas (3^n − 2^n = 5), un elemento a la vez      4 (n 2^(n-1) = 4)
+n =  3: recorrer subconjuntos      19 sumas (3^n − 2^n = 19), un elemento a la vez     12 (n 2^(n-1) = 12)
+n =  4: recorrer subconjuntos      65 sumas (3^n − 2^n = 65), un elemento a la vez     32 (n 2^(n-1) = 32)
+n =  5: recorrer subconjuntos     211 sumas (3^n − 2^n = 211), un elemento a la vez     80 (n 2^(n-1) = 80)
+n =  6: recorrer subconjuntos     665 sumas (3^n − 2^n = 665), un elemento a la vez    192 (n 2^(n-1) = 192)
+n =  7: recorrer subconjuntos    2059 sumas (3^n − 2^n = 2059), un elemento a la vez    448 (n 2^(n-1) = 448)
+n =  8: recorrer subconjuntos    6305 sumas (3^n − 2^n = 6305), un elemento a la vez   1024 (n 2^(n-1) = 1024)
+n =  9: recorrer subconjuntos   19171 sumas (3^n − 2^n = 19171), un elemento a la vez   2304 (n 2^(n-1) = 2304)
+n = 10: recorrer subconjuntos   58025 sumas (3^n − 2^n = 58025), un elemento a la vez   5120 (n 2^(n-1) = 5120)
+n = 11: recorrer subconjuntos  175099 sumas (3^n − 2^n = 175099), un elemento a la vez  11264 (n 2^(n-1) = 11264)
+n = 12: recorrer subconjuntos  527345 sumas (3^n − 2^n = 527345), un elemento a la vez  24576 (n 2^(n-1) = 24576)
+F igual en las dos versiones para n = 0..12; invariante comprobado tras cada elemento para n <= 6
+n = 8: recorrer 0.0005 s, un elemento a la vez 0.0002 s, razón 3.2
+n = 10: recorrer 0.0052 s, un elemento a la vez 0.0009 s, razón 6.0
+n = 12: recorrer 0.0542 s, un elemento a la vez 0.0045 s, razón 12.1
+n = 14: recorrer 0.5169 s, un elemento a la vez 0.0219 s, razón 23.6
+n = 16: recorrer 4.9252 s, un elemento a la vez 0.1039 s, razón 47.4

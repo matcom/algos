@@ -1,0 +1,3 @@
+ejemplo: el triángulo da 6 cláusulas [(1, 2), (-1, -2), (2, 3), (-2, -3), (1, 3), (-1, -3)]; satisfacible: False
+todos los grafos con n <= 6: 33868 grafos (5605 2-coloreables); la reducción a SAT falla en 0, la reducción a CLIQUE falla en 0
+pasos / (n + m): máximo 2.150 en 21 grafos con n hasta 10000

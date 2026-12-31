@@ -1,0 +1,21 @@
+máquina del ejemplo, ventanas de 2×3: legales con 5, 6 y 7 celdas: [182, 182, 182]; desde '# 0 q0 1 0 #' pasan ['# 0 1 q0 0 #', '# 0 1 qa 0 #']; son las sucesoras: True
+máquina del ejemplo, ventanas de 2×2: legales con 5, 6 y 7 celdas: [47, 47, 47]; desde '# 0 q0 1 0 #' pasan ['# 0 1 q0 0 #', '# 0 1 qa 0 #']; son las sucesoras: True
+máquina del ejemplo, 2×3: 2430 filas de arriba de 5 celdas; con alguna fila falsa: 0
+máquina del ejemplo, 2×2: 2430 filas de arriba de 5 celdas; con alguna fila falsa: 0
+máquina nueva: δ(q0, 0) = {(q0, 0, +1)}, δ(q0, 1) = {(q1, 1, −1)}, q1 sin movidas
+máquina nueva, 2×3: legales con 5, 6 y 7 celdas: [195, 195, 195]
+máquina nueva, 2×2: legales con 5, 6 y 7 celdas: [53, 53, 53]
+máquina nueva, 2×3: 2430 filas de arriba de 5 celdas; con alguna fila falsa: 0; filas falsas en total: 0
+máquina nueva, 2×2: 2430 filas de arriba de 5 celdas; con alguna fila falsa: 486; filas falsas en total: 486
+desde '# 0 0 q0 1 0 #': sucesoras ['# 0 q1 0 1 0 #']
+    pasan las 2×2: ['# 0 q1 0 1 0 #', '# 0 0 0 1 0 #']
+    pasan las 2×3: ['# 0 q1 0 1 0 #']
+    ventana 0-1: '# 0 / # 0' legal: True
+    ventana 1-2: '0 0 / 0 0' legal: True
+    ventana 2-3: '0 q0 / 0 0' legal: True
+    ventana 3-4: 'q0 1 / 0 1' legal: True
+    ventana 4-5: '1 0 / 1 0' legal: True
+    ventana 5-6: '0 # / 0 #' legal: True
+    la ventana 2-3 sale del paso real '# 0 q0 0 0 0 0 #' -> '# 0 0 q0 0 0 0 #'
+    la ventana 3-4 sale del paso real '# 0 0 0 0 q0 1 #' -> '# 0 0 0 q1 0 1 #'
+    con 2×3, la ventana 2-4 '0 q0 1 / 0 0 1' es ilegal

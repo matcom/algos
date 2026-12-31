@@ -1,0 +1,6 @@
+SC -> HS: 300 instancias (143 con algún elemento en ningún conjunto), 1538 pares (instancia, k): 698 sí, 840 no; respuesta distinta en 0; mínimos distintos en 0
+HS -> SC: 300 instancias (141 con algún A_i vacío), 1465 pares (instancia, k): 660 sí, 805 no; respuesta distinta en 0; mínimos distintos en 0
+SC -> HS -> SC devuelve la misma instancia en 200 de 200
+VC como HS (conjuntos de tamaño 2): 200 grafos, 1039 pares (G, k): 681 sí, 358 no; respuesta distinta en 0
+ejemplo: U = e1..e5, S1 = {e1,e2,e3}, S2 = {e2,e4}, S3 = {e3,e4,e5}, S4 = {e1,e5}; mínimo set cover: 2 (S1, S3)
+    hitting set: A_e1 = [1, 4], A_e2 = [1, 2], A_e3 = [1, 3], A_e4 = [2, 3], A_e5 = [3, 4]; mínimo: 2

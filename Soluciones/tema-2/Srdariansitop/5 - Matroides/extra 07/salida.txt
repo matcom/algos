@@ -1,0 +1,13 @@
+ejemplo: k = 4  cupos {0: 2, 1: 1, 2: 2}
+  a1 (w = 9): entra
+  a2 (w = 8): entra
+  a3 (w = 7): rechazo: clase llena (c = 2)
+  b1 (w = 6): entra
+  b2 (w = 5): rechazo: clase llena (c = 1)
+  c1 (w = 4): entra
+  c2 (w = 3): rechazo: ya hay k = 4
+goloso: ['a1', 'a2', 'b1', 'c1'] peso 27   óptimo: 27
+uniforme ∩ partición al azar: matroide en 600 de 600 ; goloso = óptimo en 3000 pesos
+dos particiones anidadas al azar: matroide en 600 de 600
+particiones cruzadas (aristas de un bipartito, cupo 1): no matroide en 178 de 600
+ciclo de 4 aristas: ¿matroide? False  A + e para e en B: [False, False]

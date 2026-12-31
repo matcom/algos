@@ -1,0 +1,4 @@
+3-COL -> EXÁMENES en 300 grafos al azar (237 3-coloreables): el grafo de conflictos es G en 300; respuestas iguales en 300
+tamaño: un grafo con n vértices y m aristas da n asignaturas y m estudiantes, 2m matrículas
+ejemplo: 6 asignaturas, 7 estudiantes, 9 conflictos; 3 franjas: Álgebra -> 2, Análisis -> 3, Física -> 1, Lógica -> 2, Progr. -> 3, Datos -> 1
+con un estudiante más en Álgebra, Análisis, Física y Lógica: 10 conflictos; 3 franjas alcanzan: False

@@ -1,0 +1,14 @@
+  v = 8 (w = 8): dentro = 8, fuera = 0
+  v = 7 (w = 1): dentro = 1, fuera = 8
+  v = 6 (w = 7): dentro = 7, fuera = 0
+  v = 5 (w = 7): dentro = 8, fuera = 1
+  v = 4 (w = 1): dentro = 1, fuera = 7
+  v = 3 (w = 8): dentro = 9, fuera = 8
+  v = 2 (w = 2): dentro = 2, fuera = 0
+  v = 1 (w = 4): dentro = 13, fuera = 10
+  v = 0 (w = 7): dentro = 17, fuera = 15
+cobertura mínima: 15  conjunto [1, 2, 4, 5, 7]  fuerza bruta: 15
+w(V) = 45  independiente máximo = 30  w(V) − independiente = 15
+¿dentro = w(V_sub) − no y fuera = w(V_sub) − tom en cada vértice?
+   True
+árboles al azar (4 formas, 150 cada una): cobertura DP = fuerza bruta = w(V) − independiente en 600

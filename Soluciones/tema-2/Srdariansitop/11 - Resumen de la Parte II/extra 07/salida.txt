@@ -1,0 +1,15 @@
+(a) independientes del camino a-b-c: [[], ['a'], ['b'], ['c'], ['a', 'c']]
+    (I3) falla con A = ['b'], B = ['a', 'c']; pesos del Teorema 2: {'a': 2, 'b': 3, 'c': 2}
+    goloso: ['b'], peso 3
+    recurrencia (raíz a): tom = {'a': 4, 'b': 3, 'c': 2}, no = {'a': 3, 'b': 2, 'c': 0}; max(tom(a), no(a)) = 4
+(b) estrella K_{1,k}, centro 2 y hojas 1: k=2: 2/2; k=3: 2/3; k=4: 2/4; k=5: 2/5; k=6: 2/6; k=7: 2/7; k=8: 2/8; k=9: 2/9; k=10: 2/10; k=11: 2/11; k=12: 2/12
+    cota óptimo <= Δ · goloso en 3000 árboles al azar (hasta 11 vértices, pesos 1..9): 0 violaciones; menor Δ·goloso/óptimo = 1.000; la DP coincide con fuerza bruta en todos
+(c) azar      unos    : goloso falla en  40 de 100, variante plantada en   7 de 100
+(c) azar      al azar : goloso falla en  27 de 100, variante plantada en  38 de 100
+(c) camino    unos    : goloso falla en   0 de 100, variante plantada en   0 de 100
+(c) camino    al azar : goloso falla en  17 de 100, variante plantada en  27 de 100
+(c) estrella  unos    : goloso falla en  87 de 100, variante plantada en   0 de 100
+(c) estrella  al azar : goloso falla en  17 de 100, variante plantada en   0 de 100
+(c) altura 2  unos    : goloso falla en  40 de 100, variante plantada en   3 de 100
+(c) altura 2  al azar : goloso falla en  14 de 100, variante plantada en  19 de 100
+    estrella K_1,5 con pesos 1 desempatando por mayor índice: toma 5 (óptimo 5); por menor índice toma 1

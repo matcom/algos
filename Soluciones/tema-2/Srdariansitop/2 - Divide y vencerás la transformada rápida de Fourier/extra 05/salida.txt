@@ -1,0 +1,25 @@
+x, y de 1,000,000 dígitos; producto de Python con 2,000,000 dígitos (3.4 s con conversiones)
+2^53 = 9.007e+15
+   k = 1: coeficientes exactos > 2^53: 0; de ellos, no representables como float (ningún x redondea a ellos): 0
+k = 1: 1,000,000 coeficientes, N = 2^21, error máximo antes de redondear = 1.490e-08, coeficientes mal redondeados = 0, producto CORRECTO; mayor coeficiente = 2.028e+07, C(1) = 2.026e+13; FFT 0.30 s; (trozos exactos: distancia máx. a un entero 1.5e-08)
+   k = 2: coeficientes exactos > 2^53: 0; de ellos, no representables como float (ningún x redondea a ellos): 0
+k = 2:  500,000 coeficientes, N = 2^20, error máximo antes de redondear = 4.768e-07, coeficientes mal redondeados = 0, producto CORRECTO; mayor coeficiente = 1.227e+09, C(1) = 6.124e+14; FFT 0.13 s; (trozos exactos: distancia máx. a un entero 4.8e-07)
+   k = 3: coeficientes exactos > 2^53: 0; de ellos, no representables como float (ningún x redondea a ellos): 0
+k = 3:  333,334 coeficientes, N = 2^20, error máximo antes de redondear = 4.578e-05, coeficientes mal redondeados = 0, producto CORRECTO; mayor coeficiente = 8.325e+10, C(1) = 2.770e+16; FFT 0.12 s; (trozos exactos: distancia máx. a un entero 4.6e-05)
+   k = 4: coeficientes exactos > 2^53: 0; de ellos, no representables como float (ningún x redondea a ellos): 0
+k = 4:  250,000 coeficientes, N = 2^19, error máximo antes de redondear = 3.906e-03, coeficientes mal redondeados = 0, producto CORRECTO; mayor coeficiente = 6.247e+12, C(1) = 1.559e+18; FFT 0.07 s; (trozos exactos: distancia máx. a un entero 3.1e-05)
+   k = 5: coeficientes exactos > 2^53: 0; de ellos, no representables como float (ningún x redondea a ellos): 0
+k = 5:  200,000 coeficientes, N = 2^19, error máximo antes de redondear = 2.500e-01, coeficientes mal redondeados = 0, producto CORRECTO; mayor coeficiente = 5.010e+14, C(1) = 1.000e+20; FFT 0.05 s; (trozos exactos: distancia máx. a un entero 1.5e-05)
+   k = 6: coeficientes exactos > 2^53: 261,141; de ellos, no representables como float (ningún x redondea a ellos): 183,574
+k = 6:  166,667 coeficientes, N = 2^19, error máximo antes de redondear = 3.000e+01, coeficientes mal redondeados = 316,423, producto EQUIVOCADO; mayor coeficiente = 4.173e+16, C(1) = 6.940e+21; FFT 0.05 s; (trozos exactos: distancia máx. a un entero 2.3e-05)
+   k = 7: coeficientes exactos > 2^53: 284,994; de ellos, no representables como float (ningún x redondea a ellos): 281,912
+k = 7:  142,858 coeficientes, N = 2^19, error máximo antes de redondear = 2.550e+03, coeficientes mal redondeados = 285,414, producto EQUIVOCADO; mayor coeficiente = 3.586e+18, C(1) = 5.114e+23; FFT 0.05 s; (trozos exactos: distancia máx. a un entero 2.3e-05)
+k = 1: error máximo / mayor coeficiente = 7.35e-16; mayor coeficiente / 2^53 = 0.000
+k = 2: error máximo / mayor coeficiente = 3.89e-16; mayor coeficiente / 2^53 = 0.000
+k = 3: error máximo / mayor coeficiente = 5.50e-16; mayor coeficiente / 2^53 = 0.000
+k = 4: error máximo / mayor coeficiente = 6.25e-16; mayor coeficiente / 2^53 = 0.001
+k = 5: error máximo / mayor coeficiente = 4.99e-16; mayor coeficiente / 2^53 = 0.056
+k = 6: error máximo / mayor coeficiente = 7.19e-16; mayor coeficiente / 2^53 = 4.633
+k = 7: error máximo / mayor coeficiente = 7.11e-16; mayor coeficiente / 2^53 = 398.124
+épsilon de la máquina 2^-52 = 2.22e-16
+primer k con el producto equivocado: 6

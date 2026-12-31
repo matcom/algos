@@ -1,0 +1,13 @@
+ejemplo: s = 17, d = 3, la expansión tiene 4 términos: 1·x^(3, 0, 0) + 2·x^(2, 1, 0) + 1·x^(1, 2, 0) + -1·x^(1, 0, 2)
+   P contra su expansión: iguales en 20 de 20 corridas con |S| = 6, 20 rondas: True
+   P contra la expansión más (x1 - x2)(x2 - x3) x3: dice "iguales" en 0 de 1000 corridas
+   una sola ronda contra esa Q mala, |S| = 6: fracción exacta de r en S^3 que engaña = 11/36 (cota d/|S| = 1/2)
+400 pares al azar (m <= 4), |S| = 2d y 20 rondas: respuestas equivocadas 0
+267 polinomios no nulos al azar: la fracción exacta de ceros nunca pasa d/|S|; la mayor razón fracción/(d/|S|) es 1.000
+R = (x1 - 1)...(x1 - d) en dos variables, S = {1..N}: fracción de ceros = d/N exactamente (24 casos)
+(x1+y1)...(xm+ym): (m, s, términos, operaciones al evaluar) = (1, 5, 2, 2), (4, 17, 16, 8), (7, 29, 128, 14), (10, 41, 1024, 20), (13, 53, 8192, 26), (16, 65, 65536, 32)
+|S| = 2 d: cota por ronda 1/2; rondas para 10^-6: k = 20 ((1/2)^k = 9.54e-07, (1/2)^(k-1) = 1.91e-06)
+|S| = 10 d: cota por ronda 1/10; rondas para 10^-6: k = 6 ((1/10)^k = 1e-06, (1/10)^(k-1) = 1e-05)
+|S| = 100 d: cota por ronda 1/100; rondas para 10^-6: k = 3 ((1/100)^k = 1e-06, (1/100)^(k-1) = 0.0001)
+|S| = 1000 d: cota por ronda 1/1000; rondas para 10^-6: k = 2 ((1/1000)^k = 1e-06, (1/1000)^(k-1) = 0.001)
+|S| = 1000000 d: cota por ronda 1/1000000; rondas para 10^-6: k = 1 ((1/1000000)^k = 1e-06, (1/1000000)^(k-1) = 1)

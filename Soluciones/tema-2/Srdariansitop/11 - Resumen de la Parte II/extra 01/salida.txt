@@ -1,0 +1,9 @@
+producto verdadero sobre los enteros: [4, 13, 22, 15]; la afirmación: [6, 10, 23, 15]; diferencia afirmación - producto: [2, -3, 1, 0]
+(a) r = 4: 1 + 2·4 + 3·16 = 57 = 6 mod 17; 4 + 5·4 = 24 = 7; producto 42 = 8; 6 + 40 + 23·16 + 15·64 = 1374 = 14 mod 17 -> "no"
+(b) dice "sí" en r = [1, 2]: fracción 2/17; cota d/p = 3/17
+(c) los 83520 polinomios de grado <= 3 distintos del producto, por número de r en que pasan: {0: 28304, 1: 37808, 2: 6528, 3: 10880}
+    máximo 3 de 17; lo alcanzan 10880 de grado <= 3, 10200 de grado exactamente 3 (C(17,3)·16 = 10880; C(17,3)·15 = 10200)
+    Q = producto + (x-1)(x-2)(x-3) = [-2, 24, 16, 16]: pasa en r = [1, 2, 3], fracción 3/17
+    [21, 13, 22, 15] es falso sobre los enteros y pasa en los 17 valores: True
+(d) cota (3/17)^k < 10^-6: k = 8; (3/17)^8 = 6561/6975757441 = 9.405e-07; (3/17)^7 = 5.330e-06
+    simulación con Q, 200000 repeticiones por k: independientes ['1.77e-01', '3.12e-02', '5.51e-03', '1.04e-03', '1.80e-04', '3.50e-05', '0.00e+00', '0.00e+00']; el mismo r ['0.1754', '0.1767', '0.1752', '0.1774', '0.1762', '0.1759', '0.1769', '0.1760'] (3/17 = 0.1765)

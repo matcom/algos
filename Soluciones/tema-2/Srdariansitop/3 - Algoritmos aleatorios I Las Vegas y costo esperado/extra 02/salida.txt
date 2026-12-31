@@ -1,0 +1,31 @@
+Forma cerrada contra el lema de la §4 (n = 1..40, todos los k): iguales
+Enumeración de todas las corridas (n = 1..6):
+  n = 1: E[P_k] = 0
+  n = 2: E[P_k] = 1, 1
+  n = 3: E[P_k] = 5/3, 2, 5/3
+  n = 4: E[P_k] = 13/6, 8/3, 8/3, 13/6
+  n = 5: E[P_k] = 77/30, 19/6, 10/3, 19/6, 77/30
+  n = 6: E[P_k] = 29/10, 107/30, 23/6, 23/6, 107/30, 29/10
+
+Suma de E[P_k] contra el doble de 2(n+1)H_n - 4n (n = 1..60): iguales
+
+Máximo y mínimo sobre k:
+  n =   2: máximo  1.0000 en k = [1, 2], mínimo  1.0000 en k = [1, 2]
+  n =   3: máximo  2.0000 en k = [2], mínimo  1.6667 en k = [1, 3]
+  n =   4: máximo  2.6667 en k = [2, 3], mínimo  2.1667 en k = [1, 4]
+  n =   5: máximo  3.3333 en k = [3], mínimo  2.5667 en k = [1, 5]
+  n =  10: máximo  5.4667 en k = [5, 6], mínimo  3.8579 en k = [1, 10]
+  n =  11: máximo  5.8000 en k = [6], mínimo  4.0398 en k = [1, 11]
+  n =  20: máximo  7.8977 en k = [10, 11], mínimo  5.1955 en k = [1, 20]
+  n = 100: máximo 14.0360 en k = [50, 51], mínimo  8.3748 en k = [1, 100]
+
+n = 20:
+  E[P_1] = 2(H_1 + H_20 - 2) = 5.1955
+  E[P_2] = 2(H_2 + H_19 - 2) = 6.0955
+  E[P_5] = 2(H_5 + H_16 - 2) = 7.3281
+  E[P_10] = 2(H_10 + H_11 - 2) = 7.8977
+  E[P_11] = 2(H_11 + H_10 - 2) = 7.8977
+  E[P_20] = 2(H_20 + H_1 - 2) = 5.1955
+  suma = 142.2101, 2(2(n+1)H_n - 4n) = 142.2101
+  simulación (20000 corridas): P_1 5.2462, P_10 7.9204, P_20 5.1969; suma media 142.4147
+  error estándar de cada media: entre 0.028 y 0.031; la mayor diferencia con la forma cerrada es de 2.28 errores estándar

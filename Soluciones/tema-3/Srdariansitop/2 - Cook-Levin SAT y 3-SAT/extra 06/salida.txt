@@ -1,0 +1,8 @@
+ejemplo: φ con 3 variables y 4 cláusulas -> φ' con 12 variables, 4 + 12 cláusulas; modelos de φ: 4, de φ': 4
+600 fórmulas 3-SAT al azar (540 satisfacibles, 60 no): variables con más de 3 apariciones en φ': 0; cláusulas que no tienen 2 o 3 literales: 0; satisfacibilidad distinta (DPLL sobre φ'): 0; número de modelos distinto, en las 401 con φ' de hasta 16 variables: 0
+m = 5: L = 15 apariciones; φ' tiene 15 variables y 20 cláusulas
+m = 10: L = 30 apariciones; φ' tiene 30 variables y 40 cláusulas
+m = 20: L = 60 apariciones; φ' tiene 60 variables y 80 cláusulas
+m = 40: L = 120 apariciones; φ' tiene 120 variables y 160 cláusulas
+m = 80: L = 240 apariciones; φ' tiene 240 variables y 320 cláusulas
+m = 160: L = 480 apariciones; φ' tiene 480 variables y 640 cláusulas

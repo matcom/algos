@@ -1,0 +1,9 @@
+(a) t = [4, 1]  d = [10, 2]  r = [0, 1]
+    regla: orden [1, 2]  inicios [0, 4]  L = 3
+    óptimo: orden [2, 1]  inicios [2, 1]  L = 0
+plazo más cercano con esperas, t = [3, 1]  d = [4, 3]  r = [0, 3] : orden [2, 1]  L = 3   óptimo L = 1
+Lema 3: orden 1,2 L = 1   cambiadas 2,1 L = 3
+Lema 1: orden 1,2 L = 0   orden 2,1 L = 1
+instancias al azar: 3000; la regla queda por encima del óptimo en 997; el plazo más cercano con esperas en 793
+Lema 3 en órdenes al azar: 2576 intercambios de vecinas invertidas, 462 subieron L
+figura 3: fallos de la regla, del plazo con esperas y mayor diferencia: (997, 793, 5)

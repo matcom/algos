@@ -1,0 +1,20 @@
+exacto == ingenua; con h coeficientes iguales a M, c_l = (min(l, 2h-2-l) + 1)·M²
+N = 2^ 4: todo M -> error 0.000977, mal redondeados     0, mayor c 8e+12, C(1) 6.4e+13, error/mayor 1.2e-16 | azar -> error 0.000244, mal redondeados     0, mayor c 2.38e+12, C(1) 2.09e+13, error/mayor 1e-16
+N = 2^ 5: todo M -> error 0.00391, mal redondeados     0, mayor c 1.6e+13, C(1) 2.56e+14, error/mayor 2.4e-16 | azar -> error 0.000488, mal redondeados     0, mayor c 3.63e+12, C(1) 5.58e+13, error/mayor 1.3e-16
+N = 2^ 6: todo M -> error 0.00781, mal redondeados     0, mayor c 3.2e+13, C(1) 1.02e+15, error/mayor 2.4e-16 | azar -> error 0.00146, mal redondeados     0, mayor c 8.41e+12, C(1) 2.65e+14, error/mayor 1.7e-16
+N = 2^ 7: todo M -> error 0.0156, mal redondeados     0, mayor c 6.4e+13, C(1) 4.1e+15, error/mayor 2.4e-16 | azar -> error 0.00391, mal redondeados     0, mayor c 1.59e+13, C(1) 9.79e+14, error/mayor 2.4e-16
+N = 2^ 8: todo M -> error 0.0312, mal redondeados     0, mayor c 1.28e+14, C(1) 1.64e+16, error/mayor 2.4e-16 | azar -> error 0.00781, mal redondeados     0, mayor c 3.42e+13, C(1) 4.18e+15, error/mayor 2.3e-16
+N = 2^ 9: todo M -> error 0.0625, mal redondeados     0, mayor c 2.56e+14, C(1) 6.55e+16, error/mayor 2.4e-16 | azar -> error 0.0156, mal redondeados     0, mayor c 6.28e+13, C(1) 1.57e+16, error/mayor 2.5e-16
+N = 2^10: todo M -> error 0.188, mal redondeados     0, mayor c 5.12e+14, C(1) 2.62e+17, error/mayor 3.7e-16 | azar -> error 0.0469, mal redondeados     0, mayor c 1.34e+14, C(1) 6.66e+16, error/mayor 3.5e-16
+N = 2^11: todo M -> error 0.5, mal redondeados     4, mayor c 1.02e+15, C(1) 1.05e+18, error/mayor 4.9e-16 | azar -> error 0.0938, mal redondeados     0, mayor c 2.57e+14, C(1) 2.57e+17, error/mayor 3.7e-16
+N = 2^12: todo M -> error 1, mal redondeados  1002, mayor c 2.05e+15, C(1) 4.19e+18, error/mayor 4.9e-16 | azar -> error 0.25, mal redondeados     0, mayor c 5.02e+14, C(1) 1.02e+18, error/mayor 5e-16
+N = 2^13: todo M -> error 2.25, mal redondeados  6096, mayor c 4.1e+15, C(1) 1.68e+19, error/mayor 5.5e-16 | azar -> error 0.5, mal redondeados     9, mayor c 1.03e+15, C(1) 4.17e+18, error/mayor 4.9e-16
+N = 2^14: todo M -> error 4.5, mal redondeados 14086, mayor c 8.19e+15, C(1) 6.71e+19, error/mayor 5.5e-16 | azar -> error 1, mal redondeados  3381, mayor c 2.07e+15, C(1) 1.68e+19, error/mayor 4.8e-16
+primer N con error de redondeo: todo M -> 2^11; azar -> 2^13; azar solo con e par (como la figura de la §10, range(4, 15, 2)) -> 2^14
+con N = 2^11, los coeficientes mal redondeados:
+   l = 1076: exacto 970998058000971, float 970998058000971.5, round 970998058000972
+   l = 1128: exacto 918998162000919, float 918998162000919.5, round 918998162000920
+   l = 1256: exacto 790998418000791, float 790998418000791.5, round 790998418000792
+   l = 1288: exacto 758998482000759, float 758998482000759.5, round 758998482000760
+cota del mayor coeficiente con N = 2^10 (cualquier entrada, factores de 512): 512·M² = 5.12e+14
+N = 2^10, 200 mezclas al azar de M con dígitos al azar: ninguna redondea mal; error máximo 0.219

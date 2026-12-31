@@ -1,0 +1,8 @@
+sistemas de independencia sobre 4 elementos: 167
+  matroides, con tamaños iguales en todo X: 68
+  matroides, con algún X de tamaños distintos: 0
+  no matroides, con tamaños iguales en todo X: 0
+  no matroides, con algún X de tamaños distintos: 99
+  no matroides cuyas bases (X = E) miden todas lo mismo: 27
+grafo de la §4, X = [(0, 1), (0, 3), (0, 4), (1, 4), (2, 5), (3, 4)] : bosques maximales en X: 8  tamaños: {4}
+emparejamientos de P4: tamaños de las bases: [1, 2]

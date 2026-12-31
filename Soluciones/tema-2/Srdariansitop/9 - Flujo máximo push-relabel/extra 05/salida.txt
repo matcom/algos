@@ -1,0 +1,10 @@
+480 redes (al azar V = 3..9, en capas, embudos V = 10..80): mayor_etiqueta_vigilada cuenta lo mismo que mayor_etiqueta del capítulo; en cada fase todos los empujes salen de altura H y ningún vértice hace dos no saturantes; fases < 4V^2; no saturantes <= 4V^3
+  al azar  : 400 redes, máx fases/(4V^2) = 0.277, máx no saturantes/(4V^3) = 0.0195
+  en capas : 35 redes, máx fases/(4V^2) = 0.365, máx no saturantes/(4V^3) = 0.0123
+  embudo   : 45 redes, máx fases/(4V^2) = 0.389, máx no saturantes/(4V^3) = 0.0092
+genérico, 400 redes al azar: en 1 un vértice hizo 2 o más no saturantes con H constante (máximo 2); con mayor etiqueta, nunca
+embudo V = 40: 1932 fases (4V^2 = 6400), 1058 no saturantes (4V^3 = 256000); fases con algún no saturante: 1027
+peine k =  3: genérico, x hace 1 no saturantes con H = 2 (k - 2 = 1); mayor etiqueta: 0 no saturantes, 4 fases, cuentas {'reetiquetar': 2, 'saturante': 4, 'no saturante': 0}
+peine k =  5: genérico, x hace 3 no saturantes con H = 2 (k - 2 = 3); mayor etiqueta: 0 no saturantes, 4 fases, cuentas {'reetiquetar': 2, 'saturante': 6, 'no saturante': 0}
+peine k =  8: genérico, x hace 6 no saturantes con H = 2 (k - 2 = 6); mayor etiqueta: 0 no saturantes, 4 fases, cuentas {'reetiquetar': 2, 'saturante': 9, 'no saturante': 0}
+peine k = 20: genérico, x hace 18 no saturantes con H = 2 (k - 2 = 18); mayor etiqueta: 0 no saturantes, 4 fases, cuentas {'reetiquetar': 2, 'saturante': 21, 'no saturante': 0}

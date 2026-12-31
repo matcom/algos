@@ -1,0 +1,12 @@
+tamaños medidos contra la fórmula (n = 3..7, k = 1..6): coinciden en todos = True
+n = 3, k = 1: dirigido 21 vértices y 49 arcos; no dirigido 63 vértices y 91 aristas; TSP 63 ciudades y 1953 distancias (91 de valor 1)
+n = 3, k = 2: dirigido 31 vértices y 73 arcos; no dirigido 93 vértices y 135 aristas; TSP 93 ciudades y 4278 distancias (135 de valor 1)
+n = 5, k = 5: dirigido 97 vértices y 221 arcos; no dirigido 291 vértices y 415 aristas; TSP 291 ciudades y 42195 distancias (415 de valor 1)
+n = 10, k = 40: dirigido 1272 vértices y 2721 arcos; no dirigido 3816 vértices y 5265 aristas; TSP 3816 ciudades y 7279020 distancias (5265 de valor 1)
+eslabón 3-SAT -> dirigido: 60 fórmulas, 0 diferencias; dirigido -> no dirigido: 150 grafos, 0 diferencias; no dirigido -> TSP (Held-Karp): 150 grafos, 0 diferencias
+composición entera (tres fórmulas con n = 3, k = 1 y una insatisfacible con n = 2, k = 4), decidida con backtracking sobre el grafo de las aristas de costo 1: 0 diferencias en 4
+Held-Karp en esta máquina: N = 8: 0.00 s, N = 9: 0.00 s, N = 10: 0.00 s, N = 11: 0.01 s, N = 12: 0.02 s, N = 13: 0.04 s, N = 14: 0.10 s, N = 15: 0.23 s; la tabla tiene (N − 1)·2^(N − 2) entradas en todos
+N = 63: la tabla tiene 62·2^61 ≈ 1.43e+20 entradas; con 8 bytes cada una, 1.14e+21 bytes ≈ 1.1 zettabytes; aunque fuera 1 bit por entrada, 1.79e+19 bytes
+memoria de esta máquina: 15.7 GiB = 1.69e+10 bytes; la tabla es 6.8e+10 veces más
+mayor N cuya tabla de 8 bytes por entrada cabe en esta memoria: 28
+tiempo: unas N²·2^N ≈ 3.7e+22 operaciones; a 1e9 por segundo, 1.2e+06 años

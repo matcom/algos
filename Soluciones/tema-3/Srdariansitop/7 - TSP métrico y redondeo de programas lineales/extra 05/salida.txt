@@ -1,0 +1,4 @@
+5000 multigrafos al azar (aristas repetidas y lazos): suma de grados != 2|E| o impares en número impar: 0
+3000 árboles mínimos de puntos al azar (n de 3 a 40): |I| tomó los valores {2: 320, 4: 363, 6: 361, 8: 376, 10: 342, 12: 370, 14: 331, 16: 242, 18: 158, 20: 96, 22: 33, 24: 8}
+emparejamiento_minimo con |I| = 3: ValueError (min() iterable argument is empty)
+estrella con centro 0 y hojas 1, 2, 3 (I = {0, 1, 2, 3}); si 0 y 3 quedaran sin pareja (M = {12}), T + M tendría grados [3, 2, 2, 1]: 2 vértices impares, sin circuito euleriano

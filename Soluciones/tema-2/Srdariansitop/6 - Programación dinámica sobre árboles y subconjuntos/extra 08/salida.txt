@@ -1,0 +1,18 @@
+n =  2: estados      1  transiciones       0  transiciones/cota 0.0000  (n-2)/(4(n-1)) = 0.0000
+n =  3: estados      4  transiciones       2  transiciones/cota 0.1250  (n-2)/(4(n-1)) = 0.1250
+n =  4: estados     12  transiciones      12  transiciones/cota 0.1667  (n-2)/(4(n-1)) = 0.1667
+n =  5: estados     32  transiciones      48  transiciones/cota 0.1875  (n-2)/(4(n-1)) = 0.1875
+n =  6: estados     80  transiciones     160  transiciones/cota 0.2000  (n-2)/(4(n-1)) = 0.2000
+n =  7: estados    192  transiciones     480  transiciones/cota 0.2083  (n-2)/(4(n-1)) = 0.2083
+n =  8: estados    448  transiciones    1344  transiciones/cota 0.2143  (n-2)/(4(n-1)) = 0.2143
+n =  9: estados   1024  transiciones    3584  transiciones/cota 0.2188  (n-2)/(4(n-1)) = 0.2188
+n = 10: estados   2304  transiciones    9216  transiciones/cota 0.2222  (n-2)/(4(n-1)) = 0.2222
+n = 11: estados   5120  transiciones   23040  transiciones/cota 0.2250  (n-2)/(4(n-1)) = 0.2250
+n = 12: estados  11264  transiciones   56320  transiciones/cota 0.2273  (n-2)/(4(n-1)) = 0.2273
+n = 13: estados  24576  transiciones  135168  transiciones/cota 0.2292  (n-2)/(4(n-1)) = 0.2292
+las fórmulas coinciden con el contador del capítulo para n = 2..13
+n = 10: tabla 2304 números, dos capas (k = 4, 5) 1134, razón 0.492; dos capas / (2^n sqrt n) = 0.3502
+n = 20: tabla 4980736 números, dos capas (k = 9, 10) 1755182, razón 0.352; dos capas / (2^n sqrt n) = 0.3743
+n = 30: tabla 7784628224 números, dos capas (k = 14, 15) 2249204040, razón 0.289; dos capas / (2^n sqrt n) = 0.3824
+n = 40: tabla 10720238370816 números, dos capas (k = 19, 20) 2688007311990, razón 0.251; dos capas / (2^n sqrt n) = 0.3865
+1/sqrt(2 pi) = 0.3989

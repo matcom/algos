@@ -1,0 +1,22 @@
+ejemplo, m = 2: a(d=1, w=70), b(d=1, w=60), c(d=2, w=50), d(d=1, w=40), e(d=2, w=30), f(d=3, w=25), g(d=2, w=20), h(d=3, w=10)
+    a (d=1, w=70): N_1..N_3 = [1, 1, 1] contra m·t = [2, 4, 6] -> se acepta
+    b (d=1, w=60): N_1..N_3 = [2, 2, 2] contra m·t = [2, 4, 6] -> se acepta
+    c (d=2, w=50): N_1..N_3 = [2, 3, 3] contra m·t = [2, 4, 6] -> se acepta
+    d (d=1, w=40): N_1..N_3 = [3, 4, 4] contra m·t = [2, 4, 6] -> se rechaza
+    e (d=2, w=30): N_1..N_3 = [2, 4, 4] contra m·t = [2, 4, 6] -> se acepta
+    f (d=3, w=25): N_1..N_3 = [2, 4, 5] contra m·t = [2, 4, 6] -> se acepta
+    g (d=2, w=20): N_1..N_3 = [2, 5, 6] contra m·t = [2, 4, 6] -> se rechaza
+    h (d=3, w=10): N_1..N_3 = [2, 4, 6] contra m·t = [2, 4, 6] -> se acepta
+    aceptadas ['a', 'b', 'c', 'e', 'f', 'h'], rechazadas ['d', 'g'], penalización 60 (fuerza bruta 60)
+    horario: a -> máquina 1, instante 1; b -> máquina 2, instante 1; c -> máquina 1, instante 2; e -> máquina 2, instante 2; f -> máquina 1, instante 3; h -> máquina 2, instante 3
+    Hopcroft-Karp sobre las aceptadas: emparejamiento de tamaño 6 = |A| = 6; con todas: 6
+(b) conteo contra Hopcroft-Karp: 0 diferencias en 3000 conjuntos (hasta 7 tareas, m de 1 a 3, plazos 0..5); contra la fuerza bruta (hasta 5 tareas): 0
+(c) (I3) comprobado en 400 instancias al azar (hasta 6 tareas, m de 1 a 3): 0 fallas
+(d) goloso contra la penalización mínima por fuerza bruta, 500 instancias (hasta 9 tareas): diferencias {'conteo': 0, 'arbol': 0, 'hk': 0}
+    n =    50, m = 3: conteo 0.0005 s; arbol 0.0003 s; hk 0.0300 s; Hopcroft-Karp examinó 158006 aristas
+    n =   100, m = 3: conteo 0.0017 s; arbol 0.0008 s; hk 0.3000 s; Hopcroft-Karp examinó 1765008 aristas
+    n =   200, m = 3: conteo 0.0056 s; arbol 0.0015 s; hk 3.0295 s; Hopcroft-Karp examinó 17277123 aristas
+    n =   400, m = 3: conteo 0.0257 s; arbol 0.0040 s
+    n =   800, m = 3: conteo 0.1140 s; arbol 0.0095 s
+    n =  1600, m = 3: conteo 0.4767 s; arbol 0.0212 s
+    n =  3200, m = 3: arbol 0.0521 s

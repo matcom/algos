@@ -1,0 +1,15 @@
+Ejemplo k = 4: forzados ['a'], k' = 3, aristas que quedan 6, k'^2 = 9, estado kernel, respuesta True, fuerza bruta True
+Ejemplo k = 3: forzados ['a'], k' = 2, aristas que quedan 6, k'^2 = 4, estado no, respuesta False, fuerza bruta False
+Grafos al azar: 3000 (n <= 9, k <= 4)
+(a) covers de tamaño <= k revisados con algún vértice de grado > k: 1445  sin ese vértice: 0
+kernel + cover_k distinto de la fuerza bruta: 0
+rechazados por parámetro negativo: 1268  por más de k'^2 aristas: 41
+kernels con respuesta sí: 1673  con m' > k'^2 o n' > 2k'^2: 0
+Medición: n = 3000; k//2 centros de 40 hojas + emparejamiento de k - k//2 + 1 aristas; se pregunta por k
+k | m | nodos cover_k solo | s cover_k solo | k' | aristas kernel | nodos kernel+cover_k | s kernel+cover_k
+ 4 | 83 | 31 | 0.000 | 2 | 3 | 7 | 0.0018
+ 6 | 124 | 127 | 0.001 | 3 | 4 | 15 | 0.0013
+ 8 | 165 | 511 | 0.004 | 4 | 5 | 31 | 0.0013
+10 | 206 | 2047 | 0.011 | 5 | 6 | 63 | 0.0016
+12 | 247 | 8191 | 0.048 | 6 | 7 | 127 | 0.0015
+14 | 288 | 32767 | 0.209 | 7 | 8 | 255 | 0.0018

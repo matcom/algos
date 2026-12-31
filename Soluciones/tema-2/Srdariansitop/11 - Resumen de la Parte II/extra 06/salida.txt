@@ -1,0 +1,8 @@
+(a) oráculo por plazo más cercano contra todos los órdenes: 0 diferencias en 3000 conjuntos al azar
+(b) t = [2, 1, 1], d = [2, 1, 2]: factibles [[], ['a'], ['b'], ['c'], ['b', 'c']]
+    (I3) falla con A = ['a'], B = ['b', 'c']
+    con dos tareas (t en 1..4, d en 1..8) (I3) falla en 0 instancias
+(c) pesos w = [3, 2, 2]: el goloso toma ['a'], peso 3; óptimo ['b', 'c'], peso 4
+(d) duraciones al azar: (I3) falla en 118 de 1500 instancias al azar (2 a 6 tareas)
+(d) duraciones iguales: (I3) falla en 0 de 1500 instancias al azar (2 a 6 tareas)
+    factible con t igual <=> N_k(S) <= k para los plazos floor(d/t): 0 diferencias en 3000

@@ -1,0 +1,14 @@
+ejemplo: a = [3, 5, 7, 4], T = 15: S[n][T] = True; casillas 80
+tabla y máscara contra la fuerza bruta en 2000 instancias: 0 diferencias
+L =  2: tamaño binario   45 bits, unario        99 símbolos, casillas          567, casillas / unario = 5.73, tiempo (máscara) 0.00 ms
+L =  4: tamaño binario   87 bits, unario       372 símbolos, casillas         2478, casillas / unario = 6.66, tiempo (máscara) 0.00 ms
+L =  6: tamaño binario  129 bits, unario      1497 símbolos, casillas        10353, casillas / unario = 6.92, tiempo (máscara) 0.01 ms
+L =  8: tamaño binario  171 bits, unario      6145 símbolos, casillas        42882, casillas / unario = 6.98, tiempo (máscara) 0.01 ms
+L = 10: tamaño binario  213 bits, unario     22360 símbolos, casillas       156387, casillas / unario = 6.99, tiempo (máscara) 0.02 ms
+L = 12: tamaño binario  255 bits, unario     96895 símbolos, casillas       678132, casillas / unario = 7.00, tiempo (máscara) 0.05 ms
+L = 14: tamaño binario  297 bits, unario    363078 símbolos, casillas      2541420, casillas / unario = 7.00, tiempo (máscara) 0.12 ms
+L = 16: tamaño binario  339 bits, unario   1470274 símbolos, casillas     10291785, casillas / unario = 7.00, tiempo (máscara) 0.43 ms
+L = 18: tamaño binario  381 bits, unario   5886342 símbolos, casillas     41204268, casillas / unario = 7.00, tiempo (máscara) 2.43 ms
+L = 20: tamaño binario  423 bits, unario  24765601 símbolos, casillas    173359074, casillas / unario = 7.00, tiempo (máscara) 23.58 ms
+L = 22: tamaño binario  465 bits, unario  92839641 símbolos, casillas    649877361, casillas / unario = 7.00, tiempo (máscara) 72.94 ms
+cada 2 bits más por número (40 bits más de entrada), las casillas se multiplican por 3.65 a 4.37

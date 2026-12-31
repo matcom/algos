@@ -1,0 +1,11 @@
+¿la familia con m = 3 es matroide? False
+m = 1: goloso 2, óptimo 2, razón 1.000
+m = 2: goloso 2, óptimo 2, razón 1.000
+m = 3: goloso 2, óptimo 3, razón 0.667
+m = 4: goloso 2, óptimo 4, razón 0.500
+m = 5: goloso 2, óptimo 5, razón 0.400
+m = 6: goloso 2, óptimo 6, razón 0.333
+primer m con razón < 1/2: 5
+primer m con razón < 0,1: 21
+con w(a) = 11, w(b) = 10, m = 3: goloso 11 óptimo 30
+peor razón observada por rango r (20000 sistemas con pesos al azar): {1: 1.0, 2: 0.5, 3: 0.383, 4: 1.0}

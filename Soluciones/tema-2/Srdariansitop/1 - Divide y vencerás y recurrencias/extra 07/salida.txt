@@ -1,0 +1,87 @@
+máquina: Intel64 Family 6 Model 158 Stepping 10, GenuineIntel, Python 3.12.3
+    n       1       2       4       8      12      16      24      32      48      64      96     128     192     256  escolar   (ms)
+   64   11.06    4.38    2.57    1.41    1.30    1.07    0.95    0.90    1.00    1.16                                     1.08
+      mejor umbral para n = 64: 32  (a menos de 10%: [24, 32])
+  128   30.86   13.84    7.32    4.41    3.74    3.35    3.21    3.01    2.91    3.11    3.24    3.88                     3.93
+      mejor umbral para n = 128: 48  (a menos de 10%: [32, 48, 64])
+  256   84.29   39.70   21.40   13.50   11.44   10.09    9.33    9.19    9.06    9.75    9.98   11.45   12.09   16.37    16.39
+      mejor umbral para n = 256: 48  (a menos de 10%: [24, 32, 48, 64])
+  512  257.59  125.66   66.41   42.57   35.78   32.22   29.43   28.86   28.44   30.28   31.30   35.41   37.62   46.14    72.14
+      mejor umbral para n = 512: 48  (a menos de 10%: [24, 32, 48, 64])
+ 1024  821.95  374.60  206.45  129.32  110.96  100.44   92.54   91.26   89.07   92.74   96.68  106.41  115.65  138.67   301.82
+      mejor umbral para n = 1024: 48  (a menos de 10%: [24, 32, 48, 64, 96])
+corrida 1 del experimento de la §5:
+   n                escolar         Karatsuba puro   Karatsuba, umbral 16   (ms, figura 35 en esta máquina)
+   8                  0.018                  0.328                  0.018
+  16                  0.062                  0.998                  0.063
+  32                  0.249                  2.995                  0.289
+  64                  0.981                  9.117                  1.023
+ 128                  3.843                 28.911                  4.311
+ 256                 16.885                 88.854                 13.634
+ 512                 74.243                273.835                 32.872
+cruce escolar / umbral 16: 256;  cruce escolar / puro: None
+corrida 2 del experimento de la §5:
+   n                escolar         Karatsuba puro   Karatsuba, umbral 16   (ms, figura 35 en esta máquina)
+   8                  0.017                  0.327                  0.018
+  16                  0.061                  0.977                  0.062
+  32                  0.247                  2.970                  0.286
+  64                  0.972                  9.031                  1.047
+ 128                  3.852                 28.482                  4.011
+ 256                 21.107                 90.715                 10.740
+ 512                 89.849                468.972                 63.878
+cruce escolar / umbral 16: 256;  cruce escolar / puro: None
+corrida 3 del experimento de la §5:
+   n                escolar         Karatsuba puro   Karatsuba, umbral 16   (ms, figura 35 en esta máquina)
+   8                  0.030                  0.558                  0.030
+  16                  0.105                  1.726                  0.115
+  32                  0.422                  4.573                  0.337
+  64                  1.141                  9.260                  1.016
+ 128                  3.851                 27.675                  3.248
+ 256                 16.531                 84.933                 10.381
+ 512                 74.990                256.494                 32.253
+cruce escolar / umbral 16: 32;  cruce escolar / puro: None
+corrida 4 del experimento de la §5:
+   n                escolar         Karatsuba puro   Karatsuba, umbral 16   (ms, figura 35 en esta máquina)
+   8                  0.017                  0.328                  0.018
+  16                  0.062                  0.980                  0.062
+  32                  0.246                  2.968                  0.288
+  64                  0.968                  9.055                  1.021
+ 128                  4.293                 27.464                  3.242
+ 256                 16.423                 84.603                 10.281
+ 512                 72.838                260.636                 42.351
+cruce escolar / umbral 16: 128;  cruce escolar / puro: None
+corrida 5 del experimento de la §5:
+   n                escolar         Karatsuba puro   Karatsuba, umbral 16   (ms, figura 35 en esta máquina)
+   8                  0.022                  0.420                  0.023
+  16                  0.078                  1.250                  0.080
+  32                  0.312                  3.807                  0.365
+  64                  1.074                 10.902                  1.305
+ 128                  4.908                 53.052                  6.382
+ 256                 32.507                 85.222                 10.323
+ 512                 72.736                259.525                 34.612
+cruce escolar / umbral 16: 256;  cruce escolar / puro: None
+cruces escolar / umbral 16 en las 5 corridas: [256, 256, 32, 128, 256]
+    n       1       2       4       8      12      16      24      32      48      64      96     128     192     256   (multiplicaciones de un dígito)
+  256   12699   13528   13572   15770   17198   19656   21788   25368   28329   33288   37250   45314   49409   65536
+      menos multiplicaciones para n = 256: umbral 1 (12699); umbral 1: 12699; escolar: 65536
+ 1024  115201  121472  122100  141860  154268  177144  196049  228312  255126  299592  335900  396312  445323  526344
+      menos multiplicaciones para n = 1024: umbral 1 (115201); umbral 1: 115201; escolar: 1048576
+   n   escolar  1 división  razón   (ms)
+   4    0.0056      0.0209   3.73
+   8    0.0175      0.0379   2.17
+  12    0.0362      0.0594   1.64
+  16    0.0610      0.0901   1.48
+  24    0.1389      0.1607   1.16
+  32    0.2455      0.2517   1.03
+  48    0.5491      0.5118   0.93
+  64    0.9668      0.8658   0.90
+  96    2.1744      1.8646   0.86
+ 128    3.8394      3.1587   0.82
+ 192    8.9241      6.9023   0.77
+ 256   16.3914     12.1706   0.74
+partir una vez gana desde n = 48 (y en todos los n medidos mayores)
+n = 256, umbral   1: 19048 llamadas, 11 niveles, 12699 hojas,  12699 multiplicaciones
+n = 256, umbral   4:  2047 llamadas, 8 niveles,  1365 hojas,  13572 multiplicaciones
+n = 256, umbral  16:   229 llamadas, 6 niveles,   153 hojas,  19656 multiplicaciones
+n = 256, umbral  64:    25 llamadas, 4 niveles,    17 hojas,  33288 multiplicaciones
+n = 256, umbral 256:     1 llamadas, 1 niveles,     1 hojas,  65536 multiplicaciones

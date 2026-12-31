@@ -1,0 +1,18 @@
+1687 entradas al azar (n de 3 a 10): resultado <= f OPT y testigos <= OPT en todas
+  f = 1: peor razón 1 (1.00)
+  f = 2: peor razón 2 (2.00)
+  f = 3: peor razón 3 (3.00)
+  f = 4: peor razón 4 (4.00)
+  f = 5: peor razón 5 (5.00)
+  f = 6: peor razón 6 (6.00)
+  f = 7: peor razón 7 (7.00)
+  f = 8: peor razón 2 (2.00)
+  f = 9: peor razón 9/2 (4.50)
+Reducción vertex cover -> set cover, 380 grafos al azar con aristas barajadas: los vértices elegidos y el emparejamiento coinciden con cubrimiento_emparejamiento en todos
+Familia ajustada (k = 4): G = U y f - 1 copias de {i} para cada elemento i
+  f = 2: algoritmo 2 conjuntos, OPT 1, razón 2
+  f = 3: algoritmo 3 conjuntos, OPT 1, razón 3
+  f = 4: algoritmo 4 conjuntos, OPT 1, razón 4
+  f = 5: algoritmo 5 conjuntos, OPT 1, razón 5
+  f = 6: algoritmo 6 conjuntos, OPT 1, razón 6
+Figura 2: testigos [(0, 1), (2, 3), (4, 5)] ; vértices tomados [0, 1, 2, 3, 4, 5] ; cubrimiento_emparejamiento [0, 1, 2, 3, 4, 5]

@@ -1,0 +1,13 @@
+invariante 'toda suma y <= T de los i primeros tiene z en L_i con y/(1+delta)^i <= z <= y': 400 instancias, fallos 0
+eps = 1   : peor razón recorte 0.78818, FPTAS 0.72078, cota 0.000 (400 instancias, n de 4 a 14)
+eps = 1/2 : peor razón recorte 0.90054, FPTAS 0.81514, cota 0.500 (400 instancias, n de 4 a 14)
+eps = 1/4 : peor razón recorte 0.96908, FPTAS 0.94428, cota 0.750 (400 instancias, n de 4 a 14)
+eps = 1/10: peor razón recorte 0.98724, FPTAS 0.96750, cota 0.900 (400 instancias, n de 4 a 14)
+n = 40, a_i <= 1e+06, 1/eps =  2: recorte 7091295 (lista máx. 451, cota 2535) en 0.009 s; FPTAS 7156224 (69720 celdas) en 0.024 s; recorte - FPTAS = -64929
+n = 40, a_i <= 1e+06, 1/eps =  4: recorte 7159353 (lista máx. 838, cota 5061) en 0.035 s; FPTAS 7162817 (140000 celdas) en 0.052 s; recorte - FPTAS = -3464
+n = 40, a_i <= 1e+06, 1/eps =  8: recorte 7154241 (lista máx. 1550, cota 10112) en 0.049 s; FPTAS 7160879 (280640 celdas) en 0.065 s; recorte - FPTAS = -6638
+n = 40, a_i <= 1e+06, 1/eps = 16: recorte 7156848 (lista máx. 2886, cota 20214) en 0.078 s; FPTAS 7163084 (562000 celdas) en 0.121 s; recorte - FPTAS = -6236
+n = 80, a_i <= 1e+09, 1/eps =  2: recorte 12784398165 (lista máx. 1351, cota 7461) en 0.104 s; FPTAS 12818446204 (490560 celdas) en 0.089 s; recorte - FPTAS = -34048039
+n = 80, a_i <= 1e+09, 1/eps =  4: recorte 12800478332 (lista máx. 2577, cota 14909) en 0.158 s; FPTAS 12816210800 (984000 celdas) en 0.157 s; recorte - FPTAS = -15732468
+n = 80, a_i <= 1e+09, 1/eps =  8: recorte 12815004047 (lista máx. 4931, cota 29805) en 0.303 s; FPTAS 12818303837 (1970320 celdas) en 0.389 s; recorte - FPTAS = -3299790
+n = 80, a_i <= 1e+09, 1/eps = 16: recorte 12814677239 (lista máx. 9490, cota 59595) en 0.843 s; FPTAS 12818281012 (3943360 celdas) en 1.075 s; recorte - FPTAS = -3603773

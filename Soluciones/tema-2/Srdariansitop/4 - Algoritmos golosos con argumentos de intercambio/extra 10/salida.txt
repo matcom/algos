@@ -1,0 +1,14 @@
+instancia: [(0, 3), (1, 5), (2, 4), (4, 7), (5, 9), (6, 8), (3, 6), (8, 11), (9, 12), (7, 10), (10, 13), (1, 2)]
+profundidad: 3  en el instante 1  clases que lo contienen: [(0, 3), (1, 5), (1, 2)]
+goloso: 3 aulas; mínimo por fuerza bruta: 3
+  aula 1: [(0, 3), (3, 6), (6, 8), (8, 11)]
+  aula 2: [(1, 5), (5, 9), (9, 12)]
+  aula 3: [(1, 2), (2, 4), (4, 7), (7, 10), (10, 13)]
+instancias al azar comprobadas (aulas = profundidad = mínimo, reparto válido): 3000
+recorrer por fin con la primera aula libre: [(8, 10), (10, 13), (3, 6), (2, 8), (6, 12)]  usa 3 aulas; profundidad 2 ; por inicio: 2
+       n   segundos  aulas  profundidad
+     1000     0.001     67     67
+    10000     0.007     81     81
+   100000     0.096     81     81
+   300000     0.338     81     81
+  1000000     1.291     84     84

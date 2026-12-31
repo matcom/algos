@@ -1,0 +1,10 @@
+(a) t = [1, 10]  d = [2, 10]  holguras = [1, 0]
+    menor holgura: orden [2, 1]  L = 9
+    orden 1, 2: L = 1   óptimo = 1
+    instancia más chica (max de t y d mínimo): ([1, 3], [1, 2])
+(b) instancias de dos tareas con t, d en 1..12: 20736, sin empates: 17996
+    falla solo la más corta: 8122  ej. ([1, 2], [2, 1])
+    falla solo la menor holgura: 3610  ej. ([1, 3], [1, 2])
+    fallan las dos: 0
+    fallan las dos contando también instancias con empates: 0
+tres tareas donde fallan las dos: t = [1, 2, 3]  d = [1, 4, 2]  más corta L = 4  menor holgura L = 3  óptimo = 2

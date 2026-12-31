@@ -1,0 +1,13 @@
+fila 0: # q0 1 0 0 1 _ #
+fila 1: # 1 q0 0 0 1 _ #
+fila 2: # 1 0 q1 0 1 _ #
+fila 3: # 1 0 0 qa 1 _ #
+fila 4: # 1 0 0 qa 1 _ #
+ventanas legales de esta máquina: 241 de 117649; con 4 y 6 celdas de cinta: 241, 241
+ventana del paso que adivina (filas 1-2, columnas 2-4): arriba ('q0', '0', '0'), abajo ('0', 'q1', '0'); legal: True
+par real más corto: # q0 0 0 # -> # 0 q1 0 #; es sucesora: True; ventana en columnas 1-3: True
+la otra elección ('q0', '0', '0') / ('0', 'q0', '0'): legal True; ('q0', '0', '0') / ('0', 'qa', '0'): legal False
+todas las 24 ventanas de la tabla son legales: True
+máquina contra 'contiene 00' en las 510 cadenas de largo 1 a 8: 0 diferencias
+K = 643 cláusulas por ventana
+phi_w con DPLL contra la máquina en las 62 cadenas de largo 1 a 5: 0 diferencias; para 1001: 280 variables, 16321 cláusulas

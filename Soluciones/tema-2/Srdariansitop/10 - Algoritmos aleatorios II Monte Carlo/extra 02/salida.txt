@@ -1,0 +1,10 @@
+q = 2: k = 30. Comprobación exacta: q^k = 1073741824 > 10^9 es True; q^(k-1) = 536870912 <= 10^9 es True
+   cota del error con k rondas: 9.313e-10; con k - 1: 1.863e-09
+   bits con n = 1000: k * n * log2(q) = 30 * 1000 * 1 = 30000; multiplicaciones: 3 k n^2 = 90000000
+q = 2^16: k = 2. Comprobación exacta: q^k = 4294967296 > 10^9 es True; q^(k-1) = 65536 <= 10^9 es True
+   cota del error con k rondas: 2.328e-10; con k - 1: 1.526e-05
+   bits con n = 1000: k * n * log2(q) = 2 * 1000 * 16 = 32000; multiplicaciones: 3 k n^2 = 6000000
+q = 2^b, b = 1..32: (b, k, bits con n = 1000)
+   (1, 30, 30000), (2, 15, 30000), (3, 10, 30000), (4, 8, 32000), (5, 6, 30000), (6, 5, 30000), (7, 5, 35000), (8, 4, 32000), (9, 4, 36000), (10, 3, 30000), (11, 3, 33000), (12, 3, 36000), (13, 3, 39000), (14, 3, 42000), (15, 2, 30000), (16, 2, 32000), (17, 2, 34000), (18, 2, 36000), (19, 2, 38000), (20, 2, 40000), (21, 2, 42000), (22, 2, 44000), (23, 2, 46000), (24, 2, 48000), (25, 2, 50000), (26, 2, 52000), (27, 2, 54000), (28, 2, 56000), (29, 2, 58000), (30, 1, 30000), (31, 1, 31000), (32, 1, 32000)
+menos bits posible: b k >= log2(10^9) = 29.897..., es decir 30 bits por coordenada; lo logran b en [1, 2, 3, 5, 6, 10, 15, 30]
+peor matriz (una sola entrada no nula: pasa si r_j = 0), q = 2^16, 200000 rondas: pasan 1 (se esperan 3.05)

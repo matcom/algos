@@ -1,0 +1,15 @@
+grafo de la §2: 12 vértices, 18 aristas (12 de triángulo, 6 de conflicto), k = 4
+    conflicto: x1 de la cláusula 1 — ¬x1 de la cláusula 3
+    conflicto: x2 de la cláusula 1 — ¬x2 de la cláusula 2
+    conflicto: x1 de la cláusula 2 — ¬x1 de la cláusula 3
+    conflicto: ¬x2 de la cláusula 2 — x2 de la cláusula 4
+    conflicto: x4 de la cláusula 2 — ¬x4 de la cláusula 3
+    conflicto: ¬x4 de la cláusula 3 — x4 de la cláusula 4
+independiente elegido a mano: ['x3 (cláusula 1)', 'x1 (cláusula 2)', 'x3 (cláusula 3)', 'x3 (cláusula 4)']; es independiente: True
+asignación leída: x1 = 1, x3 = 1, x2 y x4 libres (en 0): satisface φ: True
+    con x1 = x3 = 1, las 4 elecciones de x2 y x4 satisfacen φ: 4 de 4
+independientes de tamaño 4 en el grafo de la §2: 38; de tamaño 5: 0
+asignaciones que satisfacen φ: 9 de 16
+primer intento: 7 vértices (x1, ¬x1, x2, ¬x2, x3, x4, ¬x4), 14 aristas; mayor independiente: 2; ejemplos: [['x1', '¬x4'], ['¬x1', 'x2'], ['¬x1', '¬x2'], ['¬x1', 'x4'], ['x2', '¬x4'], ['¬x2', 'x3'], ['¬x2', '¬x4']]
+    sin las aristas x–¬x el mayor independiente es 3
+    vecinos de x3 en el primer intento: ['x1', 'x2', 'x4', '¬x1', '¬x4']

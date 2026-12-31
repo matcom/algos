@@ -1,0 +1,9 @@
+Ejemplo: n = 3 variables, m = 3 cláusulas -> N = 9 vértices, 15 aristas; independiente pedido = 3; vertex cover pedido k = N - m = 6
+  cover mínimo: 6 -> ['C1:x1', 'C1:¬x3', 'C2:¬x1', 'C2:x3', 'C3:¬x2', 'C3:¬x3']
+  fuera del cover (independiente): ['C1:x2', 'C2:x2', 'C3:x1']
+  ¿satisfacible? True  ¿cover <= k? True
+600 fórmulas al azar (n de 3 a 6, m de 1 a 8): satisfacible <=> cover <= 2m falla en 0 casos
+en todas: N = 3m y k = 2m
+  con m <= 2 n cláusulas (esparcida con c = 2): k = 2m <= 4 n
+  con m <= 4 n cláusulas (esparcida con c = 4): k = 2m <= 8 n
+  con m <= 8 n cláusulas (esparcida con c = 8): k = 2m <= 16 n

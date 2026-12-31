@@ -1,0 +1,23 @@
+(a) los 302 primos impares < 2000 responden "primo" con todo a en 1..n-1
+(b) 561 = [3, 11, 17]: los 320 a coprimos cumplen a^560 = 1; los 240 no coprimos, ninguno; probabilidad de "primo" = 4/7 = 0.5714
+(c) 9 compuestos impares < 20 000 con la propiedad (verificada con todos los a), todos libres de cuadrados con p - 1 | n - 1:
+    561 = 3·11·17: phi(n)/(n-1) = 4/7 = 0.5714; rondas para 1e-9: 38
+    1105 = 5·13·17: phi(n)/(n-1) = 16/23 = 0.6957; rondas para 1e-9: 58
+    1729 = 7·13·19: phi(n)/(n-1) = 3/4 = 0.7500; rondas para 1e-9: 73
+    2465 = 5·17·29: phi(n)/(n-1) = 8/11 = 0.7273; rondas para 1e-9: 66
+    2821 = 7·13·31: phi(n)/(n-1) = 36/47 = 0.7660; rondas para 1e-9: 78
+    6601 = 7·23·41: phi(n)/(n-1) = 4/5 = 0.8000; rondas para 1e-9: 93
+    8911 = 7·19·67: phi(n)/(n-1) = 4/5 = 0.8000; rondas para 1e-9: 93
+    10585 = 5·29·73: phi(n)/(n-1) = 16/21 = 0.7619; rondas para 1e-9: 77
+    15841 = 7·31·73: phi(n)/(n-1) = 9/11 = 0.8182; rondas para 1e-9: 104
+compuestos impares no Carmichael < 3000: 1065; mayor fracción de a que mienten: 0.4800 (n = 2701 = 37·73); nunca > 1/2: True
+Chernick k = 1: 7·13·19 = 1729; epsilon = 36k^2/(36k^2+11k+1) = 0.750000; rondas para 1e-9: 73
+Chernick k = 6: 37·73·109 = 294409; epsilon = 36k^2/(36k^2+11k+1) = 0.950844; rondas para 1e-9: 412
+Chernick k = 35: 211·421·631 = 56052361; epsilon = 36k^2/(36k^2+11k+1) = 0.991323; rondas para 1e-9: 2378
+Chernick k = 45: 271·541·811 = 118901521; epsilon = 36k^2/(36k^2+11k+1) = 0.993242; rondas para 1e-9: 3057
+Chernick k = 51: 307·613·919 = 172947529; epsilon = 36k^2/(36k^2+11k+1) = 0.994034; rondas para 1e-9: 3464
+Chernick k = 55: 331·661·991 = 216821881; epsilon = 36k^2/(36k^2+11k+1) = 0.994466; rondas para 1e-9: 3735
+Chernick k = 56: 337·673·1009 = 228842209; epsilon = 36k^2/(36k^2+11k+1) = 0.994564; rondas para 1e-9: 3803
+Chernick k = 100: 601·1201·1801 = 1299963601; epsilon = 36k^2/(36k^2+11k+1) = 0.996951; rondas para 1e-9: 6787
+verificación directa (todos los a) de 294409: a^(n-1) = 1 para todo a coprimo
+con epsilon = 1/2: 30 rondas; ln(10^9) = 20.723

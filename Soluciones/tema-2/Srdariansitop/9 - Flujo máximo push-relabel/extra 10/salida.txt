@@ -1,0 +1,14 @@
+3000 redes al azar (V = 3..8), k = 0..2V: el lema (toda arista residual (s, w) con w != t tiene h(w) >= k + 1) se cumplió en todos los estados; el flujo es máximo exactamente cuando no queda camino residual de s a t; con k >= V - 2 nunca falló
+  V = 3: fallos por k = 0: 92, 1: 0
+  V = 4: fallos por k = 0: 118, 1: 9, 2: 0
+  V = 5: fallos por k = 0: 119, 1: 10, 2: 2, 3: 0
+  V = 6: fallos por k = 0: 119, 1: 16, 2: 0, 3: 0, 4: 0
+  V = 7: fallos por k = 0: 137, 1: 17, 2: 3, 3: 0, 4: 0, 5: 0
+  V = 8: fallos por k = 0: 113, 1: 25, 2: 3, 3: 0, 4: 0, 5: 0, 6: 0
+contraejemplo V = 3, 2 aristas: máximo 1; con k = 0..3: [0, 1, 1, 1] (falla con k = V - 3 = 0; igual con hasta 9 vértices aislados más)
+contraejemplo V = 4, 4 aristas: máximo 1; con k = 0..4: [0, 0, 1, 1, 1] (falla con k = V - 3 = 1; igual con hasta 8 vértices aislados más)
+contraejemplo V = 5, 8 aristas: máximo 1; con k = 0..5: [0, 0, 0, 1, 1, 1] (falla con k = V - 3 = 2; igual con hasta 7 vértices aislados más)
+contraejemplo V = 6, 8 aristas: máximo 2; con k = 0..6: [1, 1, 1, 1, 2, 2, 2] (falla con k = V - 3 = 3; igual con hasta 6 vértices aislados más)
+contraejemplo V = 7, 25 aristas: máximo 15; con k = 0..7: [9, 14, 14, 14, 14, 15, 15, 15] (falla con k = V - 3 = 4; igual con hasta 5 vértices aislados más)
+embudo V = 30: reetiquetados con k = V - 2, V, 2V, 5V: 28: 448, 30: 485, 60: 907, 150: 2131
+  (k, reetiquetados, saturantes, no saturantes): (28, 448, 160, 504), (30, 485, 170, 542), (32, 524, 187, 584), (36, 581, 213, 641), (40, 642, 234, 708), (44, 691, 246, 759), (48, 741, 260, 817), (52, 796, 279, 881), (56, 849, 296, 947), (60, 907, 317, 1005), (64, 971, 336, 1075), (68, 1020, 348, 1126), (72, 1078, 368, 1186), (76, 1132, 388, 1238), (80, 1186, 408, 1290), (84, 1240, 428, 1342), (88, 1294, 448, 1394), (92, 1348, 468, 1446), (96, 1402, 488, 1498), (100, 1456, 508, 1550), (104, 1510, 528, 1602), (108, 1564, 548, 1654), (112, 1618, 568, 1706), (116, 1672, 588, 1758), (120, 1726, 608, 1810), (124, 1780, 628, 1862), (128, 1834, 648, 1914), (132, 1888, 668, 1966), (136, 1942, 688, 2018), (140, 1996, 708, 2070), (144, 2050, 728, 2122), (148, 2104, 748, 2174), (150, 2131, 758, 2200)

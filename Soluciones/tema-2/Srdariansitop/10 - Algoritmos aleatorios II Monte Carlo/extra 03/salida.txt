@@ -1,0 +1,10 @@
+ciclo C_n, n = 3..16: lambda = 2 y exactamente n(n-1)/2 cortes mínimos, uno por cada par de aristas (los pares son todos distintos)
+completo K_n: 3: 3 (λ = 2), 4: 4 (λ = 3), 5: 5 (λ = 4), 6: 6 (λ = 5), 7: 7 (λ = 6), 8: 8 (λ = 7), 9: 9 (λ = 8), 10: 10 (λ = 9), 11: 11 (λ = 10), 12: 12 (λ = 11)
+camino: 3: 2 (λ = 1), 4: 3 (λ = 1), 5: 4 (λ = 1), 6: 5 (λ = 1), 7: 6 (λ = 1), 8: 7 (λ = 1), 9: 8 (λ = 1), 10: 9 (λ = 1), 11: 10 (λ = 1), 12: 11 (λ = 1)
+estrella: 3: 2 (λ = 1), 4: 3 (λ = 1), 5: 4 (λ = 1), 6: 5 (λ = 1), 7: 6 (λ = 1), 8: 7 (λ = 1), 9: 8 (λ = 1), 10: 9 (λ = 1), 11: 10 (λ = 1), 12: 11 (λ = 1)
+dos K4 unidos por dos aristas (§9): lambda = 2, 1 corte mínimo
+3000 multigrafos conexos al azar (n = 3..10): ninguno pasa de n(n-1)/2; mayor fracción de la cota: 1.000
+n = 4: 38 grafos simples conexos (con vértices numerados); alcanzan la cota 3, y todos son ciclos hamiltonianos: True (hay (n-1)!/2 = 3)
+n = 5: 728 grafos simples conexos (con vértices numerados); alcanzan la cota 12, y todos son ciclos hamiltonianos: True (hay (n-1)!/2 = 12)
+n = 6: 26704 grafos simples conexos (con vértices numerados); alcanzan la cota 60, y todos son ciclos hamiltonianos: True (hay (n-1)!/2 = 60)
+karger sobre C_6, 30000 corridas: siempre devuelve 2 aristas: True; frecuencias de los 15 cortes entre 0.0648 y 0.0685 (2/(n(n-1)) = 0.0667)

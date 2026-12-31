@@ -1,0 +1,20 @@
+G(n) para n = 1..16: [1, 3, 6, 7, 11, 12, 14, 15, 20, 21, 23, 24, 27, 28, 30, 31]
+G(2^p) = 2^(p+1) - 1: True
+n <= 64 con G(n) <= 2n: [1, 2, 3, 4, 6, 7, 8, 12, 14, 15, 16, 24, 28, 30, 31, 32, 48, 56, 60, 62, 63, 64]
+n=3: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [6, 12, 30, 60]   G(n) m = [6, 12, 30, 60]   2nm = [6, 12, 30, 60]
+n=4: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [7, 14, 35, 70]   G(n) m = [7, 14, 35, 70]   2nm = [8, 16, 40, 80]
+n=5: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [11, 22, 55, 110]   G(n) m = [11, 22, 55, 110]   2nm = [10, 20, 50, 100]
+n=7: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [14, 28, 70, 140]   G(n) m = [14, 28, 70, 140]   2nm = [14, 28, 70, 140]
+n=8: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [15, 30, 75, 150]   G(n) m = [15, 30, 75, 150]   2nm = [16, 32, 80, 160]
+n=9: 'A'*n contra 'B'*m, m = 1, 2, 5, 10 -> celdas [20, 40, 100, 200]   G(n) m = [20, 40, 100, 200]   2nm = [18, 36, 90, 180]
+n=5, X = PERRO, Y = GATO: 44  2nm = 40
+n=9, X = MANZANITA, Y = BOLSO: 100  2nm = 90
+n=1: 1020 pares (m <= 8); máximo celdas/m = 1 (G = 1, 2n = 2) con X=A, Y=A
+n=2: 2040 pares (m <= 8); máximo celdas/m = 3 (G = 3, 2n = 4) con X=AA, Y=A
+n=3: 2032 pares (m <= 7); máximo celdas/m = 6 (G = 6, 2n = 6) con X=AAA, Y=A
+n=4: 2016 pares (m <= 6); máximo celdas/m = 7 (G = 7, 2n = 8) con X=AAAA, Y=A
+n=5: 4032 pares (m <= 6); máximo celdas/m = 11 (G = 11, 2n = 10) con X=AAAAA, Y=A
+n=6: 3968 pares (m <= 5); máximo celdas/m = 12 (G = 12, 2n = 12) con X=AAAAAA, Y=A
+n=7: 7936 pares (m <= 5); máximo celdas/m = 14 (G = 14, 2n = 14) con X=AAAAAAA, Y=A
+n=8: 7680 pares (m <= 4); máximo celdas/m = 15 (G = 15, 2n = 16) con X=AAAAAAAA, Y=A
+n=9: 15360 pares (m <= 4); máximo celdas/m = 20 (G = 20, 2n = 18) con X=AAAAAAAAA, Y=A

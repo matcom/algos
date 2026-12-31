@@ -1,0 +1,12 @@
+ejemplo: G = [(0, 1), (0, 2), (1, 2), (2, 3), (1, 3), (3, 4), (4, 5), (0, 5)]; f(G, 3) = (Ḡ = [(0, 3), (0, 4), (1, 4), (1, 5), (2, 4), (2, 5), (3, 5)], 3)
+    clique {1,2,3} en G: True; {0,4,5} cubre Ḡ: True; ω(G) >= 3: True, τ(Ḡ) <= 3: True; ω(G) >= 4: False, τ(Ḡ) <= 2: False
+n = 0: 1 grafos, 4 pares (G, k) con k de -1 a n+2: 2 "sí", 2 "no", 0 donde f cambia la respuesta
+n = 1: 1 grafos, 5 pares (G, k) con k de -1 a n+2: 3 "sí", 2 "no", 0 donde f cambia la respuesta
+n = 2: 2 grafos, 12 pares (G, k) con k de -1 a n+2: 7 "sí", 5 "no", 0 donde f cambia la respuesta
+n = 3: 8 grafos, 56 pares (G, k) con k de -1 a n+2: 32 "sí", 24 "no", 0 donde f cambia la respuesta
+n = 4: 64 grafos, 512 pares (G, k) con k de -1 a n+2: 279 "sí", 233 "no", 0 donde f cambia la respuesta
+n = 5: 1024 grafos, 9216 pares (G, k) con k de -1 a n+2: 4798 "sí", 4418 "no", 0 donde f cambia la respuesta
+total: 9805 pares (5121 "sí", 4684 "no"), 0 fallos
+n = 10: m = 12, la salida tiene 33 aristas = n(n-1)/2 - m = 33
+n = 100: m = 512, la salida tiene 4438 aristas = n(n-1)/2 - m = 4438
+n = 1000: m = 49989, la salida tiene 449511 aristas = n(n-1)/2 - m = 449511

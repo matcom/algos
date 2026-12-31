@@ -1,0 +1,9 @@
+Ejemplo de la §2: flujo 3, 22 operaciones
+  al terminar: alcanzables desde s = ['a', 'b', 'c', 's'], no llegan a t = ['a', 'b', 'c', 's'], capacidades 3 y 3
+  primer estado sin activos que lleguen a t: paso 18, S = ['a', 'b', 'c', 's'], e(t) = 3, sobran 4 operaciones
+al azar: en 404 redes el corte ya se lee en el paso 0 (en 121 de ellas con flujo positivo, que llega por aristas s -> t)
+1578 redes: al terminar, los dos cortes (alcanzables desde s, y los que no llegan a t) tienen capacidad igual al flujo (y al corte mínimo por fuerza bruta cuando V <= 12); en el primer estado sin activos que lleguen a t, e(t) ya es el valor final y el corte leído ahí es mínimo
+  al azar : 956 redes con operaciones; fracción que sobra: mediana 0.71, máxima 1.00, media 0.57; exactamente 0 en 307, exactamente 1 en 404, al menos la mitad en 594
+  en capas: 48 redes con operaciones; fracción que sobra: mediana 0.08, máxima 1.00, media 0.43; exactamente 0 en 24, exactamente 1 en 18, al menos la mitad en 21
+  embudo  : 30 redes con operaciones; fracción que sobra: mediana 0.07, máxima 0.87, media 0.28; exactamente 0 en 10, exactamente 1 en 0, al menos la mitad en 8
+embudo V = 20: flujo 375, 781 operaciones, corte legible en el paso 137 (sobran 644, 82 %)

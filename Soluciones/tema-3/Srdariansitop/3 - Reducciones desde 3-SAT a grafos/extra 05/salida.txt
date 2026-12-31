@@ -1,0 +1,8 @@
+300 grafos al azar con 1 a 7 vértices (207 con algún vértice aislado), 1495 pares (G, k), 1108 sí:
+    quitando los aislados: mínimo vertex cover ≠ mínimo dominante en 0
+    sin quitarlos y con el mismo k: distintos en 207
+    sin quitarlos y con k + (número de aislados): distintos en 0
+    la transformación w_uv -> u no da un vertex cover de tamaño <= |D| en 0
+ejemplo: 6 vértices, aristas [(0, 1), (1, 2), (2, 0), (2, 3), (3, 4)], el 5 aislado; mínimo vertex cover 3 (0, 1, 3); G' tiene 10 vértices y 15 aristas, mínimo dominante 3 (0, 1, 3); sin quitar el 5: 4 (0, 1, 3, 5)
+un solo vértice sin aristas: vertex cover mínimo 0, dominante mínimo sin quitarlo 1
+triángulo sin los w_uv: vertex cover mínimo 2, dominante mínimo 1; con los w_uv: 2

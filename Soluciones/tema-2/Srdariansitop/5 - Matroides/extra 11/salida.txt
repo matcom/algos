@@ -1,0 +1,15 @@
+instancia de la §8: casillas [3, 2, 5, 1]  rechazadas [4, 6]  (tareas: [4, 6] )
+mismas rechazadas que `tareas`: en 500 instancias chicas (y = fuerza bruta) y en 200 con n hasta 400
+capítulo, n = 1000: 0.085 s
+capítulo, n = 3000: 0.860 s
+capítulo, n = 10000: 10.130 s
+razón de tiempos 10^4 / 10^3 (capítulo): 119
+extrapolación c·n² con c = 1.013e-07: n = 10^5 → 1013 s ≈ 17 min
+union-find, n = 1000: 0.0006 s
+union-find, n = 10000: 0.0072 s
+union-find, n = 100000: 0.1090 s
+union-find, n = 1000000: 1.9609 s
+n = 1000: el capítulo tarda 136 veces más
+n = 10000: el capítulo tarda 1403 veces más
+n = 100000: extrapolado 1013 s contra 0.109 s, unas 9290 veces
+n = 10^5: aceptadas 99768

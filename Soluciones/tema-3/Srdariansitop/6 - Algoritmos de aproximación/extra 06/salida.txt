@@ -1,0 +1,8 @@
+1947 grafos al azar (n de 3 a 12): cambios <= m, corte >= m/2 y corte >= OPT/2 en todos
+  peor corte/OPT medido: 1/2 (0.500); mayor cambios/m: 1 (1.000)
+C4 con partición {0,1} | {2,3}: cambios 0, corte 2, m/2 = 2, OPT = 4, razón 1/2
+  2 copias de C4: corte 4, OPT 8, razón 1/2
+  3 copias de C4: corte 6, OPT 12, razón 1/2
+  4 copias de C4: corte 8, OPT 16, razón 1/2
+  5 copias de C4: corte 10, OPT 20, razón 1/2
+Figura 1: n = 14, m = 35, cambios 10, corte inicial 0 -> final 26, m/2 = 35/2, OPT = 26

@@ -1,0 +1,17 @@
+generico_con_regla: con 'menor número' cuenta lo mismo que el generico del capítulo en 500 redes; con las cinco reglas el flujo coincide con el oráculo
+carrusel C(L, K), 1 <= L, K <= 12: el generico del capítulo da flujo K^2 y exactamente L (K^2 - 1) empujes no saturantes
+   K     V      E   no sat.  no sat./(V E)  no sat./cota   reetiq.  saturantes  sube_r  sube_s
+   4    10     24        60         0.250       0.00441        17          20      29      60
+   8    18     80       504         0.350       0.00397        51          72     107     504
+  16    34    288      4080         0.417       0.00274       167         272     407    4080
+  24    50    624     13800         0.442       0.00205       347         600     899   13800
+  32    66   1088     32736         0.456       0.00163       591        1056    1583   32736
+  48    98   2400    110544         0.470       0.00115      1271        2352    3527  110544
+otras reglas en el carrusel L = K (no saturantes):
+  K =  4: menor número: 60, mayor número: 0, menor altura: 60, mayor altura: 12, FIFO: 0
+  K =  8: menor número: 504, mayor número: 0, menor altura: 504, mayor altura: 56, FIFO: 0
+  K = 16: menor número: 4080, mayor número: 0, menor altura: 4080, mayor altura: 240, FIFO: 0
+  K = 24: menor número: 13800, mayor número: 0, menor altura: 13800, mayor altura: 552, FIFO: 0
+  K = 32: menor número: 32736, mayor número: 0, menor altura: 32736, mayor altura: 992, FIFO: 0
+  K = 48: menor número: 110544, mayor número: 0, menor altura: 110544, mayor altura: 2256, FIFO: 0
+K = 48: lo que suben los saturantes que activan, por saturante: 47.0 (L = 48, 2V - 1 = 195); saturantes / (2VE) = 0.0050; reetiquetados / (2V^2) = 0.066

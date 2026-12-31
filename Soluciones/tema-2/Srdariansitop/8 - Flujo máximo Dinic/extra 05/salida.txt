@@ -1,0 +1,20 @@
+1483 redes unitarias al azar sin antiparalelas (1205 sin la condición de grado): residual con E aristas, k*d <= E en cada fase y fases <= 2 sqrt E: todo pasa
+  máximo de fases / (2 sqrt E): 0.567
+  máximo de k*d/E en una fase: 1.0
+escalera k= 2: V=   8 E=   10 emparejamiento=   3 fases=  2 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))=  5  2sqrtE=   6.3  fases/sqrt(E)=0.632
+escalera k= 4: V=  22 E=   36 emparejamiento=  10 fases=  4 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))= 11  2sqrtE=  12.0  fases/sqrt(E)=0.667
+escalera k= 8: V=  74 E=  136 emparejamiento=  36 fases=  8 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))= 22  2sqrtE=  23.3  fases/sqrt(E)=0.686
+escalera k=16: V= 274 E=  528 emparejamiento= 136 fases= 16 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))= 44  2sqrtE=  46.0  fases/sqrt(E)=0.696
+escalera k=24: V= 602 E= 1176 emparejamiento= 300 fases= 24 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))= 67  2sqrtE=  68.6  fases/sqrt(E)=0.700
+escalera k=32: V=1058 E= 2080 emparejamiento= 528 fases= 32 cota floor(sqrtE)+floor(E/(floor(sqrtE)+1))= 90  2sqrtE=  91.2  fases/sqrt(E)=0.702
+  E=   1: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   1 <= 2 sqrtE = 2.00
+  E=   2: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   2 <= 2 sqrtE = 2.83
+  E=   3: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   2 <= 2 sqrtE = 3.46
+  E=   4: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   3 <= 2 sqrtE = 4.00
+  E=   8: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   4 <= 2 sqrtE = 5.66
+  E=   9: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   5 <= 2 sqrtE = 6.00
+  E=  10: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =   5 <= 2 sqrtE = 6.32
+  E= 100: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =  19 <= 2 sqrtE = 20.00
+  E=1000: floor(sqrtE) + floor(E/(floor(sqrtE)+1)) =  62 <= 2 sqrtE = 63.25
+red de la figura 3: condición de grado False, flujo 3, fases 1
+floor(sqrtE) + floor(E/(floor(sqrtE)+1)) <= 2 sqrtE comprobado para E = 1..10000

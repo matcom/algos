@@ -1,0 +1,17 @@
+(a) 10 000 corridas de quickselect, n = 100000, k = 49999: media 3.3894 n, desvío 0.9851 n, mínimo 1.508 n, máximo 9.413 n (19.1 s)
+    corridas por encima de 4n: 2475; de 5n: 692
+    t = 1.1: más de t·media en 0.3282 de las corridas (3282); Markov permite 0.909
+    t = 1.2: más de t·media en 0.2302 de las corridas (2302); Markov permite 0.833
+    t = 1.3: más de t·media en 0.1541 de las corridas (1541); Markov permite 0.769
+    t = 1.5: más de t·media en 0.0607 de las corridas (607); Markov permite 0.667
+    t = 2.0: más de t·media en 0.0031 de las corridas (31); Markov permite 0.500
+    el peor caso medido es 2.777 veces la media
+    mediana de las medianas sobre la misma entrada: 992918 comparaciones = 9.929 n
+(c) al azar      : quickselect media 3.390 n, máx 5.511 n, 2.0 ms | mediana de medianas 9.929 n, 163.4 ms | híbrido media 3.802 n, máx 10.852 n, 10.7 ms, cambió a la mediana de medianas en 55 de 200
+(c) ordenada     : quickselect media 3.329 n, máx 7.055 n, 0.9 ms | mediana de medianas 7.473 n, 109.6 ms | híbrido media 3.642 n, máx 9.914 n, 6.7 ms, cambió a la mediana de medianas en 50 de 200
+(c) todas iguales: quickselect media 1.000 n, máx 1.000 n, 0.2 ms | mediana de medianas 3.500 n, 41.9 ms | híbrido media 1.000 n, máx 1.000 n, 0.2 ms, cambió a la mediana de medianas en 0 de 200
+    híbrido con presupuesto n (para forzar el cambio): cambió en 200 de 200, máximo 11.730 n
+    todas iguales, m = 1000: quickselect de dos partes 374750 comparaciones = 0.3748 m²; el del libro (con iguales) 999 = m - 1
+    todas iguales, m = 2000: quickselect de dos partes 1499500 comparaciones = 0.3749 m²; el del libro (con iguales) 1999 = m - 1
+    todas iguales, m = 4000: quickselect de dos partes 5999000 comparaciones = 0.3749 m²; el del libro (con iguales) 3999 = m - 1
+    híbrido con la variante de dos partes, m = 4000, todas iguales: 33965 comparaciones = 8.49 m

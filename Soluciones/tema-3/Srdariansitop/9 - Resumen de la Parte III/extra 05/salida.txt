@@ -1,0 +1,10 @@
+1,1^k = 2^(0.1375 ·)
+1,3^n = 2^(0.3785 ·)
+1,99^n = 2^(0.9928 ·)
+alfa^N (cap. 20, teo. 7) = 2^(0.4650 ·)
+sqrt(N) <= 0.10 N para N >= 100
+sqrt(N) <= 0.01 N para N >= 10000
+suma de subconjuntos n = 5, T = n^5 = 3125: tabla con 13950 pasos <= n T = 15625 = n^6
+suma de subconjuntos n = 8, T = n^5 = 32768: tabla con 245444 pasos <= n T = 262144 = n^6
+suma de subconjuntos n = 10, T = n^5 = 100000: tabla con 951541 pasos <= n T = 1000000 = n^6
+vertex cover: sqrt(2) = 1.41421; 1,4 < sqrt(2): True; 1,5 > sqrt(2): True; 1,4 > 1,3606: True

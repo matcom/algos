@@ -1,0 +1,8 @@
+exactitud: 150 grafos con n <= 11, las dos cotas: fallos 0; |M| <= LP <= tau violado en 0
+n = 10 (grado medio ~4, 5 grafos): nodos medios emparejamiento     55.0, LP   25.0; tiempo medio 0.0001 s contra 0.0477 s; costo por nodo 2.22e-06 s contra 1.91e-03 s
+n = 15 (grado medio ~4, 5 grafos): nodos medios emparejamiento     91.8, LP   37.4; tiempo medio 0.0002 s contra 0.1714 s; costo por nodo 2.58e-06 s contra 4.58e-03 s
+n = 20 (grado medio ~4, 5 grafos): nodos medios emparejamiento    366.6, LP   53.8; tiempo medio 0.0014 s contra 0.5939 s; costo por nodo 3.94e-06 s contra 1.10e-02 s
+n = 25 (grado medio ~4, 5 grafos): nodos medios emparejamiento   1121.0, LP   85.8; tiempo medio 0.0039 s contra 1.8176 s; costo por nodo 3.50e-06 s contra 2.12e-02 s
+n = 30 (grado medio ~4, 5 grafos): nodos medios emparejamiento   2563.8, LP  151.0; tiempo medio 0.0099 s contra 2.7994 s; costo por nodo 3.88e-06 s contra 1.85e-02 s
+denso n = 20, p = 0.3, 60 aristas: M: tau 13, 559 nodos, 0.002 s; LP: tau 13, 123 nodos, 4.690 s
+denso n = 25, p = 0.3, 89 aristas: M: tau 17, 3323 nodos, 0.018 s; LP: tau 17, 713 nodos, 58.180 s

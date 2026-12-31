@@ -1,0 +1,5 @@
+3963 puntos factibles no semienteros al azar: x+ y x- factibles, distintos y con promedio x en todos salvo 0; 6100 aristas ajustadas siguieron ajustadas
+vértices del poliedro (enumeración del capítulo) en 126 grafos de 2 a 5 vértices: 1173 vértices, 147 con algún 1/2; valores que aparecen: ['0', '1', '1/2']
+óptimos del simplex (300 grafos de 3 a 9 vértices, pesos 1..20): valores ['0', '1', '1/2']
+ejemplo de la figura: arista uv, x = (3/10, 7/10): eps = 1/5, x+ = ('1/2', '1/2'), x- = ('1/10', '9/10')
+  x = (3/10, 9/10) (arista no ajustada): eps = 1/10, x+ = ('2/5', '4/5'), x- = ('1/5', '1')

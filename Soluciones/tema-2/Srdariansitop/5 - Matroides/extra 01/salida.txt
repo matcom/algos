@@ -1,0 +1,9 @@
+ciclo [(1, 2), (2, 5), (1, 5)]  vectores ['011000', '001001', '010001']  suma 000000  independientes: False
+bosque [(0, 1), (1, 2), (0, 3), (4, 5)]  independientes: True
+  n  aristas de K_n  subconjuntos  bosques (= independientes)
+  1               0             1         1
+  2               1             2         2
+  3               3             8         7
+  4               6            64        38
+  5              10          1024       291
+multigrafos al azar con paralelas y lazos comprobados: 3000

@@ -1,0 +1,14 @@
+w: {(0, 1): -1, (0, 2): 0, (0, 3): 0, (1, 2): 0, (1, 3): -2, (2, 3): -2}  w(i,i) = 0
+violaciones del cuadrilátero de w (todas las a<=b<=c<=d, también b = c): []
+violaciones de la monotonía por inclusión w(b,c) <= w(a,d): [(1, 1, 2, 3)]
+  c(0,1) = w -1 + min {1: 0} = -1   raíces óptimas [1]  K = 1
+  c(0,2) = w 0 + min {1: 0, 2: -1} = -1   raíces óptimas [2]  K = 2
+  c(0,3) = w 0 + min {1: -4, 2: -3, 3: -1} = -4   raíces óptimas [1]  K = 1
+  c(1,2) = w 0 + min {2: 0} = 0   raíces óptimas [2]  K = 2
+  c(1,3) = w -2 + min {2: -2, 3: 0} = -4   raíces óptimas [2]  K = 2
+  c(2,3) = w -2 + min {3: 0} = -2   raíces óptimas [3]  K = 3
+celdas donde falla K(i,j-1) <= K(i,j) <= K(i+1,j): [(0, 3)]
+todas las celdas con mínimo único: True
+cuaternas donde c viola el cuadrilátero: [(0, 2, 2, 3), (1, 2, 2, 3)]
+algoritmo de Knuth: c(0,3) = -3  (verdadero: -4 ); franja de [0,3] = [2, 2]
+experimento (145436 w al azar, 4000 cumplen el cuadrilátero): monótonas 730 con K no monótona en 0; no monótonas 3270 con K no monótona en 661

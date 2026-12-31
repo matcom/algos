@@ -1,0 +1,11 @@
+camino P4: emparejamientos = [[], [('a', 'b')], [('b', 'c')], [('c', 'd')], [('a', 'b'), ('c', 'd')]]
+es matroide: False
+A = [('b', 'c')]  B = [('a', 'b'), ('c', 'd')]  ¿A + e es emparejamiento?  {('a', 'b'): False, ('c', 'd'): False}
+multigrafos con 0 aristas: 1 clases de isomorfismo; no matroides: 0 []
+multigrafos con 1 aristas: 2 clases de isomorfismo; no matroides: 0 []
+multigrafos con 2 aristas: 7 clases de isomorfismo; no matroides: 0 []
+multigrafos con 3 aristas: 23 clases de isomorfismo; no matroides: 1 ['camino P4']
+clases simples con 3 aristas: {'estrella K1,3': True, 'triángulo': True, 'camino P4': False, 'P3 + arista': True, '3 aristas disjuntas': True}
+pesos [2, 3, 2]  goloso 3  óptimo 4
+  de ellos, con a lo sumo 5 vértices: 1099 ; al azar con 6: 3000
+grafos simples comprobados (matroide <=> sin camino de 3 aristas): 4099

@@ -1,0 +1,7 @@
+digrafo de 3 arcos [('u', 'v'), ('x', 'v'), ('v', 'u')] → ramificaciones: [[], [('u', 'v')], [('v', 'u')], [('v', 'u'), ('x', 'v')], [('x', 'v')]]
+  ¿matroide? False
+  ¿bosques sin dirección son matroide? True  ¿cabeza con cupo 1 es matroide? True
+menor número de arcos donde falla (con antiparalelos, hasta 4 vértices): 3 [(0, 1), (1, 0), (2, 0)]
+menor número de arcos donde falla (sin antiparalelos, hasta 4 vértices): 4 [(0, 1), (1, 2), (2, 0), (3, 0)]  testigo A, B = ([(1, 2), (2, 0)], [(0, 1), (1, 2), (3, 0)])
+pesos {('u', 'v'): 3, ('x', 'v'): 2, ('v', 'u'): 2}  goloso 3  óptimo 4
+digrafos al azar: 1388  goloso < óptimo en 62  razón mínima 0.606

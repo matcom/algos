@@ -1,0 +1,13 @@
+400 cuasimétricas al azar (n de 4 a 9; 400 asimétricas):
+  lema 2 con min: w(T) <= OPT en 400; con max: en 71
+  atajos sobre paseos dirigidos al azar: costo(R) <= costo(W) en 400
+  lema 4 con min: w(M) <= OPT/2 en 400
+  circuito euleriano recorrido como paseo dirigido: costo <= w(T) + w(M) en 4
+3 ciudades, a->b->c->a de 1 y al revés 2: triangular True; OPT 3; árbol con min 2; árbol con max 4
+recta de 3 ciudades (adelante 1, atrás 10): triangular True; w(T) + w(M) = 4; circuito [0, 2, 1, 0] cuesta 22; al revés [0, 1, 2, 0] cuesta 13; OPT 13
+ciclo dirigido de n ciudades, adelante 1 y atrás L (OPT = n):
+  n =  6, L = 100: OPT 6; w(T) + w(M) = 6; recorrido del código [0, 5, 4, 3, 2, 1] cuesta 30; el mismo al revés 6; razón 5.00 (min(L, n-1) = 5)
+  n =  8, L = 100: OPT 8; w(T) + w(M) = 8; recorrido del código [0, 7, 6, 5, 4, 3, 2, 1] cuesta 56; el mismo al revés 8; razón 7.00 (min(L, n-1) = 7)
+  n = 10, L = 100: OPT 10; w(T) + w(M) = 10; recorrido del código [0, 9, 8, 7, 6, 5, 4, 3, 2, 1] cuesta 90; el mismo al revés 10; razón 9.00 (min(L, n-1) = 9)
+  n = 12, L = 100: OPT 12; w(T) + w(M) = 12; recorrido del código [0, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] cuesta 132; el mismo al revés 12; razón 11.00 (min(L, n-1) = 11)
+  n =  8, L =   3: OPT 8; w(T) + w(M) = 8; recorrido del código [0, 7, 6, 5, 4, 3, 2, 1] cuesta 24; el mismo al revés 8; razón 3.00 (min(L, n-1) = 3)

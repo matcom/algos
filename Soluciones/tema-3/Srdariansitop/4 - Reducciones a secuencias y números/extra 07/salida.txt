@@ -1,0 +1,4 @@
+300 grafos al azar con 1 a 8 vértices (118 con camino hamiltoniano, 182 sin): 'camino de peso >= n - 1 con pesos 1' difiere en 0
+ejemplo: más corto de s a t: s – u – t, peso 2; más largo de s a t: s – u – v – t, peso 11
+    tramo s…v del más largo: s – u – v, peso 6; el más largo de s a v es s – u – t – v, peso 7, y pasa por t: no se puede seguir hasta t
+    en cambio, cada tramo del más corto es más corto: dist(s, u) = 1, tramo s…u del más corto = 1

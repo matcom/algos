@@ -1,0 +1,7 @@
+ejemplo clique (K4 en un grafo de 6): acepta True
+ejemplo ciclo: acepta True
+ejemplo suma a = [3, 34, 4, 12, 5, 2], T = 9, x = [0, 0, 1, 0, 1, 0]: acepta True
+verificador contra fuerza bruta: diferencias {'clique': 0, 'ciclo': 0, 'suma': 0} en {'clique': 1500, 'ciclo': 1500, 'suma': 1500} instancias; certificados mal formados aceptados: 0
+clique: máximo bits del certificado / |x| = 0.222; máximo pasos / |x| = 1.049 (en 30 instancias, |x| hasta 25607 bits)
+ciclo hamiltoniano: máximo bits del certificado / |x| = 0.600; máximo pasos / |x| = 1.400 (en 60 instancias, |x| hasta 25600 bits)
+suma de subconjuntos: máximo bits del certificado / |x| = 0.139; máximo pasos / |x| = 0.987 (en 18 instancias, |x| hasta 20428 bits)

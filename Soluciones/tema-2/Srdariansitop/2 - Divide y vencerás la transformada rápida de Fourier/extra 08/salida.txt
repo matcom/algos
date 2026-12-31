@@ -1,0 +1,24 @@
+t = [2, 1, 1, 0, 2, 1, 1, 0, 1]  p = [2, 0, 1]
+S_i exactas: [0, 2, 4, 0, 0, 2, 2]  con NTT: [0, 2, 4, 0, 0, 2, 2]
+posiciones: [0, 3, 4]  fuerza bruta: [0, 3, 4]
+   i = 0: ventana [2, 1, 1], términos [0, 0, 0], S = 0
+   i = 1: ventana [1, 1, 0], términos [2, 0, 0], S = 2
+   i = 2: ventana [1, 0, 2], términos [2, 0, 2], S = 4
+   i = 3: ventana [0, 2, 1], términos [0, 0, 0], S = 0
+   i = 4: ventana [2, 1, 1], términos [0, 0, 0], S = 0
+   i = 5: ventana [1, 1, 0], términos [2, 0, 0], S = 2
+   i = 6: ventana [1, 0, 1], términos [2, 0, 0], S = 2
+   sum p³t = [17, 8, 10, 1, 17, 8, 9] ; sum p²t² = [17, 4, 8, 1, 17, 4, 5] ; sum pt³ = [17, 2, 10, 1, 17, 2, 3]
+exhaustivo: textos de largo 1 a 6 y patrones de largo 1 a 3 con valores en {0, 1, 2}: 42237 pares, 89544 apariciones, todas iguales a la fuerza bruta
+al azar: 300 pares (|t| hasta 300, valores hasta 20), iguales a la fuerza bruta; S_i < P en todos
+sin el cuadrado: p = [1, 2], t = [2, 1]: sum p t (p - t) = 0, pero no coinciden
+sin p_j t_(i+j): p = [1, 0], t = [1, 5]: sum (p - t)^2 = 25, pero coinciden (el 0 es comodín)
+cota: con 0 < p_j, t_k <= v, cada término es p t (p-t)² < v²·v² = v⁴, así que S_i < |p|·v⁴
+   con v = 20 el mayor término posible es 23660 < 20⁴ = 160000; con |p| <= 300, S_i < 48,000,000 < P = 998,244,353
+|t| = 128, |p| = 32 (todo 1): convoluciones 0.004 s y 9,216 mariposas; fuerza bruta 0.000 s y 3,104 comparaciones
+|t| = 256, |p| = 64 (todo 1): convoluciones 0.010 s y 20,736 mariposas; fuerza bruta 0.001 s y 12,352 comparaciones
+|t| = 512, |p| = 128 (todo 1): convoluciones 0.020 s y 46,080 mariposas; fuerza bruta 0.005 s y 49,280 comparaciones
+|t| = 1024, |p| = 256 (todo 1): convoluciones 0.046 s y 101,376 mariposas; fuerza bruta 0.024 s y 196,864 comparaciones
+|t| = 2048, |p| = 512 (todo 1): convoluciones 0.104 s y 221,184 mariposas; fuerza bruta 0.085 s y 786,944 comparaciones
+|t| = 4096, |p| = 1024 (todo 1): convoluciones 0.217 s y 479,232 mariposas; fuerza bruta 0.376 s y 3,146,752 comparaciones
+|t| = 8192, |p| = 2048 (todo 1): convoluciones 0.484 s y 1,032,192 mariposas; fuerza bruta 1.293 s y 12,584,960 comparaciones

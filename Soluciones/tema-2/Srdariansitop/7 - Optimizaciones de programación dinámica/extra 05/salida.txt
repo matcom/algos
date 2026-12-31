@@ -1,0 +1,17 @@
+X[0:8]=PARALELO  Y[0:8]=PARABOLA:  h=4  F=[0, 1, 2, 3, 4, 4, 4, 4, 4]  B=[1, 1, 1, 1, 1, 1, 1, 0, 0]  F+B=[1, 2, 3, 4, 5, 5, 5, 4, 4]  k=4
+  X[0:4]=PARA  Y[0:4]=PARA:  h=2  F=[0, 1, 2, 2, 2]  B=[2, 2, 2, 1, 0]  F+B=[2, 3, 4, 3, 2]  k=2
+    X[0:2]=PA  Y[0:2]=PA:  h=1  F=[0, 1, 1]  B=[1, 1, 0]  F+B=[1, 2, 1]  k=1
+      X[0:1]=P  Y[0:1]=P:  una letra 'P' -> la agrega
+      X[1:2]=A  Y[1:2]=A:  una letra 'A' -> la agrega
+    X[2:4]=RA  Y[2:4]=RA:  h=3  F=[0, 1, 1]  B=[1, 1, 0]  F+B=[1, 2, 1]  k=3
+      X[2:3]=R  Y[2:3]=R:  una letra 'R' -> la agrega
+      X[3:4]=A  Y[3:4]=A:  una letra 'A' -> la agrega
+  X[4:8]=LELO  Y[4:8]=BOLA:  h=6  F=[0, 0, 0, 1, 1]  B=[1, 1, 1, 0, 0]  F+B=[1, 1, 1, 1, 1]  k=4
+    X[4:6]=LE  Y[4:4]=-:  vacío
+    X[6:8]=LO  Y[4:8]=BOLA:  h=7  F=[0, 0, 0, 1, 1]  B=[1, 1, 0, 0, 0]  F+B=[1, 1, 0, 1, 1]  k=4
+      X[6:7]=L  Y[4:4]=-:  vacío
+      X[7:8]=O  Y[4:8]=BOLA:  una letra 'O' -> la agrega
+Hirschberg: PARAO  largo 5  subsecuencia de X: True  de Y: True
+tabla completa (§8): PARAL  L(n, m) = 5
+celdas calculadas: 120  nm = 64  2nm = 128
+todas las subsecuencias comunes más largas: ['PARAL', 'PARAO']

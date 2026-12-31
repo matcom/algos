@@ -1,0 +1,11 @@
+instancia: [(2, 10), (0, 2), (1, 3), (3, 5), (3, 6), (6, 8), (5, 13), (6, 9), (9, 11), (9, 12), (7, 10), (11, 14)]
+goloso: ['I2(0, 2)', 'I4(3, 5)', 'I6(6, 8)', 'I9(9, 11)', 'I12(11, 14)']  tamaño 5   óptimo (fuerza bruta): 5
+óptimo O del ejemplo: ['I3(1, 3)', 'I5(3, 6)', 'I8(6, 9)', 'I9(9, 11)', 'I12(11, 14)']
+   ['I3', 'I5', 'I8', 'I9', 'I12']  medida = 3 
+   ['I2', 'I5', 'I8', 'I9', 'I12']  medida = 2 (cambió la posición 1)
+   ['I2', 'I4', 'I8', 'I9', 'I12']  medida = 1 (cambió la posición 2)
+   ['I2', 'I4', 'I6', 'I9', 'I12']  medida = 0 (cambió la posición 3)
+instancias al azar: 3000; goloso = óptimo en todas; intercambios comprobados: 2030
+  regla 'el que empieza primero': por debajo del óptimo en 461 de 3000
+  regla 'el más corto': por debajo del óptimo en 77 de 3000
+  regla 'el que termina primero': por debajo del óptimo en 0 de 3000

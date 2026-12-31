@@ -1,0 +1,20 @@
+quicksort, n = 200: T = 2(n+1)H_n - 4n = 1563.0, media medida 1564.0, máximo 2279 = 1.46 T
+  B con presupuesto 2T = 3126: 'no sé' en 0 de 20000 (Markov permite hasta la mitad)
+  Pr[X > 1.1 T] medido 0.1101   Markov 0.909
+  Pr[X > 1.25 T] medido 0.0074   Markov 0.800
+  Pr[X > 1.5 T] medido 0.0000   Markov 0.667
+  Pr[X > 2 T] medido 0.0000   Markov 0.500
+
+búsqueda al azar (10 de 100 marcadas): T = 10, Pr[X > 2T] = 0.9^20 = 0.1216
+  k = 1: 'no sé' con monedas nuevas 0.12136 (exacto 1.22e-01), con las mismas monedas 0.1236, cota 2^-k = 0.5000
+  k = 2: 'no sé' con monedas nuevas 0.01488 (exacto 1.48e-02), con las mismas monedas 0.1199, cota 2^-k = 0.2500
+  k = 3: 'no sé' con monedas nuevas 0.00176 (exacto 1.80e-03), con las mismas monedas 0.1222, cota 2^-k = 0.1250
+  k = 4: 'no sé' con monedas nuevas 0.00024 (exacto 2.18e-04), con las mismas monedas 0.1191, cota 2^-k = 0.0625
+  k = 5: 'no sé' con monedas nuevas 0.00002 (exacto 2.66e-05), con las mismas monedas 0.1242, cota 2^-k = 0.0312
+  k = 6: 'no sé' con monedas nuevas 0.00000 (exacto 3.23e-06), con las mismas monedas 0.1199, cota 2^-k = 0.0156
+
+juguete con T = 10: media medida 10.013, 'no sé' con presupuesto 2T: 0.4510 (exacto q = (T-1)/(2T) = 0.45)
+  k = 1: 'no sé' 0.4518, exacto q^k = 0.4500, cota 2^-k = 0.5000
+  k = 2: 'no sé' 0.2013, exacto q^k = 0.2025, cota 2^-k = 0.2500
+  k = 3: 'no sé' 0.0901, exacto q^k = 0.0911, cota 2^-k = 0.1250
+  k = 4: 'no sé' 0.0406, exacto q^k = 0.0410, cota 2^-k = 0.0625

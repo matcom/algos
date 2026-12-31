@@ -1,0 +1,24 @@
+Las maneras de elegir los pivotes con n = 3:
+  pivotes z1, z2      prob  1/6  comparaciones 3
+  pivotes z1, z3      prob  1/6  comparaciones 3
+  pivotes z2          prob  1/3  comparaciones 2
+  pivotes z3, z1      prob  1/6  comparaciones 3
+  pivotes z3, z2      prob  1/6  comparaciones 3
+número de maneras: 5
+Pr[C = 2] = 1/3, Pr[C = 3] = 2/3
+E[C] exacto = 8/3 = 2.6667
+2(n+1)H_n - 4n con n = 3: 8 * 11/6 - 12 = 8/3
+  Pr[z1 y z2 se comparan] = 1  (2/(j-i+1) = 1)
+  Pr[z2 y z3 se comparan] = 1  (2/(j-i+1) = 1)
+  Pr[z1 y z3 se comparan] = 2/3  (2/(j-i+1) = 2/3)
+
+n, maneras, E[C] por enumeración, fórmula de la §5, 2 n ln n
+  1      1           0 =  0.0000           0    0.000
+  2      2           1 =  1.0000           1    2.773
+  3      5         8/3 =  2.6667         8/3    6.592
+  4     14        29/6 =  4.8333        29/6   11.090
+  5     42        37/5 =  7.4000        37/5   16.094
+  6    132      103/10 = 10.3000      103/10   21.501
+  7    429      472/35 = 13.4857      472/35   27.243
+
+simulación del código de la §2 (100 000 corridas sobre [3, 1, 2]): media 2.6681, fracción con 3 comparaciones 0.6682

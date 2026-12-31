@@ -1,0 +1,26 @@
+a = [2, 3, 1, 4, 2]  P = [0, 2, 5, 6, 10, 12]
+  D_1 = ['-', 4, 25, 36, 100, 144]   opt = [None, 0, 0, 0, 0, 0]
+  D_2 = ['-', '-', 13, 20, 50, 72]   opt = [None, None, 1, 1, 2, 3]
+  D_3 = ['-', '-', '-', 14, 36, 54]   opt = [None, None, None, 2, 3, 4]
+  D_2(2) = min[j=1: 4+9=13] = 13  opt 1
+  D_2(3) = min[j=1: 4+16=20, j=2: 25+1=26] = 20  opt 1
+  D_2(4) = min[j=1: 4+64=68, j=2: 25+25=50, j=3: 36+16=52] = 50  opt 2
+  D_2(5) = min[j=1: 4+100=104, j=2: 25+49=74, j=3: 36+36=72, j=4: 100+4=104] = 72  opt 3
+  D_3(3) = min[j=2: 13+1=14] = 14  opt 2
+  D_3(4) = min[j=2: 13+25=38, j=3: 20+16=36] = 36  opt 3
+  D_3(5) = min[j=2: 13+49=62, j=3: 20+36=56, j=4: 50+4=54] = 54  opt 4
+  fuerza bruta t=3: 54  t=2: 72
+cuadrática = fuerza bruta en 600 de 600;  dyv = cuadrática (todas las celdas) en 600 de 600
+no negativos: cuadrilátero en 1000 de 1000, corte monótono en 1000 de 1000
+con negativos: cuadrilátero en 118 de 1000, corte monótono (t=2) en 689 de 1000
+  ejemplo: [5, -1, 4, 4]  opt_2 = [1, 2, 1]
+  P = [0, 5, 4, 8, 12]  C(1,3)+C(2,4) = 73  C(1,4)+C(2,3) = 65
+n=   64  t=8  cuadrática     12824  dyv    2329  cota    6272  dyv/((t-1) n log2 n) 0.866
+n=  128  t=8  cuadrática     54264  dyv    5728  cota   14336  dyv/((t-1) n log2 n) 0.913
+n=  256  t=8  cuadrática    223160  dyv   13455  cota   32256  dyv/((t-1) n log2 n) 0.939
+n=  512  t=8  cuadrática    905016  dyv   30760  cota   71680  dyv/((t-1) n log2 n) 0.954
+n= 1024  t=8  cuadrática   3644984  dyv   69165  cota  157696  dyv/((t-1) n log2 n) 0.965
+n= 2048  t=8  cuadrática  14629944  dyv  152876  cota  344064  dyv/((t-1) n log2 n) 0.969
+n= 4096  t=8  cuadrática  58619960  dyv  334405  cota  745472  dyv/((t-1) n log2 n) 0.972
+figura 1: fronteras [0, 3, 6, 9, 10]
+figura 2: candidatos por nivel [15, 23, 29, 34, 43]  (cota por nivel n + llamadas)

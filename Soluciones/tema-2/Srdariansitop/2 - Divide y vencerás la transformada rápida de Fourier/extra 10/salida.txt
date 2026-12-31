@@ -1,0 +1,26 @@
+r = (1, 2, 3, 4):
+   (x-1)(x-2) = [2, -3, 1]  (x-3)(x-4) = [12, -7, 1]
+   producto = [24, -50, 35, -10, 1]  (constante primero)
+r = 1..8: hijos [24, -50, 35, -10, 1] [1680, -1066, 251, -26, 1]
+   raíz [40320, -109584, 118124, -67284, 22449, -4536, 546, -36, 1]
+árbol de productos == secuencial (en Z_P) para n = 1 a 69, 100, 257, 500
+con raíces enteras en [-5, 5] y n <= 12, los coeficientes coinciden con los enteros exactos
+
+mariposas del árbol (n potencia de 2) contra B(n) = (3/2) n k (k + 3), k = log2 n:
+   n = 2^1: 12 = B(n); B/(n log2 n) = 6.00; B/(n log2² n) = 6.000
+   n = 2^2: 60 = B(n); B/(n log2 n) = 7.50; B/(n log2² n) = 3.750
+   n = 2^3: 216 = B(n); B/(n log2 n) = 9.00; B/(n log2² n) = 3.000
+   n = 2^10: 199,680 = B(n); B/(n log2 n) = 19.50; B/(n log2² n) = 1.950
+   n = 2^14: 5,849,088 = B(n); B/(n log2 n) = 25.50; B/(n log2² n) = 1.821
+por nivel con n = 1024 (nivel j, nodos de tamaño n/2^j): [33792, 30720, 27648, 24576, 21504, 18432, 15360, 12288, 9216, 6144]
+   = 3n(log2 n - j + 1): baja de a 3n por nivel, no a la mitad
+
+tiempos (Python puro):
+   n = 64: árbol 0.005 s (5,184 mariposas), secuencial 0.001 s (2,080 pasos = n(n+1)/2)
+   n = 128: árbol 0.012 s (13,440 mariposas), secuencial 0.005 s (8,256 pasos = n(n+1)/2)
+   n = 256: árbol 0.026 s (33,792 mariposas), secuencial 0.011 s (32,896 pasos = n(n+1)/2)
+   n = 512: árbol 0.070 s (82,944 mariposas), secuencial 0.051 s (131,328 pasos = n(n+1)/2)
+   n = 1024: árbol 0.149 s (199,680 mariposas), secuencial 0.181 s (524,800 pasos = n(n+1)/2)
+   n = 2048: árbol 0.307 s (473,088 mariposas), secuencial 0.879 s (2,098,176 pasos = n(n+1)/2)
+   n = 4096: árbol 0.894 s (1,105,920 mariposas), secuencial 3.779 s (8,390,656 pasos = n(n+1)/2)
+   n = 8192: árbol 1.896 s (2,555,904 mariposas), secuencial 16.113 s (33,558,528 pasos = n(n+1)/2)

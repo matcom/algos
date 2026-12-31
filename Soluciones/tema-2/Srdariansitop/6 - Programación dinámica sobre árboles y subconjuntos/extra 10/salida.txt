@@ -1,0 +1,34 @@
+held_karp_capas coincide con held_karp y la fuerza bruta para n = 2..8
+proceso vacío: 16.6 MiB
+tabla  n = 12:    0.02 s  pico      0.3 MiB  predicción     0.2 MiB  (0.432 µs por transición)
+tabla  n = 13:    0.06 s  pico      0.6 MiB  predicción     0.4 MiB  (0.425 µs por transición)
+tabla  n = 14:    0.13 s  pico      1.5 MiB  predicción     0.9 MiB  (0.416 µs por transición)
+tabla  n = 15:    0.33 s  pico      3.1 MiB  predicción     1.9 MiB  (0.440 µs por transición)
+tabla  n = 16:    0.70 s  pico      6.5 MiB  predicción     4.0 MiB  (0.408 µs por transición)
+tabla  n = 17:    1.74 s  pico     13.9 MiB  predicción     8.5 MiB  (0.443 µs por transición)
+tabla  n = 18:    3.65 s  pico     28.2 MiB  predicción    18.0 MiB  (0.410 µs por transición)
+tabla  n = 19:    8.93 s  pico     59.3 MiB  predicción    38.0 MiB  (0.445 µs por transición)
+tabla  n = 20:   18.85 s  pico    120.5 MiB  predicción    80.0 MiB  (0.421 µs por transición)
+tabla  n = 21:   41.64 s  pico    250.3 MiB  predicción   168.0 MiB  (0.418 µs por transición)
+tabla  n = 22:   94.88 s  pico    500.8 MiB  predicción   352.0 MiB  (0.431 µs por transición)
+mayor n bajo un minuto: 21 (41.6 s)
+  memoria medida 250 MiB; la tabla tiene 22020096 números, 168 MiB a 8 bytes; medida / predicción = 1.5; 12 bytes por número
+segundos por transición en n = 21: 418 ns; compilado ×100: 4.2 ns
+memoria de la máquina: 15.7 GiB
+  compilado, n = 25:      9.7 s, tabla   3.12 GiB
+  compilado, n = 26:     21.0 s, tabla   6.50 GiB
+  compilado, n = 27:     45.6 s, tabla  13.50 GiB
+  compilado, n = 28:     98.5 s, tabla  28.00 GiB
+primer n que pasa de un minuto: 28; primer n cuya tabla no cabe en la RAM: 28
+capas  n = 12:    0.02 s  pico      0.2 MiB  (tabla: 0.02 s, 0.3 MiB)
+capas  n = 13:    0.04 s  pico      0.1 MiB  (tabla: 0.06 s, 0.6 MiB)
+capas  n = 14:    0.09 s  pico      0.8 MiB  (tabla: 0.13 s, 1.5 MiB)
+capas  n = 15:    0.22 s  pico      1.8 MiB  (tabla: 0.33 s, 3.1 MiB)
+capas  n = 16:    0.46 s  pico      3.1 MiB  (tabla: 0.70 s, 6.5 MiB)
+capas  n = 17:    1.16 s  pico      7.4 MiB  (tabla: 1.74 s, 13.9 MiB)
+capas  n = 18:    2.58 s  pico     14.2 MiB  (tabla: 3.65 s, 28.2 MiB)
+capas  n = 19:    5.66 s  pico     28.7 MiB  (tabla: 8.93 s, 59.3 MiB)
+capas  n = 20:   12.45 s  pico     56.5 MiB  (tabla: 18.85 s, 120.5 MiB)
+capas  n = 21:   28.73 s  pico    109.4 MiB  (tabla: 41.64 s, 250.3 MiB)
+en n = 21: por capas 28.7 s y 109 MiB, contra 41.6 s y 250 MiB; memoria / 2.3
+filas de n números a la vez en n = 21: tabla 1048576, por capas 352716 (las dos capas centrales); razón 3.0

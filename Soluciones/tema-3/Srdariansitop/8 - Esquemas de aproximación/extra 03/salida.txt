@@ -1,0 +1,12 @@
+eps = 1   : 500 instancias, L <= OPT <= 2L siempre (OPT/L entre 1.000 y 1.466); peor razón 0.5260, cota 0.00
+eps = 1/2 : 500 instancias, L <= OPT <= 2L siempre (OPT/L entre 1.000 y 1.524); peor razón 0.8413, cota 0.50
+eps = 1/4 : 500 instancias, L <= OPT <= 2L siempre (OPT/L entre 1.000 y 1.671); peor razón 0.9304, cota 0.75
+eps = 1/10: 500 instancias, L <= OPT <= 2L siempre (OPT/L entre 1.000 y 1.696); peor razón 0.9632, cota 0.90
+tabla truncada en 2n/eps contra tabla completa con los mismos v': mismo valor redondeado en 500 de 500
+n =  10, eps = 1/4: capítulo     2160 celdas (valor 4140146); rápido    810 celdas (valor 4140146); cociente 2.7
+n =  20, eps = 1/4: capítulo    18620 celdas (valor 8549741); rápido   3220 celdas (valor 8544809); cociente 5.8
+n =  40, eps = 1/4: capítulo   127000 celdas (valor 16053757); rápido  12840 celdas (valor 16053757); cociente 9.9
+n =  80, eps = 1/4: capítulo  1029200 celdas (valor 33270371); rápido  51280 celdas (valor 33270371); cociente 20.1
+n = 160, eps = 1/4: capítulo  8882880 celdas (valor 69961452); rápido 204960 celdas (valor 69745948); cociente 43.3
+sin vmax: p = [1, 1000], v = [2, 1000], W = 1000: G = 2, OPT = 1000 = 500 G; sin vmax L = 2, devuelve 2 (razón 0.002); con vmax L = 1000, devuelve 1000
+  sin vmax: mu = eps G / n = 1/2, v' del objeto grande = 2000 > X = 2n/eps = 8: queda fuera de la tabla
