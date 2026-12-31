@@ -1,0 +1,13 @@
+== calles de doble sentido ==
+  pares con t(u,v) != t(v,u): 0 de 1770; ternas que violan t(a,c) <= t(a,b) + t(b,c): 0
+  (a) a <= 10 min: goloso 6 bases, óptimo 5 bases (H_60 = 4.68); radio doble: 3 bases con peor tiempo 18
+  (b) 6 bases: más lejano peor tiempo 11 min, óptimo 9 min, razón 11/9 (1.22)
+== 40 % de las cuadras de un solo sentido (t medido base -> policlínica) ==
+  pares con t(u,v) != t(v,u): 1465 de 1770; ternas que violan t(a,c) <= t(a,b) + t(b,c): 0
+  (a) a <= 10 min: goloso 7 bases, óptimo 6 bases (H_60 = 4.68); radio doble: 4 bases con peor tiempo 17
+  (b) 6 bases: más lejano peor tiempo 12 min, óptimo 10 min, razón 6/5 (1.20)
+  simetrizada max(t(u,v), t(v,u)): asimetrías y violaciones triangulares (0, 0); más lejano sobre ella: peor tiempo real (base -> policlínica) 12 min, 14 en la simetrizada (<= 2 x 12 = 24); óptimo real 10
+12 ciudades más (25 policlínicas, k = 4): peor razón del más lejano 1.56 con doble sentido, 1.92 con 60 % de sentido único
+Red dirigida a, b, c con L = 5: tiempos [[0, 5, 6], [1, 0, 1], [6, 5, 0]]; triangulares violadas 0; el más lejano elige ['a'], peor tiempo 6; óptimo 1 (base b); razón 6
+Red dirigida a, b, c con L = 20: tiempos [[0, 20, 21], [1, 0, 1], [21, 20, 0]]; triangulares violadas 0; el más lejano elige ['a'], peor tiempo 21; óptimo 1 (base b); razón 21
+Red dirigida a, b, c con L = 100: tiempos [[0, 100, 101], [1, 0, 1], [101, 100, 0]]; triangulares violadas 0; el más lejano elige ['a'], peor tiempo 101; óptimo 1 (base b); razón 101
