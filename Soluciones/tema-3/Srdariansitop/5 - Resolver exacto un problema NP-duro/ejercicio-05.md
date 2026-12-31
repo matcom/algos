@@ -6,9 +6,9 @@
 
 ## Modelo
 
-**Convenciones.** $G = (V, E)$ es un grafo simple con $n$ vértices, $N(v)$ son los vecinos de $v$ y $N[v] = N(v) \cup \{v\}$. $\alpha(G)$ es el tamaño de un conjunto independiente máximo. `independiente_max` (§10) toma un vértice $v$ de grado máximo. Si su grado es $\le 2$, resuelve caminos y ciclos con el lema 5. Si no, ramifica con el lema 6:
+**Convenciones.** $G = (V, E)$ es un grafo simple con $n$ vértices, $N(v)$ son los vecinos de $v$ y $N[v] = N(v) \cup \{v\}$. $I(G)$ es el tamaño de un conjunto independiente máximo, como en el lema 6. `independiente_max` (§10) toma un vértice $v$ de grado máximo. Si su grado es $\le 2$, resuelve caminos y ciclos con el lema 5. Si no, ramifica con el lema 6:
 
-$$\alpha(G) = \max\bigl(\alpha(G - v),\ 1 + \alpha(G - N[v])\bigr).$$
+$$I(G) = \max\bigl(I(G - v),\ 1 + I(G - N[v])\bigr).$$
 
 Con grado máximo $\ge 3$, la rama "sin $v$" quita 1 vértice y la rama "con $v$" quita al menos 4. Ese es el vector $(1, 4)$ del teorema 7, con base $\approx 1.3803$.
 
@@ -16,20 +16,20 @@ Las reglas nuevas se usan solo cuando el grado máximo es $\ge 3$. Con grado má
 
 ## (a) Un vértice de grado 0 o 1 está en algún máximo
 
-**Lema 1.** Si $\deg(v) \le 1$, existe un conjunto independiente máximo que contiene a $v$. Por tanto $\alpha(G) = 1 + \alpha(G - N[v])$, y se puede meter $v$ sin ramificar.
+**Lema 1.** Si $\deg(v) \le 1$, existe un conjunto independiente máximo que contiene a $v$. Por tanto $I(G) = 1 + I(G - N[v])$, y se puede meter $v$ sin ramificar.
 
 **Demostración.** Sea $I$ un independiente máximo. Si $v \in I$, ya está. Si no:
 
 1. *$\deg(v) = 0$.* $I \cup \{v\}$ es independiente y tiene un elemento más que $I$, lo que contradice que $I$ sea máximo. Este caso no ocurre.
 2. *$\deg(v) = 1$, con $N(v) = \{u\}$.* Si $u \notin I$, $I \cup \{v\}$ es independiente y mayor, lo que es una contradicción. Luego $u \in I$. Sea $I' = (I \setminus \{u\}) \cup \{v\}$. El único vecino de $v$ es $u$, que ya no está, así que $I'$ es independiente, tiene $|I'| = |I|$ y contiene a $v$.
 
-Para la fórmula: si $I$ es un máximo con $v \in I$, entonces $I \setminus \{v\}$ es independiente en $G - N[v]$, y $\alpha(G) \le 1 + \alpha(G - N[v])$. A la inversa, un independiente de $G - N[v]$ más $v$ es independiente en $G$, y $\alpha(G) \ge 1 + \alpha(G - N[v])$. $\square$
+Para la fórmula: si $I$ es un máximo con $v \in I$, entonces $I \setminus \{v\}$ es independiente en $G - N[v]$, y $I(G) \le 1 + I(G - N[v])$. A la inversa, un independiente de $G - N[v]$ más $v$ es independiente en $G$, y $I(G) \ge 1 + I(G - N[v])$. $\square$
 
 ## (b) Un vértice de grado 2
 
 Sea $\deg(v) = 2$ con $N(v) = \{u, w\}$.
 
-**Lema 2.** Si $u$ y $w$ son adyacentes, existe un máximo que contiene a $v$, y $\alpha(G) = 1 + \alpha(G - N[v])$.
+**Lema 2.** Si $u$ y $w$ son adyacentes, existe un máximo que contiene a $v$, y $I(G) = 1 + I(G - N[v])$.
 
 **Demostración.** Sea $I$ un máximo con $v \notin I$. Como $uw \in E$, a lo sumo uno de $u$ y $w$ está en $I$.
 
@@ -40,14 +40,14 @@ La fórmula sale como en el lema 1. $\square$
 
 **Lema 3.** Si $u$ y $w$ no son adyacentes, existe un máximo que contiene a $v$, o uno que contiene a $u$ y a $w$ a la vez. Por tanto
 
-$$\alpha(G) = \max\bigl(1 + \alpha(G - N[v]),\ 2 + \alpha(G - N[u] - N[w])\bigr).$$
+$$I(G) = \max\bigl(1 + I(G - N[v]),\ 2 + I(G - N[u] - N[w])\bigr).$$
 
 **Demostración.** Sea $I$ un máximo. Si $v \in I$ o $\{u, w\} \subseteq I$, ya está. Si no, $v \notin I$ y a lo sumo uno de $u, w$ está en $I$.
 
 1. Si ninguno está, $I \cup \{v\}$ es independiente y mayor, lo que es una contradicción.
 2. Si está exactamente uno, digamos $u$, entonces $I' = (I \setminus \{u\}) \cup \{v\}$ es independiente, del mismo tamaño y contiene a $v$, por el mismo argumento que en el lema 2.
 
-*La fórmula.* Cada término es el tamaño de un independiente, así que $\alpha(G)$ es mayor o igual que los dos: $\{v\}$ más un independiente de $G - N[v]$, y $\{u, w\}$ (independiente porque $uw \notin E$) más un independiente de $G - N[u] - N[w]$. Recíprocamente, el máximo de la primera parte contiene a $v$, y entonces $\alpha(G) = 1 + \alpha(G - N[v])$, o contiene a $u$ y $w$, y entonces $\alpha(G) = 2 + \alpha(G - N[u] - N[w])$. $\square$
+*La fórmula.* Cada término es el tamaño de un independiente, así que $I(G)$ es mayor o igual que los dos: $\{v\}$ más un independiente de $G - N[v]$, y $\{u, w\}$ (independiente porque $uw \notin E$) más un independiente de $G - N[u] - N[w]$. Recíprocamente, el máximo de la primera parte contiene a $v$, y entonces $I(G) = 1 + I(G - N[v])$, o contiene a $u$ y $w$, y entonces $I(G) = 2 + I(G - N[u] - N[w])$. $\square$
 
 **La segunda rama hace falta.** En el camino $u - v - w$ el único máximo es $\{u, w\}$, y ningún máximo contiene a $v$. No se puede meter $v$ sin ramificar.
 

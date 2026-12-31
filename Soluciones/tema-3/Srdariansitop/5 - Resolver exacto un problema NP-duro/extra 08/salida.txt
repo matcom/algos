@@ -1,0 +1,21 @@
+Ejemplo: arista {u, v} con dos hojas en cada extremo. Independiente máximo de tamaño 4 : [['a1', 'a2', 'b1', 'b2']]
+  ¿algún independiente máximo contiene a u o a v? False
+Grafo sin aristas, n = 8, k = 3: el menor X tocado por todo independiente de tamaño k tiene 6 vértices (= n - k + 1)
+Ramificar en N[v] contra la fuerza bruta, 1500 grafos con n <= 10, k = 0..4: fallos = 0
+k | n | p | nodos ramificando en N[v] (peor de 5 instancias 'no') | C(n, k) | (Δ+1)^k del peor
+3 | 10 | 0.839 | 17 | 120 | 1000
+3 | 20 | 0.924 | 44 | 1140 | 8000
+3 | 30 | 0.950 | 65 | 4060 | 27000
+3 | 40 | 0.963 | 104 | 9880 | 64000
+3 | 50 | 0.971 | 124 | 19600 | 125000
+3 | 60 | 0.976 | 130 | 34220 | 216000
+4 | 10 | 0.635 | 23 | 210 | 6561
+4 | 20 | 0.783 | 74 | 4845 | 130321
+4 | 30 | 0.838 | 161 | 27405 | 614656
+4 | 40 | 0.867 | 247 | 91390 | 2313441
+4 | 50 | 0.886 | 326 | 230300 | 5308416
+4 | 60 | 0.900 | 385 | 487635 | 12960000
+Reducción (G, k) -> (G, n - k): el teorema 4 aplicado al resultado cuesta 2^(n-k)(n+m)
+  n = 30, k = 3: parámetro de vertex cover n - k = 27; 2^(n-k) = 1.34e+08; C(n, k) = 4.06e+03; 2^k = 8
+  n = 100, k = 5: parámetro de vertex cover n - k = 95; 2^(n-k) = 3.96e+28; C(n, k) = 7.53e+07; 2^k = 32
+  n = 1000, k = 5: parámetro de vertex cover n - k = 995; 2^(n-k) = 3.35e+299; C(n, k) = 8.25e+12; 2^k = 32

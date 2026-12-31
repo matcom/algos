@@ -1,0 +1,22 @@
+Ejemplo [3, 34, 4, 12, 5, 2] T = 9
+  A = sumas de [3, 34, 4] : [0, 3, 4, 7, 34, 37, 38, 41]
+  B = sumas de [12, 5, 2] : [0, 2, 5, 7, 12, 14, 17, 19]
+  i=0 (A=0)  j=7 (B=19)  suma 19 > T: j-1
+  i=0 (A=0)  j=6 (B=17)  suma 17 > T: j-1
+  i=0 (A=0)  j=5 (B=14)  suma 14 > T: j-1
+  i=0 (A=0)  j=4 (B=12)  suma 12 > T: j-1
+  i=0 (A=0)  j=3 (B=7)  suma 7 < T: i+1
+  i=1 (A=3)  j=3 (B=7)  suma 10 > T: j-1
+  i=1 (A=3)  j=2 (B=5)  suma 8 < T: i+1
+  i=2 (A=4)  j=2 (B=5)  suma 9 = T
+  subconjunto encontrado: [4, 5] suma 9
+3000 instancias con n <= 12 y enteros entre -20 y 30, las dos variantes contra la fuerza bruta: fallos = 0
+n | comparaciones ordenando | / (2^(n/2) n) | comparaciones mezclando | / 2^(n/2) | pasos de los punteros
+ 4 | 9 | 0.562 | 7 | 1.750 | 4
+ 8 | 90 | 0.703 | 48 | 3.000 | 16
+12 | 582 | 0.758 | 222 | 3.469 | 64
+16 | 3284 | 0.802 | 966 | 3.773 | 256
+20 | 17296 | 0.845 | 4004 | 3.910 | 1024
+24 | 81200 | 0.826 | 16105 | 3.932 | 4096
+28 | 402628 | 0.878 | 65332 | 3.988 | 16384
+32 | 1898027 | 0.905 | 261825 | 3.995 | 65536
