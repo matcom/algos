@@ -16,7 +16,7 @@ El 1 es la llamada actual, y los dos sumandos son sus dos ramas, que bajan la me
 
 Sea $f(x) = x^{-a} + x^{-b}$ para $x > 0$.
 
-**Lema 1.** La ecuación $f(x) = 1$ tiene exactamente una raíz $\beta > 1$, y $1 < \beta \le 2$.
+**Lema A.** La ecuación $f(x) = 1$ tiene exactamente una raíz $\beta > 1$, y $1 < \beta \le 2$.
 
 **Demostración.**
 
@@ -28,7 +28,7 @@ Sea $f(x) = x^{-a} + x^{-b}$ para $x > 0$.
 
 **Idea.** Se busca una cota de la forma $K\beta^n - 1$. El $-1$ absorbe la llamada actual, y $\beta^{-a} + \beta^{-b} = 1$ hace que las dos ramas sumen exactamente $K\beta^n$.
 
-**Teorema 2.** Con $K = c + 1$, $T(n) \le K\beta^n - 1$ para todo $n \ge 0$. En particular, $T(n) = O(\beta^n)$.
+**Teorema B.** Con $K = c + 1$, $T(n) \le K\beta^n - 1$ para todo $n \ge 0$. En particular, $T(n) = O(\beta^n)$.
 
 **Demostración.** Por inducción fuerte sobre $n$.
 
@@ -61,9 +61,9 @@ $$x^4 = x + 1, \qquad \beta_{(3,4)} \approx 1.220744.$$
 
 ## Comprobación con código
 
-`extra 04/generate.py` calcula $\beta$ por bisección en $[1, 2]$, donde el lema 1 garantiza una sola raíz: $1.324718$ para $(1, 5)$, $1.220744$ para $(3, 4)$ y $1.380278$ para $(1, 4)$, el mismo valor que imprime el capítulo. Comprueba la factorización de $x^5 - x^4 - 1$, y que los $\beta$ calculados cumplen $x^3 = x + 1$ y $x^4 = x + 1$ con error menor que $10^{-12}$. Después itera la recurrencia con igualdad, $C(n) = 1 + C(n - a) + C(n - b)$ con $C(n) = 1$ para $n < b$, hasta $n = 120$:
+`extra 04/generate.py` calcula $\beta$ por bisección en $[1, 2]$, donde el lema A garantiza una sola raíz: $1.324718$ para $(1, 5)$, $1.220744$ para $(3, 4)$ y $1.380278$ para $(1, 4)$, el mismo valor que imprime el capítulo. Comprueba la factorización de $x^5 - x^4 - 1$, y que los $\beta$ calculados cumplen $x^3 = x + 1$ y $x^4 = x + 1$ con error menor que $10^{-12}$. Después itera la recurrencia con igualdad, $C(n) = 1 + C(n - a) + C(n - b)$ con $C(n) = 1$ para $n < b$, hasta $n = 120$:
 
-- se cumple $C(n) \le 2\beta^n - 1$ (la cota del teorema 2 con $c = 1$) para todo $n \le 120$, con igualdad en $n = 0$;
+- se cumple $C(n) \le 2\beta^n - 1$ (la cota del teorema B con $c = 1$) para todo $n \le 120$, con igualdad en $n = 0$;
 - el cociente $C(120)/C(119)$ es $1.324718$, $1.220744$ y $1.380278$, es decir, $\beta$ con seis cifras.
 
 La comprobación respalda la demostración, pero no la sustituye.

@@ -36,7 +36,7 @@ horowitz_sahni(x1..xn, T):
     devolver NO
 ```
 
-**Lema 1 (dos punteros).** Si $A$ y $B$ están ordenados de forma no decreciente, el bucle responde SÍ si y solo si existen $i^*, j^*$ con $A[i^*] + B[j^*] = T$.
+**Lema A (dos punteros).** Si $A$ y $B$ están ordenados de forma no decreciente, el bucle responde SÍ si y solo si existen $i^*, j^*$ con $A[i^*] + B[j^*] = T$.
 
 **Demostración.** Si responde SÍ, encontró un par que suma $T$. Para la otra dirección, supongamos que existe un par solución $(i^*, j^*)$. Probamos el invariante:
 
@@ -80,16 +80,16 @@ sumas_ordenadas(x1..xh):
     devolver S
 ```
 
-**Lema 2.** `sumas_ordenadas` devuelve las $2^h$ sumas de $x_1, \dots, x_h$ ordenadas, con menos de $2^{h+1}$ comparaciones.
+**Lema B.** `sumas_ordenadas` devuelve las $2^h$ sumas de $x_1, \dots, x_h$ ordenadas, con menos de $2^{h+1}$ comparaciones.
 
 **Demostración.**
 
 1. *Correctitud*, por inducción en $i$. $S_0 = [0]$ es la lista de la suma vacía. Si $S_i$ tiene las sumas de los subconjuntos de $\{x_1, \dots, x_i\}$ ordenadas, entonces $S_i + x_{i+1}$ tiene, ordenadas, las de los subconjuntos que contienen a $x_{i+1}$: si $s \le s'$, entonces $s + x_{i+1} \le s' + x_{i+1}$, para cualquier signo de $x_{i+1}$. Cada subconjunto de $\{x_1, \dots, x_{i+1}\}$ contiene o no a $x_{i+1}$, así que la mezcla tiene exactamente las sumas de todos, y está ordenada porque mezclar dos listas ordenadas da una lista ordenada.
 2. *Costo.* Mezclar dos listas de largo $2^i$ cuesta a lo sumo $2^{i+1} - 1$ comparaciones. Sumando, $\sum_{i=0}^{h-1} (2^{i+1} - 1) < 2^{h+1}$. Construir $S_i + x_{i+1}$ cuesta $2^i$ sumas, y en total $2^h - 1$. $\square$
 
-**Teorema 3.** Con `sumas_ordenadas` en lugar de ordenar, el algoritmo de Horowitz y Sahni decide la suma de subconjuntos en tiempo $O(2^{n/2})$ y espacio $O(2^{n/2})$.
+**Teorema C.** Con `sumas_ordenadas` en lugar de ordenar, el algoritmo de Horowitz y Sahni decide la suma de subconjuntos en tiempo $O(2^{n/2})$ y espacio $O(2^{n/2})$.
 
-**Demostración.** Por el lema 2, las dos listas se obtienen ordenadas en $O(2^h + 2^{n-h}) = O(2^{n/2})$. Por el lema 1, los punteros deciden correctamente en $O(2^{n/2})$ más. Por la fidelidad del modelo, la respuesta es la de la suma de subconjuntos. $\blacksquare$
+**Demostración.** Por el lema B, las dos listas se obtienen ordenadas en $O(2^h + 2^{n-h}) = O(2^{n/2})$. Por el lema A, los punteros deciden correctamente en $O(2^{n/2})$ más. Por la fidelidad del modelo, la respuesta es la de la suma de subconjuntos. $\blacksquare$
 
 ## Comprobación con código
 

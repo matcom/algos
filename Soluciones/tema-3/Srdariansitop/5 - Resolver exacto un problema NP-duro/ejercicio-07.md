@@ -24,17 +24,17 @@ Lo único que cambia respecto al código del capítulo es el recorrido de la cot
 
 ## Sigue siendo exacta
 
-**Lema 1.** En todo nodo, $c$ es mayor o igual que el valor de cualquier forma 0-1 de completarlo.
+**Lema A.** En todo nodo, $c$ es mayor o igual que el valor de cualquier forma 0-1 de completarlo.
 
 **Demostración.** Sea $T \subseteq R_i$ con $\sum_T p \le \text{cap}$, una forma de completar el nodo, que vale $g + \sum_T v$. El indicador de $T$ es una solución fraccionaria factible sobre $R_i$ (lema 1 del capítulo), así que $\sum_T v \le F(R_i, \text{cap})$. Los objetos de `sufijo[i]` están ordenados por densidad, así que el lema 2 del capítulo dice que el goloso calcula exactamente $F(R_i, \text{cap})$. Luego $g + \sum_T v \le c$. $\square$
 
-**Teorema 2.** `mochila_bb_entrada` devuelve el valor óptimo.
+**Teorema B.** `mochila_bb_entrada` devuelve el valor óptimo.
 
-**Demostración.** Es la del teorema 3 del capítulo. El único paso que dependía del orden ahora lo cubre el lema 1.
+**Demostración.** Es la del teorema 3 del capítulo. El único paso que dependía del orden ahora lo cubre el lema A.
 
 1. Cada valor que guarda `mejor` es lo ganado en un nodo, es decir, el valor de una solución factible, porque la rama "tomar" solo se crea si el objeto cabe. Luego el resultado no supera el óptimo.
 2. Sea $S^*$ una solución óptima y considera su camino en el árbol: en el nivel $i$ toma la rama "tomar $i$" si $i \in S^*$ y "no tomar" si no. Ese camino existe en el árbol, porque cada objeto de $S^*$ cabe en lo que queda, ya que $S^*$ es factible. Si la búsqueda llega a la hoja de $S^*$, `mejor` alcanza el óptimo.
-3. Si no llega, algún nodo del camino se podó con $c \le \text{mejor}$ en ese momento. Por el lema 1, $c$ es al menos el valor de completar ese nodo con $S^* \cap R_i$, que es el óptimo. Luego `mejor` ya era al menos el óptimo, y nunca baja. $\blacksquare$
+3. Si no llega, algún nodo del camino se podó con $c \le \text{mejor}$ en ese momento. Por el lema A, $c$ es al menos el valor de completar ese nodo con $S^* \cap R_i$, que es el óptimo. Luego `mejor` ya era al menos el óptimo, y nunca baja. $\blacksquare$
 
 El orden en que se **deciden** los objetos no interviene en la demostración. Lo que importa es que la cota sea una cota superior demostrada. El orden de decisión solo cambia la forma del árbol, y con ella el número de nodos.
 

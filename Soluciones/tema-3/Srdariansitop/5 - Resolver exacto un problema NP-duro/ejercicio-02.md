@@ -26,7 +26,7 @@ En una hoja ($i = n$) el código toma $c = g$, que coincide con $g + F(n, \text{
 
 **Idea.** La cota de un hijo es el valor de una solución fraccionaria del padre con $x_i$ fijado en 1 o en 0. Fijar una variable solo puede empeorar el óptimo, nunca mejorarlo.
 
-**Teorema 1.** Si $(i, \text{cap}, g)$ es un nodo interno con cota $c$ y $c'$ es la cota de cualquiera de sus hijos, entonces $c' \le c$.
+**Teorema A.** Si $(i, \text{cap}, g)$ es un nodo interno con cota $c$ y $c'$ es la cota de cualquiera de sus hijos, entonces $c' \le c$.
 
 **Demostración.** Por (1), $c = g + F(i, \text{cap})$. Hay dos hijos posibles.
 
@@ -53,7 +53,7 @@ En los dos casos $c' \le c$. $\blacksquare$
 
 En ambos casos, sea $S$ el conjunto de objetos que el goloso metió enteros ($S = \{i, \dots, n-1\}$ en (a), y $S = \{i, \dots, j-1\}$ en (b)). Sea $D$ el conjunto de objetos tomados en el camino de la raíz al nodo, con $\sum_{D} p = W - \text{cap}$ y $\sum_{D} v = g$.
 
-**Teorema 2.** Si en el nodo $(i, \text{cap}, g)$ el goloso no parte ningún objeto, entonces:
+**Teorema B.** Si en el nodo $(i, \text{cap}, g)$ el goloso no parte ningún objeto, entonces:
 
 1. $D \cup S$ es una solución 0-1 factible de valor exactamente $c$, y
 2. ninguna solución 0-1 del subárbol del nodo vale más que $c$.
