@@ -1,0 +1,14 @@
+Orden por densidad (índices 1..5 del enunciado): [(3, 2, 14, 7.0), (4, 6, 15, 2.5), (1, 8, 9, 1.125), (2, 8, 8, 1.0), (5, 10, 6, 0.6)]
+id | prof | decisión | cap | ganado | cota | mejor | podado
+ 1 | 0 | raíz       | 17 |  0 | 39 | 0 | no
+ 2 | 1 | toma o3    | 15 | 14 | 39 | 14 | no
+ 3 | 2 | toma o4    |  9 | 29 | 39 | 29 | no
+ 4 | 3 | toma o1    |  1 | 38 | 39 | 38 | no
+ 5 | 4 | no toma o2 |  1 | 38 | 38.6 | 38 | no
+ 6 | 5 | no toma o5 |  1 | 38 | 38 | 38 | no
+ 7 | 3 | no toma o1 |  9 | 29 | 37.6 | 38 | sí
+ 8 | 2 | no toma o4 | 15 | 14 | 30 | 38 | sí
+ 9 | 1 | no toma o3 | 17 |  0 | 27 | 38 | sí
+mejor = 38  nodos visitados = 9  podados = 3  hojas (i = n) = 1
+fuerza bruta: óptimo = 38 con objetos [1, 3, 4]
+sin poda: nodos = 44
