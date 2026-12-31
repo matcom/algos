@@ -1,0 +1,23 @@
+(a) emparejamiento [(0, 1), (2, 3)], cubrimiento [0, 1, 2, 3], tamaño 4
+    con los 120 órdenes de las aristas, tamaños posibles: [4]
+(b) cover_k con k = 2: False, 7 nodos (cota 2^(k+1) - 1 = 7)
+      nodo 0: padre None, eligió raíz, k = 2, rama en (0, 1)
+      nodo 1: padre 0, eligió 0, k = 1, rama en (1, 2)
+      nodo 2: padre 1, eligió 1, k = 0, fin: no
+      nodo 3: padre 1, eligió 2, k = 0, fin: no
+      nodo 4: padre 0, eligió 1, k = 1, rama en (2, 3)
+      nodo 5: padre 4, eligió 2, k = 0, fin: no
+      nodo 6: padre 4, eligió 3, k = 0, fin: no
+(b) cover_k con k = 3: True, 5 nodos (cota 2^(k+1) - 1 = 15)
+      nodo 0: padre None, eligió raíz, k = 3, rama en (0, 1)
+      nodo 1: padre 0, eligió 0, k = 2, rama en (1, 2)
+      nodo 2: padre 1, eligió 1, k = 1, rama en (2, 3)
+      nodo 3: padre 2, eligió 2, k = 0, fin: no
+      nodo 4: padre 2, eligió 3, k = 0, fin: sí
+    cubrimiento mínimo: 3; hay 5 óptimos: [(0, 1, 3), (0, 2, 3), (0, 2, 4), (1, 2, 4), (1, 3, 4)]
+(c) relajación (simplex): valor 5/2, x = ['1/2', '1/2', '1/2', '1/2', '1/2']
+    enumeración: 12 vértices del poliedro, mínimo 5/2, alcanzado en [('1/2', '1/2', '1/2', '1/2', '1/2')]
+    suma de las 5 restricciones: 2 (x0+...+x4) >= 5, así que LP >= 5/2
+    redondeo x_v >= 1/2: [0, 1, 2, 3, 4], tamaño 5; 2 LP = 5
+(d) V - (0, 1, 3) = [2, 4], independiente: True; independiente máximo por fuerza bruta: 2
+tabla: emparejamiento 4 (razón 4/3), redondeo 5 (razón 5/3), cover_k decide 'sí' con k = 3 y 'no' con k = 2, óptimo 3, LP 5/2; independiente 2
