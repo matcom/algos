@@ -1,0 +1,15 @@
+azar         eps = 1/2: media 0.9987, peor 0.9582, óptimo exacto en 87 % (n de 6 a 12, 700 instancias); peor por n: 0.958 0.975 0.979 0.984 0.970 0.985 0.991
+azar         eps = 1/4: media 0.9996, peor 0.9689, óptimo exacto en 92 % (n de 6 a 12, 700 instancias); peor por n: 0.969 0.987 0.992 0.992 0.991 0.993 0.998
+azar         eps = 1/8: media 0.9999, peor 0.9930, óptimo exacto en 97 % (n de 6 a 12, 700 instancias); peor por n: 0.993 0.996 0.996 0.999 0.999 0.998 0.998
+casi iguales eps = 1/2: media 0.9986, peor 0.9903, óptimo exacto en 40 % (n de 6 a 12, 700 instancias); peor por n: 0.992 0.993 0.990 0.994 0.995 0.995 0.993
+casi iguales eps = 1/4: media 0.9988, peor 0.9867, óptimo exacto en 45 % (n de 6 a 12, 700 instancias); peor por n: 0.993 0.987 0.990 0.992 0.995 0.996 0.996
+casi iguales eps = 1/8: media 0.9996, peor 0.9938, óptimo exacto en 67 % (n de 6 a 12, 700 instancias); peor por n: 0.994 0.996 0.997 0.996 0.997 0.998 0.999
+cota fina q/(q+n-1), q = piso(n/eps): 3000 instancias al azar, violaciones 0
+n = 6, eps = 1/2: cota fina 12/17 = 0.7059; cota del teorema 1: 1/2
+búsqueda local (24 reinicios x 2500 pasos): mejor razón 9793/13873 = 0.7059; mediana de los reinicios 0.7780
+  entrada: pesos [9, 1, 15, 15, 7, 6], valores [816, 816, 816, 9793, 816, 816], W = 114 (caben 6); mu = 816.08
+  redondeados [0, 0, 0, 12, 0, 0]; FPTAS [4] valor 9793; óptimo 13873
+familia mu = 100: valores [1200, 299, 299, 299, 399, 399], W = 5: FPTAS [1] = 1200, óptimo 1695, razón 0.70796 (12/17 = 0.70588)
+familia mu = 1000: valores [12000, 2999, 2999, 2999, 3999, 3999], W = 5: FPTAS [1] = 12000, óptimo 16995, razón 0.70609 (12/17 = 0.70588)
+familia mu = 10000: valores [120000, 29999, 29999, 29999, 39999, 39999], W = 5: FPTAS [1] = 120000, óptimo 169995, razón 0.70590 (12/17 = 0.70588)
+familia mu = 1000000: valores [12000000, 2999999, 2999999, 2999999, 3999999, 3999999], W = 5: FPTAS [1] = 12000000, óptimo 16999995, razón 0.70588 (12/17 = 0.70588)
