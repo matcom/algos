@@ -1,0 +1,18 @@
+(a) 80 proyectos: costos hasta 9.87e+08, beneficios estimados hasta 1.60e+08, presupuesto W = 1.258e+10
+    tabla por capacidad: n (W + 1) = 1.01e+12 celdas; tabla por valores: n (sum v + 1) = 3.25e+11 celdas
+    FPTAS capítulo eps = 1/20 :  3259680 celdas, 0.47 s; beneficio estimado 2077299129 = 0.9984 de la cota fraccionaria (garantía 0.95)
+    FPTAS ej. 3    eps = 1/20 :   256080 celdas, 0.03 s; beneficio estimado 2076209979 = 0.9979 de la cota fraccionaria (garantía 0.95)
+    FPTAS ej. 3    eps = 1/100:  1280080 celdas, 0.18 s; beneficio estimado 2077299129 = 0.9984 de la cota fraccionaria (garantía 0.99)
+    cota fraccionaria (>= OPT estimado): 2080616267
+    beneficios reales (200 simulaciones, error <= 5 %): capítulo eps = 1/20: valor real / cota fraccionaria real: media 0.9975, mínimo 0.9933
+    beneficios reales (200 simulaciones, error <= 5 %): ej. 3 eps = 1/20: valor real / cota fraccionaria real: media 0.9969, mínimo 0.9927
+    beneficios reales (200 simulaciones, error <= 5 %): ej. 3 eps = 1/100: valor real / cota fraccionaria real: media 0.9975, mínimo 0.9933
+    garantía combinada (1 - eps)(0.95/1.05) con eps = 0: 0.9048
+    garantía combinada (1 - eps)(0.95/1.05) con eps = 1/100: 0.8957
+    garantía combinada (1 - eps)(0.95/1.05) con eps = 1/20: 0.8595
+(b) 90 contenedores en (250, 500), suma 30000 = 30 x 1000: FFD usa 33 camiones, 7 salen llenos
+    q =  5 camiones (instancia plantada, sí tiene solución): vuelta atrás la encuentra en 24271 nodos (0.02 s); FFD 6 camiones, 0 llenos
+    q =  8 camiones (instancia plantada, sí tiene solución): vuelta atrás se rinde (límite) en 200001 nodos (0.26 s); FFD 9 camiones, 3 llenos
+    q = 10 camiones (instancia plantada, sí tiene solución): vuelta atrás se rinde (límite) en 200001 nodos (0.29 s); FFD 11 camiones, 0 llenos
+    q = 12 camiones (instancia plantada, sí tiene solución): vuelta atrás se rinde (límite) en 200001 nodos (0.28 s); FFD 14 camiones, 1 llenos
+    q = 30 camiones (instancia plantada, sí tiene solución): vuelta atrás se rinde (límite) en 200001 nodos (0.78 s); FFD 35 camiones, 0 llenos
