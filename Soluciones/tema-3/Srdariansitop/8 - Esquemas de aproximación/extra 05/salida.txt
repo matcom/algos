@@ -1,0 +1,9 @@
+(a) 200 instancias de 3-PARTICIÓN (q de 2 a 4): '3-partición' == 'caben en q cajas de capacidad B' en 200; respuestas sí: 169
+    ejemplo del capítulo: 6,6,7,7,7,7 con B = 20 caben en 2 cajas: True
+(b) 500 instancias aleatorias: NF <= 2 ceil(S/C) - 1 <= 2 OPT - 1 siempre (violaciones 0); peor NF/OPT 1.750
+    familia ajustada C = 100, (50, 1) x  2: NF =   2 cajas, OPT =   2, NF/OPT = 1.000
+    familia ajustada C = 100, (50, 1) x  4: NF =   4 cajas, OPT =   3, NF/OPT = 1.333
+    familia ajustada C = 100, (50, 1) x  8: NF =   8 cajas, OPT =   5, NF/OPT = 1.600
+    familia ajustada C = 100, (50, 1) x 16: NF =  16 cajas, OPT =   9, NF/OPT = 1.778
+    familia ajustada C = 100, (50, 1) x 32: NF =  32 cajas, OPT =  17, NF/OPT = 1.882
+    familia ajustada C = 100, (50, 1) x 64: NF =  64 cajas, OPT =  33, NF/OPT = 1.939
