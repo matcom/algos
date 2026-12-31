@@ -1,0 +1,19 @@
+n = 5, vmax = 54, mu = eps vmax / n = 27/5 = 5.4
+v / mu: ['230/27 = 8.519', '250/27 = 9.259', '10 = 10.000', '80/9 = 8.889', '5/3 = 1.667']
+redondeados v': [8, 9, 10, 8, 1]
+tabla por valores (peso mínimo para valor redondeado exacto x; '-' = imposible), x = 0..36:
+     x:   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36
+obj 1:   0   -   -   -   -   -   -   -   7   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -
+obj 2:   0   -   -   -   -   -   -   -   7   1   -   -   -   -   -   -   -   8   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -
+obj 3:   0   -   -   -   -   -   -   -   7   1   8   -   -   -   -   -   -   8  15   9   -   -   -   -   -   -   -  16   -   -   -   -   -   -   -   -   -
+obj 4:   0   -   -   -   -   -   -   -   4   1   8   -   -   -   -   -  11   5  12   9   -   -   -   -   -  12  19  13   -   -   -   -   -   -   -  20   -
+obj 5:   0   4   -   -   -   -   -   -   4   1   5  12   -   -   -   -  11   5   9   9  13   -   -   -   -  12  16  13  17   -   -   -   -   -   -  20  24
+mayor x con peso <= 10: 19 (peso 9); conjunto [2, 3], valor real 104
+óptimo 107 con [2, 4, 5] (peso 9, redondeado 18); razón 104/107 = 0.9720; 1 - eps = 1/2
+cadena del teorema 1:
+  v(S)             =  104.00  >=  mu v'(S)         =  102.60   pierde   1.40
+  mu v'(S)         =  102.60  >=  mu v'(S*)        =   97.20   pierde   5.40
+  mu v'(S*)        =   97.20  >=  v(S*) - |S*| mu  =   90.80   pierde   6.40
+  v(S*) - |S*| mu  =   90.80  >=  OPT - n mu       =   80.00   pierde  10.80
+  OPT - n mu       =   80.00  >=  (1 - eps) OPT    =   53.50   pierde  26.50
+  pérdida total 50.50; la real del redondeo sobre S* es v(S*) - mu v'(S*) = 9.80 (cota |S*| mu = 16.20)
