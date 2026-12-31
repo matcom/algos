@@ -1,0 +1,18 @@
+(a) 200 trabajos, total 2310 min, el más largo 20 min
+  m =   4: LPT 578 min, cota inferior max(T/m, t_max) = 578, cociente <= 1.0000; garantía LPT 4/3 - 1/(3m) = 1.2500
+  m = 200: LPT 20 min, cota inferior max(T/m, t_max) = 20, cociente <= 1.0000; garantía LPT 4/3 - 1/(3m) = 1.3317
+  ptas_carga m = 4, eps = 1/4: k = 12 tareas largas, m^k = 10^7.2 combinaciones
+  ptas_carga m = 4, eps = 1/10: k = 36 tareas largas, m^k = 10^21.7 combinaciones
+  ptas_carga m = 200, eps = 1/4: k = 200 tareas largas, m^k = 10^460.2 combinaciones
+  ptas_carga m = 200, eps = 1/10: k = 200 tareas largas, m^k = 10^460.2 combinaciones
+  tabla exacta O(T^(m-1)) con m = 4: T^3 = 1.23e+10 entradas
+(b) un servidor, W = 480 min: tabla por capacidad 96000 celdas, óptimo 5088 (0.018 s); tabla por valores 2073000 celdas, óptimo 5088 (0.289 s), 72 trabajos; FPTAS eps = 1/10: 5088 = 1.0000 del óptimo (5.014 s)
+    los 200 trabajos piden 2310 min, 4.8 veces la capacidad de un servidor; con 4 servidores caben 1920 min, con 200 servidores 96000 min
+(c) TSP métrico (puntos al azar en el cuadrado de 10 x 10, distancia euclídea = minutos)
+  12 locales, instancia 0: Held-Karp 31.72 (0.02 s, 2^11 * 11^2 = 247808 pasos); doble árbol 35.48 = 1.119 OPT
+  12 locales, instancia 1: Held-Karp 32.15 (0.02 s, 2^11 * 11^2 = 247808 pasos); doble árbol 43.12 = 1.341 OPT
+  12 locales, instancia 2: Held-Karp 36.92 (0.02 s, 2^11 * 11^2 = 247808 pasos); doble árbol 45.11 = 1.222 OPT
+  12 locales, instancia 3: Held-Karp 24.03 (0.02 s, 2^11 * 11^2 = 247808 pasos); doble árbol 31.42 = 1.307 OPT
+  12 locales, instancia 4: Held-Karp 30.52 (0.02 s, 2^11 * 11^2 = 247808 pasos); doble árbol 30.75 = 1.008 OPT
+  doble árbol / OPT en las 5: máx. 1.341 (garantía 2)
+  120 locales: árbol mínimo 217.9 <= OPT; doble árbol 333.7, a lo sumo 1.531 OPT; Held-Karp pediría 2^119 * 119^2 = 9.41e+39 pasos
