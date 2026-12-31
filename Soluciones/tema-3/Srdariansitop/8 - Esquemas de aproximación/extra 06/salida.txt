@@ -1,0 +1,12 @@
+tabla exacta: 200 instancias (m = 2, 3; n <= 9), coincide con carga_optima y la asignación reconstruida tiene ese makespan: fallos 0
+eps = 1   : 200 instancias con t_j <= 10^6: peor razón 1.3140 (cota 2.00), violaciones 0; T' <= mn/eps y estados <= (T'+1)^(m-1): violaciones 0
+eps = 1/2 : 200 instancias con t_j <= 10^6: peor razón 1.1384 (cota 1.50), violaciones 0; T' <= mn/eps y estados <= (T'+1)^(m-1): violaciones 0
+eps = 1/4 : 200 instancias con t_j <= 10^6: peor razón 1.0717 (cota 1.25), violaciones 0; T' <= mn/eps y estados <= (T'+1)^(m-1): violaciones 0
+eps = 1/10: 200 instancias con t_j <= 10^6: peor razón 1.0182 (cota 1.10), violaciones 0; T' <= mn/eps y estados <= (T'+1)^(m-1): violaciones 0
+n = 12, m = 2, t_j <= 10^6 (T = 3628743): tabla exacta 2048 estados máx. por capa, 0.003 s, makespan 1814786; FPTAS eps = 1/10: 96 estados, 0.000 s, makespan 1821344 (razón 1.00361)
+m = 2, n = 20: estados máx. por capa contra 1/eps: [(2, 36), (4, 74), (8, 153), (16, 302), (32, 602)]
+m = 3, n = 20: estados máx. por capa contra 1/eps: [(2, 1008), (4, 4250), (8, 16345), (16, 57721), (32, 221204)]
+m = 2, eps = 1/4: estados máx. por capa contra n: [(5, 11), (10, 33), (20, 72), (40, 151)]
+m = 3, eps = 1/4: estados máx. por capa contra n: [(5, 40), (10, 832), (20, 4182), (40, 17787)]
+m = 2: pendiente log-log de estados contra 1/eps entre 1/eps = 4 y 32: 1.01 (cota m - 1 = 1)
+m = 3: pendiente log-log de estados contra 1/eps entre 1/eps = 4 y 32: 1.90 (cota m - 1 = 2)
