@@ -1,0 +1,16 @@
+LPT, m = 3, tareas ordenadas [5, 5, 4, 4, 3, 3, 3]
+  tarea 1 (dur 5) -> M1 ; cargas [5, 0, 0]
+  tarea 2 (dur 5) -> M2 ; cargas [5, 5, 0]
+  tarea 3 (dur 4) -> M3 ; cargas [5, 5, 4]
+  tarea 4 (dur 4) -> M3 ; cargas [5, 5, 8]
+  tarea 5 (dur 3) -> M1 ; cargas [8, 5, 8]
+  tarea 6 (dur 3) -> M2 ; cargas [8, 8, 8]
+  tarea 7 (dur 3) -> M1 ; cargas [11, 8, 8]
+makespan LPT = 11 ; T = 27 ; T/m = 9 ; óptimo (oráculo) = 9
+razón = 11/9 ; 4/3 - 1/(3m) = 11/9
+Familia 2m-1, 2m-1, ..., m+1, m+1, m, m, m:
+  m = 2: 5 tareas, LPT 7, óptimo 6 (T/m = 6), razón 7/6, cota 7/6
+  m = 3: 7 tareas, LPT 11, óptimo 9 (T/m = 9), razón 11/9, cota 11/9
+  m = 4: 9 tareas, LPT 15, óptimo 12 (T/m = 12), razón 5/4, cota 5/4
+  m = 5: 11 tareas, LPT 19, óptimo 15 (T/m = 15), razón 19/15, cota 19/15
+  m = 6: 13 tareas, LPT 23, óptimo 18 (T/m = 18), razón 23/18, cota 23/18
