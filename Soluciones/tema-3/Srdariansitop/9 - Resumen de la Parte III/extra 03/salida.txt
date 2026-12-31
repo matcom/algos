@@ -1,0 +1,9 @@
+(a) 600 grafos al azar (n de 4 a 12): V - C no es independiente en 0
+(c) grafos con tau <= n/3: 300; |V - C| < alfa/2 en 0; peor razón 1/2 = 0.500
+    razón |V - C| / alfa en todos: mínima 0.000, media 0.589; veces que V - C es vacío: 36
+(b) n =  2, 1 aristas disjuntas: V - C = [] (tamaño 0), independiente máximo 1
+(b) n =  4, 2 aristas disjuntas: V - C = [] (tamaño 0), independiente máximo 2
+(b) n =  8, 4 aristas disjuntas: V - C = [] (tamaño 0), independiente máximo 4
+(b) n = 16, 8 aristas disjuntas: V - C = [] (tamaño 0), independiente máximo 8
+(b) n = 32, 16 aristas disjuntas: V - C = [] (tamaño 0), independiente máximo 16
+    ejemplo: n = 9, aristas [(0, 1), (2, 3), (4, 5), (0, 2)]: tau = 3, |V - C| = 3, alfa = 6, cota n - 2 tau = 3
