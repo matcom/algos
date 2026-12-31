@@ -1,0 +1,4 @@
+1500 sorteos (n de 2 a 8, a_i en 1..12), 614 reducidos: 441 con partición, 173 sin; 'OPT = 2 <=> hay partición' y 'sin partición => OPT >= 3' fallan en 0
+FFD en 5787 instancias 'sí' al azar: usa 3 cajas (razón 3/2) en 1866
+ejemplo más corto encontrado: [2, 3, 7, 7, 6, 5] -> tamaños ['2/15', '1/5', '7/15', '7/15', '2/5', '1/3']
+ejemplo 'no' de la prosa: [3, 3, 3, 1] -> cajas óptimas 3 ; partición: False
