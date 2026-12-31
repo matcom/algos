@@ -1,0 +1,9 @@
+1000 matrices simétricas al azar (pesos 1..100): k + 1 puntos a distancia >= r dos a dos en todas;
+  898 sin desigualdad triangular; el más lejano pasa de 2 OPT en 117
+Reducción desde conjunto dominante (d = 1 en aristas, D en no aristas):
+  D =   3: 203 con dominante (OPT = 1), 97 sin (OPT = D); fallos de 'OPT in {1, D}': 0; peor razón del más lejano en las 'sí': 3
+  D =  10: 194 con dominante (OPT = 1), 106 sin (OPT = D); fallos de 'OPT in {1, D}': 0; peor razón del más lejano en las 'sí': 10
+  D = 100: 197 con dominante (OPT = 1), 103 sin (OPT = D); fallos de 'OPT in {1, D}': 0; peor razón del más lejano en las 'sí': 100
+Camino a - b - c, k = 1, D = 3: el más lejano elige ['a'] con radio 3; óptimo 1 (centro b); razón 3
+Camino a - b - c, k = 1, D = 10: el más lejano elige ['a'] con radio 10; óptimo 1 (centro b); razón 10
+Camino a - b - c, k = 1, D = 100: el más lejano elige ['a'] con radio 100; óptimo 1 (centro b); razón 100
