@@ -1,0 +1,14 @@
+3-SAT -> suma, n = 3, k = 6 (18 literales): salida en decimal 99 símbolos, en unario 334111110 = 3.34e+08
+3-SAT -> suma, n = 4, k = 8 (24 literales): salida en decimal 168 símbolos, en unario 333411111110 = 3.33e+11
+3-SAT -> suma, n = 5, k = 10 (30 literales): salida en decimal 255 símbolos, en unario 333341111111110 = 3.33e+14
+3-SAT -> suma, n = 6, k = 12 (36 literales): salida en decimal 360 símbolos, en unario 333334111111111110 = 3.33e+17
+3-SAT -> suma, n = 7, k = 14 (42 literales): salida en decimal 483 símbolos, en unario 333333411111111111110 = 3.33e+20
+3-SAT -> suma, n = 8, k = 16 (48 literales): salida en decimal 624 símbolos, en unario 333333341111111111111110 = 3.33e+23
+3-PARTICIÓN -> makespan, q =  2: entrada unaria   300 símbolos, salida unaria   302
+3-PARTICIÓN -> makespan, q =  4: entrada unaria   500 símbolos, salida unaria   504
+3-PARTICIÓN -> makespan, q =  8: entrada unaria   900 símbolos, salida unaria   908
+3-PARTICIÓN -> makespan, q = 16: entrada unaria  1700 símbolos, salida unaria  1716
+3-PARTICIÓN -> makespan, q = 32: entrada unaria  3300 símbolos, salida unaria  3332
+suma de subconjuntos n = 10: largo unario 435, tabla 1170 pasos <= largo^2 = 189225
+suma de subconjuntos n = 20: largo unario 832, tabla 5005 pasos <= largo^2 = 692224
+suma de subconjuntos n = 40: largo unario 1344, tabla 17064 pasos <= largo^2 = 1806336
