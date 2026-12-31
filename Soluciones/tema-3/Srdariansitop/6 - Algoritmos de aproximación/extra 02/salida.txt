@@ -1,0 +1,19 @@
+(a) n aristas disjuntas
+  n = 1: 2 órdenes y orientaciones, tamaños devueltos [2], óptimo 1
+  n = 2: 8 órdenes y orientaciones, tamaños devueltos [4], óptimo 2
+  n = 3: 48 órdenes y orientaciones, tamaños devueltos [6], óptimo 3
+  n = 4: 384 órdenes y orientaciones, tamaños devueltos [8], óptimo 4
+  n = 5: 2000 órdenes al azar, tamaños [10], óptimo 5
+  n = 6: 2000 órdenes al azar, tamaños [12], óptimo 6
+  n = 7: 2000 órdenes al azar, tamaños [14], óptimo 7
+  n = 8: 2000 órdenes al azar, tamaños [16], óptimo 8
+  n = 9: 2000 órdenes al azar, tamaños [18], óptimo n (lema 1)
+  n = 10: 2000 órdenes al azar, tamaños [20], óptimo n (lema 1)
+(b) m(m-1) tareas de 1 y una de m al final
+  m = 2: cargas antes de la última [1, 1], Graham 3, óptimo 2, razón 3/2 = 2 - 1/m: True
+  m = 3: cargas antes de la última [2, 2, 2], Graham 5, óptimo 3, razón 5/3 = 2 - 1/m: True
+  m = 4: cargas antes de la última [3, 3, 3, 3], Graham 7, óptimo 4, razón 7/4 = 2 - 1/m: True
+  m = 5: cargas antes de la última [4, 4, 4, 4, 4], Graham 9, óptimo 5, razón 9/5 = 2 - 1/m: True
+  m = 6: cargas antes de la última [5, 5, 5, 5, 5, 5], Graham 11, óptimo 6, razón 11/6 = 2 - 1/m: True
+  m = 7: cargas antes de la última [6, 6, 6, 6, 6, 6, 6], Graham 13, óptimo 7, razón 13/7 = 2 - 1/m: True
+  m = 8: cargas antes de la última [7, 7, 7, 7, 7, 7, 7, 7], Graham 15, óptimo 8, razón 15/8 = 2 - 1/m: True
