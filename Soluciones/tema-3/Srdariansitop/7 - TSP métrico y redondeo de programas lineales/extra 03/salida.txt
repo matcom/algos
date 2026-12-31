@@ -1,0 +1,13 @@
+n =   5: estrella peso 4 (= Prim 4); orden de hojas [2, 4, 1, 3]; doble árbol 8 = 2n - 2; óptimo 5 (held_karp); razón 1.6000; doble árbol del capítulo (Prim, hijos por índice) 5
+n =   6: estrella peso 5 (= Prim 5); orden de hojas [2, 4, 1, 3, 5]; doble árbol 10 = 2n - 2; óptimo 6 (held_karp); razón 1.6667; doble árbol del capítulo (Prim, hijos por índice) 6
+n =   7: estrella peso 6 (= Prim 6); orden de hojas [2, 4, 6, 1, 3, 5]; doble árbol 12 = 2n - 2; óptimo 7 (held_karp); razón 1.7143; doble árbol del capítulo (Prim, hijos por índice) 7
+n =   8: estrella peso 7 (= Prim 7); orden de hojas [2, 4, 6, 1, 3, 5, 7]; doble árbol 14 = 2n - 2; óptimo 8 (held_karp); razón 1.7500; doble árbol del capítulo (Prim, hijos por índice) 8
+n =   9: estrella peso 8 (= Prim 8); orden de hojas [2, 4, 6, 8, 1, 3, 5, 7]; doble árbol 16 = 2n - 2; óptimo 9 (held_karp); razón 1.7778; doble árbol del capítulo (Prim, hijos por índice) 9
+n =  10: estrella peso 9 (= Prim 9); orden de hojas ...; doble árbol 18 = 2n - 2; óptimo 10 (held_karp); razón 1.8000; doble árbol del capítulo (Prim, hijos por índice) 10
+n =  11: estrella peso 10 (= Prim 10); orden de hojas ...; doble árbol 20 = 2n - 2; óptimo 11 (held_karp); razón 1.8182; doble árbol del capítulo (Prim, hijos por índice) 11
+n =  12: estrella peso 11 (= Prim 11); orden de hojas ...; doble árbol 22 = 2n - 2; óptimo 12 (held_karp); razón 1.8333; doble árbol del capítulo (Prim, hijos por índice) 12
+n =  13: estrella peso 12 (= Prim 12); orden de hojas ...; doble árbol 24 = 2n - 2; óptimo 13 (held_karp); razón 1.8462; doble árbol del capítulo (Prim, hijos por índice) 13
+n =  20: estrella peso 19 (= Prim 19); orden de hojas ...; doble árbol 38 = 2n - 2; óptimo 20 (prueba); razón 1.9000; doble árbol del capítulo (Prim, hijos por índice) 20
+n =  50: estrella peso 49 (= Prim 49); orden de hojas ...; doble árbol 98 = 2n - 2; óptimo 50 (prueba); razón 1.9600; doble árbol del capítulo (Prim, hijos por índice) 50
+n = 100: estrella peso 99 (= Prim 99); orden de hojas ...; doble árbol 198 = 2n - 2; óptimo 100 (prueba); razón 1.9800; doble árbol del capítulo (Prim, hijos por índice) 100
+n = 200: estrella peso 199 (= Prim 199); orden de hojas ...; doble árbol 398 = 2n - 2; óptimo 200 (prueba); razón 1.9900; doble árbol del capítulo (Prim, hijos por índice) 200
