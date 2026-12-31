@@ -1,0 +1,28 @@
+Distancias exactas:
+  ab = √29 = 5.3852
+  ac = √41 = 6.4031
+  ad = √20 = 4.4721
+  ae = √50 = 7.0711
+  af = √65 = 8.0623
+  bc = 2 = 2.0000
+  bd = √13 = 3.6056
+  be = √61 = 7.8102
+  bf = √52 = 7.2111
+  cd = 3 = 3.0000
+  ce = √45 = 6.7082
+  cf = √32 = 5.6569
+  de = √18 = 4.2426
+  df = √17 = 4.1231
+  ef = √5 = 2.2361
+Prim desde a:
+  candidatos a(-, 0.000), b(-, inf), c(-, inf), d(-, inf), e(-, inf), f(-, inf) -> agrega a
+  candidatos b(a, 5.385), c(a, 6.403), d(a, 4.472), e(a, 7.071), f(a, 8.062) -> agrega d por la arista ad
+  candidatos b(d, 3.606), c(d, 3.000), e(d, 4.243), f(d, 4.123) -> agrega c por la arista dc
+  candidatos b(c, 2.000), e(d, 4.243), f(d, 4.123) -> agrega b por la arista cb
+  candidatos e(d, 4.243), f(d, 4.123) -> agrega f por la arista df
+  candidatos e(f, 2.236) -> agrega e por la arista fe
+árbol: ad (√20), dc (3), cb (2), df (√17), fe (√5) ; peso 15.8313
+paseo: adcbcdfefda costo 31.6626
+preorden (recorrido): adcbfe ; tramos: ad √20, dc 3, cb 2, bf √52, fe √5, ea √50
+costo del doble árbol 25.9904 ; 2 w(T) = 31.6626 ; ahorro de los atajos 5.6722
+óptimo (held_karp) 23.8154, recorrido abcdfe ; razón doble árbol / óptimo 1.0913 ; cota 2 w(T)/OPT = 1.3295
