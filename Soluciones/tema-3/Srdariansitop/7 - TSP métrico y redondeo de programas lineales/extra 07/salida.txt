@@ -1,0 +1,11 @@
+K_2: LP = 1 (x del simplex = ['0', '1']), OPT = 1, OPT/LP = 1 = 2 - 2/n: True; redondeo toma 1 vértices
+K_3: LP = 3/2 (x del simplex = todos 1/2), OPT = 2, OPT/LP = 4/3 = 2 - 2/n: True; redondeo toma 3 vértices
+K_4: LP = 2 (x del simplex = todos 1/2), OPT = 3, OPT/LP = 3/2 = 2 - 2/n: True; redondeo toma 4 vértices
+K_5: LP = 5/2 (x del simplex = todos 1/2), OPT = 4, OPT/LP = 8/5 = 2 - 2/n: True; redondeo toma 5 vértices
+K_6: LP = 3 (x del simplex = todos 1/2), OPT = 5, OPT/LP = 5/3 = 2 - 2/n: True; redondeo toma 6 vértices
+K_7: LP = 7/2 (x del simplex = todos 1/2), OPT = 6, OPT/LP = 12/7 = 2 - 2/n: True; redondeo toma 7 vértices
+K_8: LP = 4 (x del simplex = todos 1/2), OPT = 7, OPT/LP = 7/4 = 2 - 2/n: True; redondeo toma 8 vértices
+K_9: LP = 9/2 (x del simplex = todos 1/2), OPT = 8, OPT/LP = 16/9 = 2 - 2/n: True; redondeo toma 9 vértices
+K_10: LP = 5 (x del simplex = todos 1/2), OPT = 9, OPT/LP = 9/5 = 2 - 2/n: True; redondeo toma 10 vértices
+K_11: LP = 11/2 (x del simplex = todos 1/2), OPT = 10, OPT/LP = 20/11 = 2 - 2/n: True; redondeo toma 11 vértices
+K_12: LP = 6 (x del simplex = todos 1/2), OPT = 11, OPT/LP = 11/6 = 2 - 2/n: True; redondeo toma 12 vértices
