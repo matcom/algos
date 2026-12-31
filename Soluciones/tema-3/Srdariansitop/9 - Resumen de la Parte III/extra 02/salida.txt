@@ -1,0 +1,23 @@
+independiente: 6 vértices, 8 aristas (6 de triángulos, 2 de conflicto), k = 2
+  aristas de conflicto: [('x1@C1', '¬x1@C2'), ('¬x3@C1', 'x3@C2')]
+  independientes de tamaño 2 con literales verdaderos bajo la asignación: 4: [['x2@C1', '¬x1@C2'], ['x2@C1', 'x2@C2'], ['¬x3@C1', '¬x1@C2'], ['¬x3@C1', 'x2@C2']]
+  independientes de tamaño 2 en total (todas las asignaciones): 7
+3-coloración: 21 vértices, 36 aristas (3 + 2n + 6m = 21, 3 + 3n + 12m = 36)
+  cláusula 1: entradas ['x1', 'x2', '¬x3'] = ['F', 'T', 'T'], 4 coloreos de los 6 internos; el primero: {'p1': 'T', 'q1': 'F', 'r1': 'B', 'p2': 'F', 'q2': 'B', 'r2': 'T'}
+  cláusula 2: entradas ['¬x1', 'x2', 'x3'] = ['T', 'T', 'F'], 2 coloreos de los 6 internos; el primero: {'p1': 'F', 'q1': 'B', 'r1': 'T', 'p2': 'F', 'q2': 'B', 'r2': 'T'}
+  coloreos del grafo completo con la paleta nombrada T, F, B y los literales según la asignación: 4 x 2 = 8
+  el coloreo armado (primer coloreo de cada gadget) respeta las 36 aristas: True
+suma de subconjuntos: 10 números de 5 dígitos, meta T = 11144
+  y1: 10010 = 10010
+  z1: 10001 = 10001
+  y2: 01011 = 1011
+  z2: 01000 = 1000
+  y3: 00101 = 101
+  z3: 00110 = 110
+  g1: 00010 = 10
+  h1: 00020 = 20
+  g2: 00001 = 1
+  h2: 00002 = 2
+  subconjuntos que suman T y codifican la asignación: 1: [['z1', 'y2', 'z3', 'h1', 'h2']]
+  literales verdaderos por cláusula t = [2, 2]; holguras 4 - t = [2, 2]
+  subconjuntos que suman T en total: 6; asignaciones que cumplen phi: 6
