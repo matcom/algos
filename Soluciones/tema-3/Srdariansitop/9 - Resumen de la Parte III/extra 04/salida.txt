@@ -1,0 +1,7 @@
+(a) 400 grafos (n de 4 a 12): los vértices elegidos por el goloso no son dominantes en 0
+    razón goloso/óptimo: máxima 1.500, media 1.030; veces > 1: 35
+    cota H_n violada en 0; cota H_(Delta+1) violada en 0
+    camino de 6 vértices: N[v] = [[0, 1], [0, 1, 2], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5]]; dominante óptimo (2, (1, 4))
+(b) 400 grafos, con k = gamma(G): el óptimo de k-center es 1; el más lejano devolvió radio 2 en 254 (sus k centros no dominan)
+    ejemplo: n = 5, aristas [(0, 4), (1, 4), (2, 3)]; gamma = 2, dominante óptimo (2, 4); el más lejano elige [0, 1], radio 2
+    cualquier conjunto de k >= 1 centros tiene radio <= 2 en esta métrica: la garantía 2 OPT = 2 se cumple sin hacer nada
