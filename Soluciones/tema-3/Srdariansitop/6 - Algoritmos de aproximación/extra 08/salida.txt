@@ -1,0 +1,17 @@
+Experimento de la §6 (Random(21), 2000 entradas, m de 2 a 4, duraciones 1..20):
+  m = 2: Graham peor 22/15 (1.467), LPT peor 9/8 (1.125)
+  m = 3: Graham peor 11/7 (1.571), LPT peor 17/15 (1.133)
+  m = 4: Graham peor 11/7 (1.571), LPT peor 37/33 (1.121)
+LPT, m = 2, 20000 evaluaciones por búsqueda (cota 7/6 = 1.1667):
+  al azar: razón máxima 61/53 (1.1509) en [25, 16, 28, 20, 17]; primera vez en la evaluación 9004
+  local:   razón máxima 22/19 (1.1579) en [28, 19, 18, 29, 20]; primera vez en la evaluación 12245
+  local + copiar: razón máxima 7/6 (1.1667) en [3, 3, 2, 2, 2]; primera vez en la evaluación 8956
+  mejor local LPT: entrada [28, 19, 18, 29, 20] -> máquinas [[29, 19, 18], [28, 20]], makespan 66, óptimo 57, razón 22/19
+  mejor local + copiar LPT: entrada [3, 3, 2, 2, 2] -> máquinas [[3, 2, 2], [3, 2]], makespan 7, óptimo 6, razón 7/6
+Graham, m = 2, 20000 evaluaciones por búsqueda (cota 3/2 = 1.5000):
+  al azar: razón máxima 3/2 (1.5000) en [9, 9, 18]; primera vez en la evaluación 15929
+  local:   razón máxima 3/2 (1.5000) en [6, 6, 12]; primera vez en la evaluación 125
+  local + copiar: razón máxima 3/2 (1.5000) en [8, 2, 5, 7, 6, 28]; primera vez en la evaluación 152
+  mejor local Graham: entrada [6, 6, 12] -> máquinas [[6, 12], [6]], makespan 18, óptimo 12, razón 3/2
+  mejor local + copiar Graham: entrada [8, 2, 5, 7, 6, 28] -> máquinas [[8, 6, 28], [2, 5, 7]], makespan 42, óptimo 28, razón 3/2
+Comparación con la §6 (m = 2): LPT 9/8 (1.125) frente a 7/6; Graham 22/15 (1.467) frente a 3/2
