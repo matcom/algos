@@ -1,0 +1,443 @@
+1
+00:00:00,499 --> 00:00:02,342
+Siete materias de la carrera:
+
+2
+00:00:02,342 --> 00:00:05,068
+Programación uno y dos, Discreta, Álgebra,
+
+3
+00:00:05,068 --> 00:00:07,279
+Estructuras de datos, Grafos y DAA.
+
+4
+00:00:07,279 --> 00:00:09,342
+Cada flecha es un prerrequisito.
+
+5
+00:00:09,583 --> 00:00:11,981
+¿En qué orden puedes cursarlas sin saltarte
+
+6
+00:00:11,981 --> 00:00:13,278
+ningún prerrequisito?
+
+7
+00:00:13,278 --> 00:00:15,158
+¿Hay uno solo? Guarda la pregunta;
+
+8
+00:00:15,158 --> 00:00:16,519
+la respondemos al final.
+
+9
+00:00:18,079 --> 00:00:19,903
+Lo haces cada mañana al vestirte.
+
+10
+00:00:19,903 --> 00:00:22,313
+Calcetines antes que zapatos, camisa antes
+
+11
+00:00:22,313 --> 00:00:24,463
+que chaqueta. Y lo que no depende de nada
+
+12
+00:00:24,463 --> 00:00:25,440
+puede ir primero.
+
+13
+00:00:27,059 --> 00:00:29,259
+Se llama ordenamiento topológico.
+
+14
+00:00:29,259 --> 00:00:31,898
+Hoy lo resolvemos con el algoritmo de Kahn.
+
+15
+00:00:33,409 --> 00:00:34,853
+Empecemos por el diseño.
+
+16
+00:00:37,689 --> 00:00:40,257
+El problema: en un grafo dirigido, ordenar
+
+17
+00:00:40,257 --> 00:00:42,824
+los vértices de modo que cada arista vaya de
+
+18
+00:00:42,824 --> 00:00:44,108
+izquierda a derecha.
+
+19
+00:00:44,108 --> 00:00:46,390
+Eso existe si y solo si el grafo no tiene
+
+20
+00:00:46,390 --> 00:00:46,890
+ciclos.
+
+21
+00:00:49,819 --> 00:00:52,150
+La idea de Kahn: para cada vértice, contar
+
+22
+00:00:52,150 --> 00:00:54,214
+las aristas que le llegan, su grado de
+
+23
+00:00:54,214 --> 00:00:56,611
+entrada. Lo llamamos entrada, y cuenta los
+
+24
+00:00:56,611 --> 00:00:58,276
+prerrequisitos pendientes.
+
+25
+00:00:58,276 --> 00:01:00,540
+Quien tiene entrada cero puede salir ya.
+
+26
+00:01:03,419 --> 00:01:06,559
+En pseudocódigo, con una cola, como en BFS.
+
+27
+00:01:06,803 --> 00:01:08,921
+Contamos las entradas, y a la cola van los
+
+28
+00:01:08,921 --> 00:01:10,228
+que tienen entrada cero.
+
+29
+00:01:10,469 --> 00:01:13,074
+Mientras haya alguien en la cola, lo sacamos
+
+30
+00:01:13,074 --> 00:01:14,482
+y lo agregamos al orden.
+
+31
+00:01:14,719 --> 00:01:17,043
+Cada sucesor pierde un prerrequisito
+
+32
+00:01:17,043 --> 00:01:19,657
+pendiente. Si llega a cero, entra a la cola.
+
+33
+00:01:19,903 --> 00:01:22,494
+Si al final faltan vértices, el grafo tenía
+
+34
+00:01:22,494 --> 00:01:23,070
+un ciclo.
+
+35
+00:01:26,319 --> 00:01:28,267
+Veámoslo con el plan, la cola, el
+
+36
+00:01:28,267 --> 00:01:30,863
+pseudocódigo y la entrada de cada materia.
+
+37
+00:01:31,919 --> 00:01:34,380
+Antes de correrlo, ¿qué materia crees que
+
+38
+00:01:34,380 --> 00:01:35,927
+saldrá justo antes de DAA?
+
+39
+00:01:35,927 --> 00:01:36,560
+Piénsalo.
+
+40
+00:01:40,203 --> 00:01:42,686
+Las tres materias sin prerrequisitos entran
+
+41
+00:01:42,686 --> 00:01:44,777
+primero. Cada vez que sacamos una, sus
+
+42
+00:01:44,777 --> 00:01:46,867
+sucesores pierden un prerrequisito.
+
+43
+00:01:46,867 --> 00:01:49,285
+Grafos sale antes que Estructuras de datos,
+
+44
+00:01:49,285 --> 00:01:50,657
+y DAA queda para el final.
+
+45
+00:01:54,836 --> 00:01:56,964
+Antes de DAA sale Estructuras de datos.
+
+46
+00:01:56,964 --> 00:01:58,899
+El orden respeta todas las flechas.
+
+47
+00:02:01,749 --> 00:02:03,590
+¿Por qué podemos confiar en ese orden?
+
+48
+00:02:07,329 --> 00:02:09,815
+El invariante: cada vértice del orden tiene
+
+49
+00:02:09,815 --> 00:02:11,965
+a todos sus predecesores antes que él.
+
+50
+00:02:11,965 --> 00:02:14,317
+Y entrada de v cuenta los predecesores de v
+
+51
+00:02:14,317 --> 00:02:15,728
+que todavía no salieron.
+
+52
+00:02:15,963 --> 00:02:18,337
+Al inicio, el orden está vacío, así que el
+
+53
+00:02:18,337 --> 00:02:19,664
+invariante se cumple.
+
+54
+00:02:19,913 --> 00:02:22,370
+Se mantiene, porque un vértice solo sale con
+
+55
+00:02:22,370 --> 00:02:24,627
+entrada cero, es decir, cuando todos sus
+
+56
+00:02:24,627 --> 00:02:26,553
+predecesores ya están en el orden.
+
+57
+00:02:26,796 --> 00:02:29,192
+Para la terminación, el potencial es el
+
+58
+00:02:29,192 --> 00:02:31,371
+número de vértices fuera del orden.
+
+59
+00:02:31,371 --> 00:02:33,041
+Baja uno en cada iteración.
+
+60
+00:02:33,280 --> 00:02:35,493
+¿Y si se atasca? Si todos los que quedan
+
+61
+00:02:35,493 --> 00:02:37,983
+tienen entrada positiva, caminamos hacia
+
+62
+00:02:37,983 --> 00:02:39,643
+atrás por sus predecesores.
+
+63
+00:02:39,643 --> 00:02:41,719
+Como son finitos, alguno se repite:
+
+64
+00:02:41,719 --> 00:02:42,480
+hay un ciclo.
+
+65
+00:02:44,930 --> 00:02:46,308
+Ahora, un plan imposible.
+
+66
+00:02:46,308 --> 00:02:48,689
+Programación dos pide Estructuras de datos,
+
+67
+00:02:48,689 --> 00:02:50,882
+y Estructuras de datos pide Programación
+
+68
+00:02:50,882 --> 00:02:51,133
+dos.
+
+69
+00:02:51,463 --> 00:02:53,187
+Salen las materias sin problema.
+
+70
+00:02:53,187 --> 00:02:55,528
+Pero Programación dos y Estructuras de datos
+
+71
+00:02:55,528 --> 00:02:57,622
+se esperan la una a la otra, y nunca llegan
+
+72
+00:02:57,622 --> 00:02:58,423
+a entrada cero.
+
+73
+00:02:58,663 --> 00:03:00,548
+Quedan tres materias sin ordenar.
+
+74
+00:03:00,548 --> 00:03:01,783
+Kahn detecta el ciclo.
+
+75
+00:03:04,650 --> 00:03:06,031
+Y ahora, ¿cuánto cuesta?
+
+76
+00:03:08,870 --> 00:03:11,480
+Contemos el trabajo, mirando los contadores.
+
+77
+00:03:13,420 --> 00:03:15,603
+Cada vértice entra y sale de la cola una
+
+78
+00:03:15,603 --> 00:03:17,787
+sola vez, y cada arista se mira una sola
+
+79
+00:03:17,787 --> 00:03:18,060
+vez.
+
+80
+00:03:20,853 --> 00:03:23,300
+Siete vértices sacados y siete aristas
+
+81
+00:03:23,300 --> 00:03:23,893
+miradas.
+
+82
+00:03:26,750 --> 00:03:28,766
+Las siete aristas se miraron una vez cada
+
+83
+00:03:28,766 --> 00:03:30,190
+una, cuando salió su origen.
+
+84
+00:03:30,433 --> 00:03:32,536
+A eso se suma un trabajo constante por
+
+85
+00:03:32,536 --> 00:03:35,113
+vértice, y contar las entradas al principio.
+
+86
+00:03:35,350 --> 00:03:37,786
+El costo total es lineal en el tamaño del
+
+87
+00:03:37,786 --> 00:03:38,230
+grafo.
+
+88
+00:03:42,486 --> 00:03:44,676
+Con listas de adyacencia, el costo crece
+
+89
+00:03:44,676 --> 00:03:45,449
+linealmente.
+
+90
+00:03:45,686 --> 00:03:48,546
+Con una matriz de adyacencia, encontrar los
+
+91
+00:03:48,546 --> 00:03:51,252
+sucesores cuesta V por vértice, y el total
+
+92
+00:03:51,252 --> 00:03:52,566
+sube a V al cuadrado.
+
+93
+00:03:54,800 --> 00:03:57,864
+En memoria extra, la cola, las entradas y el
+
+94
+00:03:57,864 --> 00:03:59,991
+orden. Todo proporcional a V.
+
+95
+00:04:04,270 --> 00:04:06,723
+Tiempo lineal con listas de adyacencia.
+
+96
+00:04:06,970 --> 00:04:08,956
+Cuadrático en V con una matriz.
+
+97
+00:04:09,203 --> 00:04:11,321
+Memoria extra proporcional a V.
+
+98
+00:04:11,570 --> 00:04:14,234
+Y la garantía, un orden válido, o la prueba
+
+99
+00:04:14,234 --> 00:04:15,452
+de que hay un ciclo.
+
+100
+00:04:18,089 --> 00:04:19,530
+Volvamos a la pregunta.
+
+101
+00:04:19,530 --> 00:04:21,906
+Un orden válido es el que encontró Kahn.
+
+102
+00:04:21,906 --> 00:04:23,058
+Pero no es el único:
+
+103
+00:04:23,058 --> 00:04:25,506
+este plan admite treinta y cinco órdenes
+
+104
+00:04:25,506 --> 00:04:28,242
+distintos. Kahn devuelve uno, según el orden
+
+105
+00:04:28,242 --> 00:04:28,890
+de la cola.
+
+106
+00:04:31,339 --> 00:04:32,652
+Una pregunta para ti.
+
+107
+00:04:38,889 --> 00:04:41,084
+Al menos uno. Si todos tuvieran entrada
+
+108
+00:04:41,084 --> 00:04:42,946
+positiva, caminando hacia atrás
+
+109
+00:04:42,946 --> 00:04:44,410
+encontraríamos un ciclo.
+
+110
+00:04:46,859 --> 00:04:49,198
+Gracias por ver. Nos vemos en el próximo
+
+111
+00:04:49,198 --> 00:04:49,623
+video.

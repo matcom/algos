@@ -1,0 +1,635 @@
+1
+00:00:00,499 --> 00:00:03,082
+Alicia persigue al Conejo Blanco por este
+
+2
+00:00:03,082 --> 00:00:05,148
+camino. Ella da un paso por turno;
+
+3
+00:00:05,148 --> 00:00:07,140
+él, que siempre va tarde, da dos.
+
+4
+00:00:07,383 --> 00:00:09,678
+El camino da una vuelta y el Conejo corre al
+
+5
+00:00:09,678 --> 00:00:11,974
+doble. ¿Llegarán a estar en el mismo nodo?
+
+6
+00:00:11,974 --> 00:00:13,941
+¿O se pasarán de largo para siempre?
+
+7
+00:00:13,941 --> 00:00:15,056
+Guarda la pregunta;
+
+8
+00:00:15,056 --> 00:00:16,433
+la respondemos al final.
+
+9
+00:00:17,999 --> 00:00:20,360
+Alicia avanza a velocidad uno.
+
+10
+00:00:20,360 --> 00:00:22,449
+El Conejo, a velocidad dos.
+
+11
+00:00:22,683 --> 00:00:24,838
+Si el camino es recto, el Conejo llega
+
+12
+00:00:24,838 --> 00:00:26,228
+primero al final, a NIL.
+
+13
+00:00:26,228 --> 00:00:27,201
+Nunca se cruzan.
+
+14
+00:00:27,949 --> 00:00:30,312
+Pero si el camino tiene un lazo, el Conejo
+
+15
+00:00:30,312 --> 00:00:32,743
+entra, da la vuelta y se acerca a Alicia por
+
+16
+00:00:32,743 --> 00:00:33,230
+detrás.
+
+17
+00:00:33,466 --> 00:00:36,017
+Y se encuentran. Que se encuentren delata el
+
+18
+00:00:36,017 --> 00:00:36,362
+lazo.
+
+19
+00:00:36,599 --> 00:00:37,838
+Esa es toda la idea.
+
+20
+00:00:37,838 --> 00:00:39,850
+Ahora, con una lista enlazada.
+
+21
+00:00:40,500 --> 00:00:42,820
+Es el algoritmo de Floyd para buscar ciclos
+
+22
+00:00:42,820 --> 00:00:44,044
+en una lista enlazada.
+
+23
+00:00:45,549 --> 00:00:46,993
+Empecemos por el diseño.
+
+24
+00:00:49,829 --> 00:00:52,218
+En una lista enlazada, cada nodo apunta al
+
+25
+00:00:52,218 --> 00:00:54,061
+siguiente, y NIL marca el final.
+
+26
+00:00:54,061 --> 00:00:55,972
+Pero si el último nodo apunta a uno
+
+27
+00:00:55,972 --> 00:00:57,474
+anterior, ya no hay final.
+
+28
+00:00:57,474 --> 00:00:59,726
+Un recorrido ingenuo no termina nunca.
+
+29
+00:01:02,349 --> 00:01:04,631
+El problema: decir si la lista tiene un
+
+30
+00:01:04,631 --> 00:01:07,198
+ciclo. Es decir, si existen dos posiciones
+
+31
+00:01:07,198 --> 00:01:08,910
+distintas con el mismo nodo.
+
+32
+00:01:11,519 --> 00:01:13,870
+La idea: dos punteros desde la cabeza.
+
+33
+00:01:13,870 --> 00:01:15,045
+Alicia avanza uno.
+
+34
+00:01:15,045 --> 00:01:17,176
+El Conejo es la liebre y avanza dos.
+
+35
+00:01:17,176 --> 00:01:18,351
+Solo dos punteros:
+
+36
+00:01:18,351 --> 00:01:19,600
+memoria constante.
+
+37
+00:01:22,169 --> 00:01:24,490
+En pseudocódigo cabe en nueve líneas.
+
+38
+00:01:24,736 --> 00:01:26,405
+La liebre avanza dos veces.
+
+39
+00:01:26,405 --> 00:01:28,290
+Si encuentra NIL, no hay ciclo.
+
+40
+00:01:28,536 --> 00:01:30,845
+Si sigue en pie, Alicia avanza una vez.
+
+41
+00:01:31,086 --> 00:01:33,246
+Y si están en el mismo nodo, hay ciclo.
+
+42
+00:01:36,489 --> 00:01:38,810
+Primero, una lista sana, que termina en NIL.
+
+43
+00:01:40,639 --> 00:01:42,802
+El Conejo va siempre adelante, al doble de
+
+44
+00:01:42,802 --> 00:01:44,037
+la distancia de Alicia.
+
+45
+00:01:44,037 --> 00:01:45,520
+Nunca están en el mismo nodo.
+
+46
+00:01:45,756 --> 00:01:47,067
+El Conejo llegó a NIL.
+
+47
+00:01:47,067 --> 00:01:49,323
+No hay ciclo, y el algoritmo termina.
+
+48
+00:01:52,189 --> 00:01:54,037
+Ahora, la lista corrupta.
+
+49
+00:01:54,037 --> 00:01:55,884
+El último nodo vuelve a x3.
+
+50
+00:01:56,889 --> 00:01:59,634
+Antes de correrlo, ¿en qué nodo crees que se
+
+51
+00:01:59,634 --> 00:02:01,235
+encontrarán? Piénsalo.
+
+52
+00:02:04,873 --> 00:02:07,147
+Alicia avanza a x0.
+
+53
+00:02:07,239 --> 00:02:09,048
+El Conejo salta a x0.
+
+54
+00:02:09,139 --> 00:02:11,572
+Miramos la arista de x0 a x1.
+
+55
+00:02:11,656 --> 00:02:13,888
+El Conejo entra primero al ciclo y da
+
+56
+00:02:13,888 --> 00:02:16,268
+vueltas. Alicia entra en x tres, con el
+
+57
+00:02:16,268 --> 00:02:18,202
+Conejo justo detrás, en x seis.
+
+58
+00:02:18,202 --> 00:02:19,616
+Pero el ciclo es corto:
+
+59
+00:02:19,616 --> 00:02:22,145
+el Conejo salta por encima de ella hasta x
+
+60
+00:02:22,145 --> 00:02:24,599
+cuatro, y Alicia lo alcanza por detrás.
+
+61
+00:02:27,906 --> 00:02:30,180
+Se encontraron en x cuatro.
+
+62
+00:02:30,180 --> 00:02:31,070
+Hay ciclo.
+
+63
+00:02:33,920 --> 00:02:36,120
+¿Por qué podemos confiar en la respuesta?
+
+64
+00:02:38,970 --> 00:02:40,962
+El invariante es posicional.
+
+65
+00:02:40,962 --> 00:02:43,831
+Al terminar la iteración k, Alicia está en x
+
+66
+00:02:43,831 --> 00:02:45,743
+sub k y la liebre en x sub dos k.
+
+67
+00:02:45,743 --> 00:02:47,576
+Y todos esos nodos existen.
+
+68
+00:02:47,820 --> 00:02:50,721
+Al empezar, k vale cero y los dos están en x
+
+69
+00:02:50,721 --> 00:02:51,147
+cero.
+
+70
+00:02:51,386 --> 00:02:53,925
+En cada iteración la liebre avanza dos y
+
+71
+00:02:53,925 --> 00:02:56,540
+Alicia uno. Si aparece NIL, el algoritmo
+
+72
+00:02:56,540 --> 00:02:59,386
+retorna. Si no, el invariante se cumple para
+
+73
+00:02:59,386 --> 00:03:00,002
+k más uno.
+
+74
+00:03:02,440 --> 00:03:05,241
+Si se encuentran, x sub k es igual a x sub
+
+75
+00:03:05,241 --> 00:03:07,430
+dos k, con índices distintos.
+
+76
+00:03:07,430 --> 00:03:08,743
+Un nodo se repite:
+
+77
+00:03:08,743 --> 00:03:09,531
+hay ciclo.
+
+78
+00:03:09,773 --> 00:03:12,515
+Sin ciclo, todos los nodos son distintos,
+
+79
+00:03:12,515 --> 00:03:14,160
+así que nunca coinciden.
+
+80
+00:03:14,160 --> 00:03:16,746
+Y como dos k crece, la liebre llega a NIL y
+
+81
+00:03:16,746 --> 00:03:18,234
+el algoritmo termina.
+
+82
+00:03:18,473 --> 00:03:19,469
+Falta lo difícil.
+
+83
+00:03:19,469 --> 00:03:20,865
+Con ciclo, nunca hay NIL.
+
+84
+00:03:20,865 --> 00:03:22,393
+¿Seguro que se encuentran?
+
+85
+00:03:24,840 --> 00:03:27,389
+Como cada nodo tiene un solo siguiente, una
+
+86
+00:03:27,389 --> 00:03:29,371
+lista con ciclo tiene forma de ro.
+
+87
+00:03:29,371 --> 00:03:31,567
+Una cola de mu nodos y un ciclo de largo
+
+88
+00:03:31,567 --> 00:03:34,116
+lambda. En nuestro ejemplo, mu vale tres, y
+
+89
+00:03:34,116 --> 00:03:35,320
+lambda vale cuatro.
+
+90
+00:03:37,920 --> 00:03:39,105
+Usamos un potencial.
+
+91
+00:03:39,105 --> 00:03:41,213
+Cuando los dos están en el ciclo, D sub k
+
+92
+00:03:41,213 --> 00:03:43,452
+cuenta los pasos que le faltan a la liebre
+
+93
+00:03:43,452 --> 00:03:44,770
+para alcanzar a Alicia.
+
+94
+00:03:45,020 --> 00:03:47,695
+En cada iteración Alicia avanza uno y la
+
+95
+00:03:47,695 --> 00:03:50,695
+liebre dos. La liebre se acerca exactamente
+
+96
+00:03:50,695 --> 00:03:51,020
+uno.
+
+97
+00:03:51,270 --> 00:03:53,618
+Si D es positivo, baja de a uno.
+
+98
+00:03:53,618 --> 00:03:55,403
+Nunca se salta el cero.
+
+99
+00:03:55,636 --> 00:03:58,095
+D empieza en menos de lambda, así que llega
+
+100
+00:03:58,095 --> 00:04:00,343
+a cero en a lo sumo lambda iteraciones.
+
+101
+00:04:00,343 --> 00:04:01,256
+Se encuentran.
+
+102
+00:04:03,700 --> 00:04:05,398
+Por eso la liebre va al doble.
+
+103
+00:04:05,398 --> 00:04:07,946
+A velocidad tres, la distancia bajaría de a
+
+104
+00:04:07,946 --> 00:04:10,423
+dos: podría pasar de uno a lambda menos uno
+
+105
+00:04:10,423 --> 00:04:11,980
+y cruzarse sin coincidir.
+
+106
+00:04:11,980 --> 00:04:13,821
+Este argumento ya no serviría.
+
+107
+00:04:16,569 --> 00:04:17,951
+Y ahora, ¿cuánto cuesta?
+
+108
+00:04:20,789 --> 00:04:23,119
+Contemos cada avance de un puntero, cada
+
+109
+00:04:23,119 --> 00:04:23,942
+llamada a sig.
+
+110
+00:04:25,173 --> 00:04:27,648
+Cada iteración hace tres llamadas, dos del
+
+111
+00:04:27,648 --> 00:04:28,955
+Conejo y una de Alicia.
+
+112
+00:04:29,189 --> 00:04:30,811
+Doce llamadas a sig.
+
+113
+00:04:34,499 --> 00:04:36,791
+Se encontraron en la iteración cuatro.
+
+114
+00:04:36,791 --> 00:04:38,527
+Tres llamadas por iteración:
+
+115
+00:04:38,527 --> 00:04:38,874
+doce.
+
+116
+00:04:39,116 --> 00:04:41,177
+Como se encuentran a más tardar en mu más
+
+117
+00:04:41,177 --> 00:04:43,175
+lambda, el costo es a lo sumo tres por el
+
+118
+00:04:43,175 --> 00:04:44,050
+número de nodos.
+
+119
+00:04:44,299 --> 00:04:47,405
+Sin ciclo, la liebre hace L más uno llamadas
+
+120
+00:04:47,405 --> 00:04:48,700
+y Alicia la mitad.
+
+121
+00:04:48,949 --> 00:04:51,049
+En los dos casos, tiempo lineal.
+
+122
+00:04:51,049 --> 00:04:53,382
+Y memoria constante, dos punteros.
+
+123
+00:04:55,819 --> 00:04:57,317
+Y no se puede hacer mejor.
+
+124
+00:04:57,317 --> 00:04:59,099
+Hay que mirar todos los nodos:
+
+125
+00:04:59,099 --> 00:05:01,451
+si uno no se visita, su siguiente podría
+
+126
+00:05:01,451 --> 00:05:03,020
+apuntar a cualquier lado.
+
+127
+00:05:07,469 --> 00:05:10,258
+Sin ciclo, a lo sumo tres medios de n.
+
+128
+00:05:10,503 --> 00:05:13,212
+Con ciclo, a lo sumo tres veces mu más
+
+129
+00:05:13,212 --> 00:05:13,844
+lambda.
+
+130
+00:05:14,086 --> 00:05:15,526
+Y memoria constante.
+
+131
+00:05:18,169 --> 00:05:20,685
+Un bonus. Ya que se encontraron, ¿podemos
+
+132
+00:05:20,685 --> 00:05:22,122
+medir la cola y el ciclo?
+
+133
+00:05:24,969 --> 00:05:27,370
+En el encuentro, k es múltiplo de lambda.
+
+134
+00:05:27,370 --> 00:05:29,770
+Si Alicia vuelve a x cero y los dos avanzan
+
+135
+00:05:29,770 --> 00:05:32,170
+de a uno, coinciden justo al llegar a x sub
+
+136
+00:05:32,170 --> 00:05:33,653
+mu, la entrada del ciclo.
+
+137
+00:05:36,599 --> 00:05:39,025
+El Conejo espera en el punto del encuentro.
+
+138
+00:05:39,025 --> 00:05:40,440
+Alicia vuelve al inicio.
+
+139
+00:05:41,399 --> 00:05:43,210
+Ahora los dos avanzan de a uno.
+
+140
+00:05:43,210 --> 00:05:45,239
+Se cruzan en la entrada del ciclo:
+
+141
+00:05:45,239 --> 00:05:47,774
+eso da mu. Después, el Conejo da una vuelta
+
+142
+00:05:47,774 --> 00:05:49,223
+y cuenta: eso da lambda.
+
+143
+00:05:49,749 --> 00:05:51,413
+La cola, mu, mide tres.
+
+144
+00:05:51,413 --> 00:05:53,690
+El ciclo, lambda, mide cuatro.
+
+145
+00:05:56,549 --> 00:05:58,031
+Volvamos a la pregunta.
+
+146
+00:05:58,031 --> 00:06:00,623
+Sí, coinciden. En la iteración cuatro, el
+
+147
+00:06:00,623 --> 00:06:03,290
+Conejo pasa por x tres, donde está Alicia, y
+
+148
+00:06:03,290 --> 00:06:04,327
+salta a x cuatro.
+
+149
+00:06:04,327 --> 00:06:06,623
+Entonces Alicia avanza y lo alcanza.
+
+150
+00:06:06,623 --> 00:06:09,141
+La distancia baja de a uno por iteración:
+
+151
+00:06:09,141 --> 00:06:10,400
+no se pasan de largo.
+
+152
+00:06:12,849 --> 00:06:14,162
+Una pregunta para ti.
+
+153
+00:06:20,399 --> 00:06:21,468
+En k igual a lambda.
+
+154
+00:06:21,468 --> 00:06:23,940
+Empiezan juntos en x cero, pero el algoritmo
+
+155
+00:06:23,940 --> 00:06:26,011
+compara desde k igual a uno, así que el
+
+156
+00:06:26,011 --> 00:06:28,082
+encuentro que cuenta es el siguiente
+
+157
+00:06:28,082 --> 00:06:29,218
+múltiplo de lambda.
+
+158
+00:06:31,669 --> 00:06:34,008
+Gracias por ver. Nos vemos en el próximo
+
+159
+00:06:34,008 --> 00:06:34,433
+video.

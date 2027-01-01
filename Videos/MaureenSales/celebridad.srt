@@ -1,0 +1,479 @@
+1
+00:00:00,499 --> 00:00:01,975
+Fiesta de fin de curso.
+
+2
+00:00:01,975 --> 00:00:04,539
+Seis invitados. Cada flecha dice quién
+
+3
+00:00:04,539 --> 00:00:05,548
+conoce a quién.
+
+4
+00:00:05,783 --> 00:00:07,959
+Una celebridad es alguien a quien todos
+
+5
+00:00:07,959 --> 00:00:09,740
+conocen, y que no conoce a nadie.
+
+6
+00:00:09,740 --> 00:00:11,059
+Solo puedes preguntar:
+
+7
+00:00:11,059 --> 00:00:13,566
+¿A conoce a B? ¿Cuántas preguntas necesitas?
+
+8
+00:00:13,566 --> 00:00:14,687
+Guarda la pregunta;
+
+9
+00:00:14,687 --> 00:00:16,072
+la respondemos al final.
+
+10
+00:00:16,429 --> 00:00:17,958
+Es el problema de la celebridad.
+
+11
+00:00:20,349 --> 00:00:21,793
+Empecemos por el diseño.
+
+12
+00:00:24,629 --> 00:00:26,640
+El modelo es un grafo dirigido:
+
+13
+00:00:26,640 --> 00:00:29,346
+cada invitado es un vértice, y si A conoce a
+
+14
+00:00:29,346 --> 00:00:30,892
+B, hay una arista de A a B.
+
+15
+00:00:30,892 --> 00:00:33,675
+La única operación es preguntar si A conoce
+
+16
+00:00:33,675 --> 00:00:36,150
+a B. El costo es el número de preguntas.
+
+17
+00:00:38,979 --> 00:00:41,640
+Primero, hay a lo sumo una celebridad.
+
+18
+00:00:41,640 --> 00:00:44,383
+Si A y B lo fueran, A conocería a B, porque
+
+19
+00:00:44,383 --> 00:00:45,630
+todos la conocen.
+
+20
+00:00:45,630 --> 00:00:48,207
+Y no lo conocería, porque A no conoce a
+
+21
+00:00:48,207 --> 00:00:48,706
+nadie.
+
+22
+00:00:51,459 --> 00:00:53,775
+La idea clave: cada pregunta descarta a
+
+23
+00:00:53,775 --> 00:00:55,529
+alguien. Si A conoce a B, A no es
+
+24
+00:00:55,529 --> 00:00:57,564
+celebridad. Si no lo conoce, B no es
+
+25
+00:00:57,564 --> 00:01:00,020
+celebridad, porque alguien no la conoce.
+
+26
+00:01:02,739 --> 00:01:05,115
+En pseudocódigo son dos pasadas.
+
+27
+00:01:05,356 --> 00:01:07,423
+Primera pasada, eliminación.
+
+28
+00:01:07,423 --> 00:01:08,615
+c es el candidato.
+
+29
+00:01:08,615 --> 00:01:11,079
+Si c conoce a i, c queda descartado y el
+
+30
+00:01:11,079 --> 00:01:13,385
+invitado i pasa a ser el candidato.
+
+31
+00:01:13,623 --> 00:01:15,554
+Segunda pasada, verificación.
+
+32
+00:01:15,554 --> 00:01:17,843
+El candidato no debe conocer a nadie, y
+
+33
+00:01:17,843 --> 00:01:19,273
+todos deben conocerlo.
+
+34
+00:01:19,523 --> 00:01:22,643
+Si pasa la verificación, c es la celebridad.
+
+35
+00:01:25,889 --> 00:01:28,364
+Veámoslo en la fiesta, con los candidatos,
+
+36
+00:01:28,364 --> 00:01:30,907
+el pseudocódigo y el contador de preguntas.
+
+37
+00:01:31,756 --> 00:01:33,890
+Antes de correrlo, ¿quién crees que quedará
+
+38
+00:01:33,890 --> 00:01:35,216
+como candidato? Piénsalo.
+
+39
+00:01:38,856 --> 00:01:40,982
+A conoce a B: A queda fuera.
+
+40
+00:01:40,982 --> 00:01:43,301
+B no conoce a C: C queda fuera.
+
+41
+00:01:43,301 --> 00:01:45,428
+B conoce a D: B queda fuera.
+
+42
+00:01:45,428 --> 00:01:47,167
+D no conoce ni a E ni a F.
+
+43
+00:01:47,167 --> 00:01:49,486
+Queda D. Ahora verificamos:
+
+44
+00:01:49,486 --> 00:01:52,579
+D no conoce a nadie, y todos conocen a D.
+
+45
+00:01:54,106 --> 00:01:55,854
+D es la celebridad.
+
+46
+00:01:59,419 --> 00:02:01,620
+¿Por qué podemos confiar en la respuesta?
+
+47
+00:02:05,603 --> 00:02:07,993
+El invariante: al iniciar cada iteración,
+
+48
+00:02:07,993 --> 00:02:10,118
+ningún invitado ya revisado, salvo el
+
+49
+00:02:10,118 --> 00:02:12,243
+candidato c, puede ser la celebridad.
+
+50
+00:02:12,486 --> 00:02:14,759
+Al empezar, el único revisado es el propio
+
+51
+00:02:14,759 --> 00:02:15,408
+candidato.
+
+52
+00:02:15,653 --> 00:02:17,962
+En cada iteración, la pregunta descarta
+
+53
+00:02:17,962 --> 00:02:19,593
+exactamente a uno de los dos.
+
+54
+00:02:19,593 --> 00:02:21,902
+El que sigue en pie es el nuevo candidato.
+
+55
+00:02:22,136 --> 00:02:24,180
+Al terminar el ciclo, todos fueron
+
+56
+00:02:24,180 --> 00:02:26,294
+revisados. Si hay celebridad, es c.
+
+57
+00:02:26,294 --> 00:02:27,915
+Pero c es solo un candidato;
+
+58
+00:02:27,915 --> 00:02:29,254
+quizá no haya ninguna.
+
+59
+00:02:29,254 --> 00:02:31,016
+Por eso hace falta verificar.
+
+60
+00:02:33,450 --> 00:02:35,548
+Cambiemos una sola cosa.
+
+61
+00:02:35,548 --> 00:02:37,048
+Ahora D conoce a F.
+
+62
+00:02:38,500 --> 00:02:41,505
+La eliminación termina con F como candidato.
+
+63
+00:02:41,505 --> 00:02:44,195
+Pero en la verificación, F no conoce a A, y
+
+64
+00:02:44,195 --> 00:02:45,540
+A tampoco conoce a F.
+
+65
+00:02:45,783 --> 00:02:48,256
+El candidato era F, pero no es celebridad.
+
+66
+00:02:48,256 --> 00:02:50,023
+En esta fiesta no hay ninguna.
+
+67
+00:02:52,880 --> 00:02:54,261
+Y ahora, ¿cuánto cuesta?
+
+68
+00:02:57,100 --> 00:02:59,415
+Volvamos a la primera fiesta y contemos las
+
+69
+00:02:59,415 --> 00:03:00,058
+preguntas.
+
+70
+00:03:01,783 --> 00:03:03,956
+Mira el contador de preguntas en el panel.
+
+71
+00:03:05,833 --> 00:03:06,873
+Quince preguntas.
+
+72
+00:03:11,140 --> 00:03:13,556
+Cinco en la eliminación, una por invitado.
+
+73
+00:03:13,556 --> 00:03:15,906
+Y diez en la verificación, dos por cada uno
+
+74
+00:03:15,906 --> 00:03:16,980
+de los otros cinco.
+
+75
+00:03:17,223 --> 00:03:19,798
+En general, n menos uno para eliminar, y a
+
+76
+00:03:19,798 --> 00:03:21,842
+lo sumo dos veces n menos uno para
+
+77
+00:03:21,842 --> 00:03:22,600
+verificar.
+
+78
+00:03:22,840 --> 00:03:24,680
+El costo es lineal en el número de
+
+79
+00:03:24,680 --> 00:03:25,362
+invitados.
+
+80
+00:03:30,076 --> 00:03:32,536
+La fuerza bruta mira la relación completa,
+
+81
+00:03:32,536 --> 00:03:33,356
+fila por fila.
+
+82
+00:03:37,493 --> 00:03:40,015
+La fila de D está vacía, y su columna,
+
+83
+00:03:40,015 --> 00:03:40,519
+llena.
+
+84
+00:03:42,710 --> 00:03:45,510
+La matriz tiene n por n menos uno casillas;
+
+85
+00:03:45,510 --> 00:03:48,230
+aquí, treinta. El algoritmo hizo quince
+
+86
+00:03:48,230 --> 00:03:50,950
+preguntas: no hace falta leerla entera.
+
+87
+00:03:54,640 --> 00:03:56,018
+¿Se puede hacer con menos?
+
+88
+00:03:56,018 --> 00:03:58,085
+Imagina un adversario que contesta las
+
+89
+00:03:58,085 --> 00:03:59,840
+preguntas, y siempre dice que sí.
+
+90
+00:04:00,090 --> 00:04:02,751
+Cada vez que responde que sí, solo descarta
+
+91
+00:04:02,751 --> 00:04:04,451
+al que conoce, y a nadie más.
+
+92
+00:04:04,690 --> 00:04:06,961
+Si dos invitados, p y q, nunca quedaron
+
+93
+00:04:06,961 --> 00:04:09,729
+descartados, el adversario puede decidir que
+
+94
+00:04:09,729 --> 00:04:12,355
+p no conoce a nadie, sin contradecir ninguna
+
+95
+00:04:12,355 --> 00:04:13,987
+respuesta. Y lo mismo con q.
+
+96
+00:04:14,223 --> 00:04:17,094
+Así que hay que descartar a todos menos uno:
+
+97
+00:04:17,094 --> 00:04:19,168
+al menos n menos uno preguntas.
+
+98
+00:04:19,168 --> 00:04:21,960
+El algoritmo es lineal, y no se puede hacer
+
+99
+00:04:21,960 --> 00:04:22,438
+mejor.
+
+100
+00:04:27,086 --> 00:04:29,141
+El algoritmo crece de forma lineal.
+
+101
+00:04:29,386 --> 00:04:31,909
+La fuerza bruta, de forma cuadrática.
+
+102
+00:04:34,149 --> 00:04:36,903
+En memoria extra solo guarda el candidato y
+
+103
+00:04:36,903 --> 00:04:38,892
+el índice. Memoria constante.
+
+104
+00:04:43,119 --> 00:04:46,240
+A lo sumo tres veces n menos uno preguntas.
+
+105
+00:04:46,486 --> 00:04:48,726
+Y al menos lineal, para cualquier algoritmo.
+
+106
+00:04:48,969 --> 00:04:51,967
+La fuerza bruta, en cambio, hace n por n
+
+107
+00:04:51,967 --> 00:04:52,810
+menos uno.
+
+108
+00:04:53,053 --> 00:04:54,352
+Con memoria constante.
+
+109
+00:04:56,989 --> 00:04:58,354
+Volvamos a la pregunta.
+
+110
+00:04:58,354 --> 00:05:00,400
+Con seis invitados bastaron quince
+
+111
+00:05:00,400 --> 00:05:02,106
+preguntas, en vez de treinta.
+
+112
+00:05:02,106 --> 00:05:04,630
+En general, menos de tres por cada invitado.
+
+113
+00:05:04,630 --> 00:05:05,790
+Y la celebridad es D.
+
+114
+00:05:08,239 --> 00:05:09,552
+Una pregunta para ti.
+
+115
+00:05:15,789 --> 00:05:18,559
+No. Si A y B lo fueran, A conocería a B,
+
+116
+00:05:18,559 --> 00:05:20,498
+porque todos conocen a B.
+
+117
+00:05:20,498 --> 00:05:23,267
+Y a la vez no lo conocería, porque A no
+
+118
+00:05:23,267 --> 00:05:24,467
+conoce a nadie.
+
+119
+00:05:26,909 --> 00:05:29,248
+Gracias por ver. Nos vemos en el próximo
+
+120
+00:05:29,248 --> 00:05:29,673
+video.
