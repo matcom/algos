@@ -1,0 +1,1019 @@
+1
+00:00:00,499 --> 00:00:03,890
+Día del Match. Tres médicos, A, B y C, y
+
+2
+00:00:03,890 --> 00:00:06,188
+tres hospitales, X, Y y Z.
+
+3
+00:00:06,188 --> 00:00:10,016
+Cada flecha va de un médico a un hospital de
+
+4
+00:00:10,016 --> 00:00:10,891
+su lista.
+
+5
+00:00:11,133 --> 00:00:13,817
+Al final, C se queda sin plaza y Z se queda
+
+6
+00:00:13,817 --> 00:00:16,664
+vacío. ¿Por qué el algoritmo no los junta?
+
+7
+00:00:16,664 --> 00:00:18,046
+Guarda la pregunta:
+
+8
+00:00:18,046 --> 00:00:19,754
+la respondemos al final.
+
+9
+00:00:21,319 --> 00:00:23,595
+Antes del algoritmo, un poco de historia.
+
+10
+00:00:26,439 --> 00:00:28,339
+Esta historia empieza con un mercado de
+
+11
+00:00:28,339 --> 00:00:29,606
+trabajo muy desordenado.
+
+12
+00:00:29,839 --> 00:00:32,209
+En los años cuarenta, los hospitales
+
+13
+00:00:32,209 --> 00:00:34,807
+adelantaban sus ofertas años antes de la
+
+14
+00:00:34,807 --> 00:00:37,635
+graduación, y daban horas para aceptarlas.
+
+15
+00:00:37,635 --> 00:00:39,927
+En 1952 todo se centraliza en un solo
+
+16
+00:00:39,927 --> 00:00:41,150
+sistema: el Match.
+
+17
+00:00:41,389 --> 00:00:44,466
+En 1962, David Gale y Lloyd Shapley publican
+
+18
+00:00:44,466 --> 00:00:47,459
+la aceptación diferida y su demostración.
+
+19
+00:00:47,459 --> 00:00:50,369
+Y en 1984, Alvin Roth descubre que el Match
+
+20
+00:00:50,369 --> 00:00:52,946
+ya usaba esa idea, con los hospitales
+
+21
+00:00:52,946 --> 00:00:53,944
+proponiendo.
+
+22
+00:00:54,189 --> 00:00:56,482
+Tras quejas de los estudiantes, Roth y
+
+23
+00:00:56,482 --> 00:00:58,990
+Peranson rediseñan el algoritmo para que
+
+24
+00:00:58,990 --> 00:01:00,423
+propongan los médicos.
+
+25
+00:01:00,423 --> 00:01:02,357
+Se usa desde el Match de 1998, y el
+
+26
+00:01:02,357 --> 00:01:04,865
+resultado cambió para menos de uno de cada
+
+27
+00:01:04,865 --> 00:01:05,653
+mil médicos.
+
+28
+00:01:05,889 --> 00:01:08,763
+En 2012, Alvin Roth y Lloyd Shapley reciben
+
+29
+00:01:08,763 --> 00:01:10,199
+el Nobel de Economía.
+
+30
+00:01:10,199 --> 00:01:11,955
+Gale había muerto en 2008.
+
+31
+00:01:12,189 --> 00:01:13,889
+Quién propone decide quién gana.
+
+32
+00:01:13,889 --> 00:01:15,952
+Antes del final de este video, eso va a ser
+
+33
+00:01:15,952 --> 00:01:16,559
+un teorema.
+
+34
+00:01:18,469 --> 00:01:19,366
+Imagina un baile.
+
+35
+00:01:19,366 --> 00:01:21,279
+Cada persona lleva una tarjeta con los
+
+36
+00:01:21,279 --> 00:01:23,551
+nombres de quienes aceptaría como pareja, en
+
+37
+00:01:23,551 --> 00:01:23,910
+orden.
+
+38
+00:01:24,153 --> 00:01:26,148
+Un lado invita de arriba hacia abajo.
+
+39
+00:01:26,148 --> 00:01:28,466
+El otro dice «por ahora sí», y puede cambiar
+
+40
+00:01:28,466 --> 00:01:29,753
+si llega alguien mejor.
+
+41
+00:01:30,003 --> 00:01:31,802
+Si a alguien se le acaba la tarjeta, se
+
+42
+00:01:31,802 --> 00:01:33,950
+sienta: prefiere no bailar antes que bailar
+
+43
+00:01:33,950 --> 00:01:35,170
+con alguien que no anotó.
+
+44
+00:01:35,419 --> 00:01:37,309
+En el Match, la tarjeta es la lista de
+
+45
+00:01:37,309 --> 00:01:39,513
+preferencias. Cada médico anota solo los
+
+46
+00:01:39,513 --> 00:01:41,466
+hospitales donde lo entrevistaron.
+
+47
+00:01:41,703 --> 00:01:44,236
+Los hospitales, en cambio, ordenan a todos
+
+48
+00:01:44,236 --> 00:01:45,010
+los médicos.
+
+49
+00:01:45,850 --> 00:01:48,612
+El algoritmo que organiza ese baile se llama
+
+50
+00:01:48,612 --> 00:01:51,450
+Gale-Shapley. Hoy, con listas incompletas.
+
+51
+00:01:52,969 --> 00:01:55,009
+Primero, el problema con precisión.
+
+52
+00:01:57,849 --> 00:02:00,060
+Cada médico p tiene una lista L de p, con
+
+53
+00:02:00,060 --> 00:02:02,131
+solo algunos hospitales, en orden.
+
+54
+00:02:02,131 --> 00:02:04,549
+Prefiere cualquiera de su lista antes que
+
+55
+00:02:04,549 --> 00:02:06,897
+quedarse solo, y quedarse solo antes que
+
+56
+00:02:06,897 --> 00:02:07,242
+otro.
+
+57
+00:02:10,200 --> 00:02:12,772
+Un emparejamiento une a cada médico con a lo
+
+58
+00:02:12,772 --> 00:02:15,130
+sumo un hospital, y siempre con uno de su
+
+59
+00:02:15,130 --> 00:02:17,702
+lista. Los hospitales ordenan a todos, así
+
+60
+00:02:17,702 --> 00:02:19,274
+que aceptan a cualquiera.
+
+61
+00:02:23,183 --> 00:02:25,265
+Una pareja bloqueante es un médico y un
+
+62
+00:02:25,265 --> 00:02:26,892
+hospital que se irían juntos.
+
+63
+00:02:26,892 --> 00:02:28,063
+Cuatro condiciones.
+
+64
+00:02:28,300 --> 00:02:30,216
+Uno, r está en la lista de p.
+
+65
+00:02:30,216 --> 00:02:33,178
+Si no la listó, p prefiere quedarse solo.
+
+66
+00:02:33,416 --> 00:02:35,576
+Dos, no están juntos ya.
+
+67
+00:02:35,816 --> 00:02:38,994
+Tres, p está solo, o prefiere r a su pareja.
+
+68
+00:02:39,233 --> 00:02:41,709
+Cuatro, r está solo, o prefiere p a su
+
+69
+00:02:41,709 --> 00:02:42,287
+pareja.
+
+70
+00:02:42,533 --> 00:02:45,068
+Y M es estable cuando ningún par lo bloquea.
+
+71
+00:02:48,030 --> 00:02:50,888
+¿Existe siempre un emparejamiento estable?
+
+72
+00:02:50,888 --> 00:02:53,069
+No es obvio. Con un solo grupo, como
+
+73
+00:02:53,069 --> 00:02:55,626
+compañeros de cuarto, puede no existir.
+
+74
+00:02:55,626 --> 00:02:58,334
+Y arreglar cada pareja bloqueante, una por
+
+75
+00:02:58,334 --> 00:03:00,365
+una, puede ciclar para siempre:
+
+76
+00:03:00,365 --> 00:03:01,870
+lo mostró Knuth en 1976.
+
+77
+00:03:04,700 --> 00:03:07,142
+Ahora, el diseño del algoritmo.
+
+78
+00:03:09,980 --> 00:03:11,840
+La idea es la aceptación diferida.
+
+79
+00:03:11,840 --> 00:03:14,215
+Cada médico propone en orden, de su favorito
+
+80
+00:03:14,215 --> 00:03:16,460
+hacia abajo. El hospital nunca dice que sí
+
+81
+00:03:16,460 --> 00:03:18,321
+para siempre: se queda con la mejor
+
+82
+00:03:18,321 --> 00:03:19,605
+propuesta hasta ahora.
+
+83
+00:03:22,510 --> 00:03:24,805
+En pseudocódigo, con una cola de médicos
+
+84
+00:03:24,805 --> 00:03:25,278
+libres.
+
+85
+00:03:25,526 --> 00:03:27,389
+Todos empiezan libres, en la cola.
+
+86
+00:03:27,389 --> 00:03:29,765
+Mientras quede alguno, sacamos al primero.
+
+87
+00:03:30,010 --> 00:03:31,466
+Este es el único cambio.
+
+88
+00:03:31,466 --> 00:03:33,942
+Si p ya le propuso a toda su lista, se rinde
+
+89
+00:03:33,942 --> 00:03:34,743
+y queda solo.
+
+90
+00:03:34,976 --> 00:03:37,022
+Si no, le propone al siguiente hospital de
+
+91
+00:03:37,022 --> 00:03:37,490
+su lista.
+
+92
+00:03:37,726 --> 00:03:39,763
+Si el hospital está libre, acepta.
+
+93
+00:03:40,010 --> 00:03:41,920
+Si prefiere a p, cambia, y su pareja
+
+94
+00:03:41,920 --> 00:03:43,370
+anterior vuelve a la cola.
+
+95
+00:03:43,610 --> 00:03:46,274
+Si no, rechaza a p, que vuelve a la cola.
+
+96
+00:03:49,510 --> 00:03:51,592
+Veámoslo con los tres médicos y los tres
+
+97
+00:03:51,592 --> 00:03:53,610
+hospitales. Cada lista está junto a su
+
+98
+00:03:53,610 --> 00:03:53,989
+dueño.
+
+99
+00:03:55,876 --> 00:03:58,205
+Antes de correrlo, ¿quién crees que quedará
+
+100
+00:03:58,205 --> 00:03:59,401
+sin pareja? Piénsalo.
+
+101
+00:04:04,043 --> 00:04:06,206
+Todos los médicos empiezan libres, en la
+
+102
+00:04:06,206 --> 00:04:06,524
+cola.
+
+103
+00:04:07,810 --> 00:04:09,410
+A le propone a X.
+
+104
+00:04:09,510 --> 00:04:12,310
+X estaba libre: acepta a A.
+
+105
+00:04:13,610 --> 00:04:15,275
+B le propone a X.
+
+106
+00:04:15,360 --> 00:04:17,907
+X prefiere a B antes que a A:
+
+107
+00:04:17,907 --> 00:04:18,718
+cambia.
+
+108
+00:04:19,210 --> 00:04:20,795
+A vuelve a la cola de libres.
+
+109
+00:04:22,093 --> 00:04:24,413
+C le propone a Y.
+
+110
+00:04:24,510 --> 00:04:26,896
+Y estaba libre: acepta a C.
+
+111
+00:04:28,193 --> 00:04:29,981
+A le propone a Y.
+
+112
+00:04:30,076 --> 00:04:32,400
+Y prefiere a A antes que a C:
+
+113
+00:04:32,400 --> 00:04:33,139
+cambia.
+
+114
+00:04:33,626 --> 00:04:35,226
+C vuelve a la cola de libres.
+
+115
+00:04:39,326 --> 00:04:41,712
+A C ya no le queda nadie en su lista:
+
+116
+00:04:41,712 --> 00:04:43,246
+se rinde y queda solo.
+
+117
+00:04:43,343 --> 00:04:44,551
+A con Y, B con X.
+
+118
+00:04:44,551 --> 00:04:47,774
+C queda solo y Z queda vacío, con cuatro
+
+119
+00:04:47,774 --> 00:04:48,882
+propuestas.
+
+120
+00:04:49,126 --> 00:04:51,511
+Fíjate en C. No se rindió al principio, sino
+
+121
+00:04:51,511 --> 00:04:53,234
+después de que lo desplazaron.
+
+122
+00:04:55,389 --> 00:04:57,815
+¿Y si usáramos el Gale-Shapley original?
+
+123
+00:04:57,815 --> 00:05:00,310
+Al volver C a la cola, buscaría el siguiente
+
+124
+00:05:00,310 --> 00:05:02,597
+de su lista, que no existe, y el programa
+
+125
+00:05:02,597 --> 00:05:03,913
+fallaría con un error.
+
+126
+00:05:03,913 --> 00:05:06,270
+Con listas completas, eso nunca pasaba.
+
+127
+00:05:08,989 --> 00:05:11,488
+¿Por qué podemos confiar en el resultado?
+
+128
+00:05:15,086 --> 00:05:17,326
+Uno. Un hospital ocupado nunca vuelve a
+
+129
+00:05:17,326 --> 00:05:19,769
+quedar vacío, y solo cambia por alguien que
+
+130
+00:05:19,769 --> 00:05:20,379
+prefiere.
+
+131
+00:05:20,619 --> 00:05:23,402
+Dos. Cada médico propone en orden, a cada
+
+132
+00:05:23,402 --> 00:05:25,202
+hospital a lo sumo una vez.
+
+133
+00:05:25,436 --> 00:05:28,151
+Tres. Todo par formado respeta la lista del
+
+134
+00:05:28,151 --> 00:05:28,679
+médico.
+
+135
+00:05:28,919 --> 00:05:29,943
+Cuatro, el nuevo.
+
+136
+00:05:29,943 --> 00:05:32,196
+Al terminar, cada médico tiene pareja o
+
+137
+00:05:32,196 --> 00:05:34,585
+agotó su lista, porque solo sale de la cola
+
+138
+00:05:34,585 --> 00:05:36,360
+para proponer o para rendirse.
+
+139
+00:05:39,849 --> 00:05:42,361
+Para la terminación usamos un potencial, que
+
+140
+00:05:42,361 --> 00:05:44,542
+llamamos fi. Cuenta las propuestas que
+
+141
+00:05:44,542 --> 00:05:45,930
+todavía se pueden hacer.
+
+142
+00:05:46,166 --> 00:05:48,125
+Empieza en la suma de los largos de las
+
+143
+00:05:48,125 --> 00:05:49,642
+listas, y nunca es negativo.
+
+144
+00:05:49,883 --> 00:05:52,209
+Cada vuelta hace una propuesta, y fi baja
+
+145
+00:05:52,209 --> 00:05:54,193
+uno, o saca a un médico que se rinde.
+
+146
+00:05:54,193 --> 00:05:56,245
+Ese médico no vuelve nunca a la cola.
+
+147
+00:05:56,483 --> 00:05:58,846
+Así que termina, en a lo sumo la suma de las
+
+148
+00:05:58,846 --> 00:06:00,723
+listas más el número de médicos.
+
+149
+00:06:03,169 --> 00:06:04,365
+Un arreglo tentador:
+
+150
+00:06:04,365 --> 00:06:06,359
+si a alguien se le acaba la lista, que
+
+151
+00:06:06,359 --> 00:06:07,488
+vuelva a empezarla.
+
+152
+00:06:07,488 --> 00:06:09,681
+Es peor. Los hospitales de su lista solo
+
+153
+00:06:09,681 --> 00:06:12,072
+mejoran, así que lo rechazan otra vez, para
+
+154
+00:06:12,072 --> 00:06:12,604
+siempre.
+
+155
+00:06:16,666 --> 00:06:17,934
+Por contradicción:
+
+156
+00:06:17,934 --> 00:06:20,619
+supongamos que p y r bloquean el resultado.
+
+157
+00:06:20,619 --> 00:06:23,155
+Por la condición uno, r está en la lista de
+
+158
+00:06:23,155 --> 00:06:23,305
+p.
+
+159
+00:06:23,549 --> 00:06:25,399
+Paso uno: p le propuso a r.
+
+160
+00:06:25,399 --> 00:06:28,394
+Si p tiene pareja y prefiere r, bajó por su
+
+161
+00:06:28,394 --> 00:06:29,716
+lista y pasó por r.
+
+162
+00:06:29,716 --> 00:06:32,623
+Si p está solo, por el invariante cuatro
+
+163
+00:06:32,623 --> 00:06:35,442
+agotó su lista: también le propuso a r.
+
+164
+00:06:35,683 --> 00:06:37,774
+Paso dos: r rechazó a p, o lo cambió
+
+165
+00:06:37,774 --> 00:06:40,015
+después, por alguien que prefería.
+
+166
+00:06:40,015 --> 00:06:42,779
+Como los hospitales solo mejoran, r termina
+
+167
+00:06:42,779 --> 00:06:44,273
+con alguien mejor que p.
+
+168
+00:06:44,516 --> 00:06:46,449
+Eso contradice la condición cuatro.
+
+169
+00:06:46,449 --> 00:06:48,817
+El resultado es estable, en cualquier orden.
+
+170
+00:06:51,269 --> 00:06:52,916
+¿Dónde entró cada adaptación?
+
+171
+00:06:52,916 --> 00:06:54,625
+La condición uno, en el paso uno.
+
+172
+00:06:54,625 --> 00:06:56,714
+Y la rendición, a través del invariante
+
+173
+00:06:56,714 --> 00:06:58,803
+cuatro. Por eso el algoritmo prueba que
+
+174
+00:06:58,803 --> 00:07:01,146
+siempre existe un emparejamiento estable.
+
+175
+00:07:05,306 --> 00:07:07,620
+Una pareja válida de p es un hospital con el
+
+176
+00:07:07,620 --> 00:07:10,001
+que está en algún emparejamiento estable.
+
+177
+00:07:10,001 --> 00:07:11,786
+Mejor de p es la que más prefiere.
+
+178
+00:07:12,023 --> 00:07:14,407
+Toda ejecución le da a cada médico su mejor
+
+179
+00:07:14,407 --> 00:07:16,655
+pareja válida, o lo deja solo si no tiene
+
+180
+00:07:16,655 --> 00:07:17,200
+ninguna.
+
+181
+00:07:17,439 --> 00:07:19,383
+La prueba toma el primer fallo:
+
+182
+00:07:19,383 --> 00:07:21,775
+el primer rechazo de un médico p por una
+
+183
+00:07:21,775 --> 00:07:24,018
+pareja válida r, a cambio de p prima.
+
+184
+00:07:24,256 --> 00:07:27,357
+En el estable M prima, donde p está con r, p
+
+185
+00:07:27,357 --> 00:07:30,457
+prima está con otro o solo, y prefiere a r:
+
+186
+00:07:30,457 --> 00:07:33,466
+si no, ya lo habría rechazado una pareja
+
+187
+00:07:33,466 --> 00:07:36,384
+válida. Entonces p prima y r bloquean M
+
+188
+00:07:36,384 --> 00:07:36,931
+prima.
+
+189
+00:07:39,369 --> 00:07:41,721
+Por eso el resultado no depende del orden.
+
+190
+00:07:41,721 --> 00:07:43,871
+Y, aunque no lo demostramos aquí, cada
+
+191
+00:07:43,871 --> 00:07:46,087
+hospital recibe su peor pareja válida.
+
+192
+00:07:46,087 --> 00:07:47,969
+Quién propone decide quién gana:
+
+193
+00:07:47,969 --> 00:07:49,850
+por eso importó el cambio de 1998.
+
+194
+00:07:52,649 --> 00:07:54,031
+Y ahora, ¿cuánto cuesta?
+
+195
+00:07:56,869 --> 00:07:58,165
+Contemos el trabajo.
+
+196
+00:07:58,165 --> 00:08:00,180
+Cada vuelta es una propuesta o una
+
+197
+00:08:00,180 --> 00:08:00,900
+rendición.
+
+198
+00:08:02,169 --> 00:08:04,551
+Mira el contador de propuestas en el panel.
+
+199
+00:08:06,569 --> 00:08:08,490
+Cuatro propuestas y una rendición.
+
+200
+00:08:11,879 --> 00:08:13,310
+Hubo cuatro propuestas.
+
+201
+00:08:13,929 --> 00:08:16,882
+Es justo la cota del potencial, la suma de
+
+202
+00:08:16,882 --> 00:08:18,706
+los largos de las listas.
+
+203
+00:08:18,706 --> 00:08:20,269
+Dos, más uno, más uno.
+
+204
+00:08:20,513 --> 00:08:22,862
+Cada vuelta cuesta tiempo constante, con el
+
+205
+00:08:22,862 --> 00:08:24,766
+puntero siguiente y la tabla rango.
+
+206
+00:08:24,766 --> 00:08:27,115
+Construir rango lee las listas completas de
+
+207
+00:08:27,115 --> 00:08:29,400
+los hospitales. Todo es lineal en el tamaño
+
+208
+00:08:29,400 --> 00:08:30,162
+de la entrada.
+
+209
+00:08:34,466 --> 00:08:37,138
+Con listas completas y la tabla rango, el
+
+210
+00:08:37,138 --> 00:08:38,866
+peor caso es n al cuadrado.
+
+211
+00:08:39,116 --> 00:08:41,589
+Sin la tabla, cada comparación busca en la
+
+212
+00:08:41,589 --> 00:08:43,921
+lista del hospital, y el costo sube a n al
+
+213
+00:08:43,921 --> 00:08:44,275
+cubo.
+
+214
+00:08:46,519 --> 00:08:49,530
+Con listas completas, el peor caso son n al
+
+215
+00:08:49,530 --> 00:08:52,712
+cuadrado propuestas, y no se puede mejorar:
+
+216
+00:08:52,712 --> 00:08:55,550
+Ng y Hirschberg demostraron en 1990 que
+
+217
+00:08:55,550 --> 00:08:58,216
+hacen falta del orden de n al cuadrado
+
+218
+00:08:58,216 --> 00:09:00,796
+consultas. No lo demostramos aquí.
+
+219
+00:09:03,649 --> 00:09:05,994
+Con listas al azar, se hacen muchas menos
+
+220
+00:09:05,994 --> 00:09:07,374
+propuestas que la cota.
+
+221
+00:09:07,374 --> 00:09:09,512
+Pero el caso típico no es la garantía:
+
+222
+00:09:09,512 --> 00:09:11,650
+el análisis tiene que cubrir el peor.
+
+223
+00:09:14,349 --> 00:09:17,019
+En memoria, la tabla rango ocupa médicos por
+
+224
+00:09:17,019 --> 00:09:19,327
+hospitales, más unos pocos arreglos.
+
+225
+00:09:23,649 --> 00:09:25,973
+Propuestas, a lo sumo la suma de los largos
+
+226
+00:09:25,973 --> 00:09:26,770
+de las listas.
+
+227
+00:09:27,016 --> 00:09:29,176
+Tiempo lineal en el tamaño de la entrada.
+
+228
+00:09:29,416 --> 00:09:32,468
+Con listas completas, n al cuadrado, y es
+
+229
+00:09:32,468 --> 00:09:33,096
+óptimo.
+
+230
+00:09:33,333 --> 00:09:35,203
+Memoria proporcional a médicos por
+
+231
+00:09:35,203 --> 00:09:35,889
+hospitales.
+
+232
+00:09:36,133 --> 00:09:38,760
+Y la garantía, estable y óptimo para quien
+
+233
+00:09:38,760 --> 00:09:39,361
+propone.
+
+234
+00:09:41,999 --> 00:09:44,328
+Volvamos al Match real, con hospitales por
+
+235
+00:09:44,328 --> 00:09:45,040
+todo el país.
+
+236
+00:09:45,283 --> 00:09:46,548
+Hay un hecho conocido:
+
+237
+00:09:46,548 --> 00:09:49,144
+en todos los emparejamientos estables quedan
+
+238
+00:09:49,144 --> 00:09:50,875
+solos exactamente los mismos.
+
+239
+00:09:50,875 --> 00:09:53,072
+Cambia quién va con quién, pero no quién
+
+240
+00:09:53,072 --> 00:09:53,804
+queda vacío.
+
+241
+00:09:54,049 --> 00:09:56,191
+Con varias plazas por hospital, Roth lo
+
+242
+00:09:56,191 --> 00:09:58,591
+llamó el teorema de los hospitales rurales.
+
+243
+00:09:58,591 --> 00:10:00,992
+No lo demostramos aquí, pero lo comprobamos
+
+244
+00:10:00,992 --> 00:10:01,965
+por fuerza bruta.
+
+245
+00:10:03,999 --> 00:10:05,562
+Volvamos a la pregunta.
+
+246
+00:10:05,562 --> 00:10:07,906
+C y Z no se juntan porque C no listó a Z:
+
+247
+00:10:07,906 --> 00:10:10,328
+juntarlos violaría su preferencia.
+
+248
+00:10:10,328 --> 00:10:12,672
+Z quedó vacío porque nadie lo listó.
+
+249
+00:10:12,672 --> 00:10:14,859
+Y ningún otro estable lo arregla.
+
+250
+00:10:17,299 --> 00:10:18,612
+Una pregunta para ti.
+
+251
+00:10:25,849 --> 00:10:27,819
+Una rama nueva: si r no listó a p, lo
+
+252
+00:10:27,819 --> 00:10:29,437
+rechaza aunque esté libre.
+
+253
+00:10:29,437 --> 00:10:31,687
+La condición uno pasa a ser mutuamente
+
+254
+00:10:31,687 --> 00:10:34,360
+aceptable, y la demostración casi no cambia.
+
+255
+00:10:36,799 --> 00:10:39,131
+Gracias por ver. Hasta el próximo video.
